@@ -1,0 +1,300 @@
+INFO:     172.31.39.228:2161 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:18335 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:20001 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3855 - "POST /v1/chat/completions HTTP/1.1" 500 Internal Server Error
+INFO:     172.31.39.228:2247 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39761 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3073 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:32594 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39552 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27451 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43532 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3981 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3801 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2867 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3535 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:20683 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:20719 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:48085 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:47473 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3083 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:23463 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43864 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:21813 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:36004 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27653 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:12773 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:22441 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:62431 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:29386 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:47751 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:24580 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:32318 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:12623 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:45514 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:49257 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:48221 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:9902 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:24641 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:62415 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:48203 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39905 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39991 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:60187 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:7111 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:47881 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:48087 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:30151 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:47929 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:12615 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:12647 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:48093 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:40049 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:47967 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39777 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39855 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39955 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39660 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:48095 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:30049 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:12605 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:58894 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:51135 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:8411 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:8409 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:8405 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:33646 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27555 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27637 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2863 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3575 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3707 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:46414 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2973 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27825 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27735 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:59137 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27635 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:28003 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2073 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27843 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3537 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2245 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27823 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27785 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:46338 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:31548 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2933 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3139 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:4027 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27867 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2255 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27587 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27621 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:1970 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2739 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27927 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27787 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3075 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27315 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3485 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27885 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2163 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27407 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27403 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2935 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:45648 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2937 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27683 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27307 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3477 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3501 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27591 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3462 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:1512 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27845 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2130 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3831 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:44474 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27801 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27887 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3065 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:47112 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27861 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3557 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27397 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2789 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3951 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2017 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2699 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27859 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27925 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3481 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:28001 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2999, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2741, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 555, in _map_openai_exception
+    raise InternalServerError(
+    ...<6 lines>...
+    )
+litellm.exceptions.InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+INFO:     172.31.39.228:3865 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2787 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3555 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2767 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:59109 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27401 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3699 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27557 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27613 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27737 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3599 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27449 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3479 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43848 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27479 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3647 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27573 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27909 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2317 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:46400 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27783 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2195 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2185 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27381 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2711 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2835 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2621 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2277 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2651 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2811 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:42548 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27655 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3751 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27589 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3499 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3877 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27713 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27405 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3627 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27483 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2227 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27715 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27761 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27361 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2851 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27509 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27539 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:31544 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:1444 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27947 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:46364 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27481 - "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests
+INFO:     172.31.39.228:43892 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3342 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27317 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27869 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3909 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27889 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2199 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3727 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27759 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27537 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3095 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:2809 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27427 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:3649 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+14:59:27 - LiteLLM Proxy:ERROR: common_request_processing.py:2341 - litellm.proxy.proxy_server._handle_llm_api_exception(): Exception occured - litellm_call_id=5c8f5e8d-01fb-4c31-941f-1ae5d210028e - litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 1207, in async_streaming
+    headers, response = await self.make_openai_chat_completion_request(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/logging_utils.py", line 372, in async_wrapper
+    result: Final = await func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 603, in make_openai_chat_completion_request
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 566, in make_openai_chat_completion_request
+    await openai_aclient.post(
+    ...<6 lines>...
+    )
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1913, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1698, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'injected by mock', 'type': 'rate_limit_error', 'code': 429}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 965, in acompletion
+    response = await _resolve_dispatched_chat_response(init_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1035, in _resolve_dispatched_chat_response
+    return await pending
+           ^^^^^^^^^^^^^... (litellm_truncated skipped 3870 chars. Truncation is a stdout logging safeguard. Full, untruncated data is logged to logging callbacks (OTEL, Datadog, etc.) and at DEBUG level. To increase the truncation limit, set `MAX_STRING_LENGTH_STDOUT_LOG` in your env.) ...^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/chat_completions/dispatch.py", line 130, in acompletion
+    return await _ADISPATCH.arun(
+           ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/rust_bridge/dispatch.py", line 108, in arun
+    return await python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2859, in wrapper_async
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2648, in wrapper_async
+    result = await original_function(*args, **call_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1023, in acompletion
+    raise exception_type(
+          ~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        extra_kwargs=kwargs,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2999, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2741, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 368, in _map_openai_exception
+    raise RateLimitError(
+    ...<5 lines>...
+    )
+litellm.exceptions.RateLimitError: litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.

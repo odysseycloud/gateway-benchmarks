@@ -1,0 +1,17 @@
+host	arch	price_hr	gateway	scenario	tool	load	requests	errors	rps	mean	p50	p90	p99	max	success	ttfb_p50	ttfb_p99	err_429	err_5xx	err_other	peak_inflight	gw_avg_cpu	gw_peak_cpu	gw_avg_mem_mib	gw_peak_mem_mib	mock_avg_cpu	mock_peak_cpu	litellm_path	rep	gw_state	host_other_cpu	ena_exceeded	gw_config
+c8g.xlarge	arm64	0.2076	direct	overhead	bench	500	5000	0	500	60.347	60.214	61.048	61.163	61.339	100.00	60.213	61.161	0	0	0	32	-	-	-	-	-	-	-	1	-	-	0	-
+c8g.xlarge	arm64	0.2076	direct	overhead	bench	2000	20000	0	2000	60.516	60.514	60.809	61.092	61.785	100.00	60.513	61.091	0	0	0	382	-	-	-	-	-	-	-	1	-	-	0	-
+c8g.xlarge	arm64	0.2076	agentgateway	overhead	bench	500	5000	0	500	60.832	60.746	61.405	61.529	61.870	100.00	60.745	61.528	0	0	0	95	-	-	-	-	-	-	-	1	ok	-	0	-
+c8g.xlarge	arm64	0.2076	agentgateway	overhead	bench	2000	20000	0	2000	60.945	60.946	61.339	61.572	62.266	100.00	60.945	61.571	0	0	0	306	-	-	-	-	-	-	-	1	ok	-	0	-
+c8g.xlarge	arm64	0.2076	agentrouter	overhead	bench	500	5000	0	500	61.572	61.532	62.031	62.239	68.147	100.00	61.530	62.238	0	0	0	96	-	-	-	-	-	-	-	1	ok	-	0	tuned
+c8g.xlarge	arm64	0.2076	agentrouter	overhead	bench	2000	20000	0	2000	61.735	61.592	62.237	64.787	70.352	100.00	61.591	64.786	0	0	0	444	-	-	-	-	-	-	-	1	ok	-	0	tuned
+c8g.xlarge	arm64	0.2076	litellm	overhead	bench	500	5000	0	500	750.346	788.704	975.595	1185.655	1494.741	100.00	788.703	1185.654	0	0	0	515	-	-	-	-	-	-	python	1	ok	-	0	-
+c8g.xlarge	arm64	0.2076	litellm	overhead	bench	2000	17134	2866	1713	21188.285	19024.766	35877.629	45784.541	46092.484	85.67	19024.765	45784.541	0	0	2866	20190	-	-	-	-	-	-	python	1	ok	-	0	-
+c8g.xlarge	arm64	0.2076	direct	realistic	bench	200	1982	18	198	2745.744	2720.475	4519.670	4889.215	4947.008	99.10	548.888	989.755	11	7	0	572	-	-	-	-	-	-	-	1	-	-	0	-
+c8g.xlarge	arm64	0.2076	agentgateway	realistic	bench	200	1979	21	198	2774.384	2816.299	4520.475	4900.626	4947.812	98.95	567.772	991.706	13	8	0	577	-	-	-	-	-	-	-	1	ok	-	0	-
+c8g.xlarge	arm64	0.2076	agentrouter	realistic	bench	200	1975	25	198	2717.597	2719.750	4489.309	4902.983	4942.556	98.75	549.224	993.073	12	13	0	567	-	-	-	-	-	-	-	1	ok	-	0	tuned
+c8g.xlarge	arm64	0.2076	litellm	realistic	bench	200	1982	18	198	9203.679	9667.636	12375.743	14244.098	15014.127	99.10	5329.389	8621.087	12	6	0	1686	-	-	-	-	-	-	python	1	ok	-	0	-
+c8g.xlarge	arm64	0.2076	direct	largeprompt	bench	1000	10000	0	1000	60.968	60.911	61.359	61.758	62.217	100.00	60.909	61.757	0	0	0	103	-	-	-	-	-	-	-	1	-	-	0	-
+c8g.xlarge	arm64	0.2076	agentgateway	largeprompt	bench	1000	10000	0	1000	61.495	61.395	62.008	62.406	62.995	100.00	61.394	62.404	0	0	0	179	-	-	-	-	-	-	-	1	ok	-	0	-
+c8g.xlarge	arm64	0.2076	agentrouter	largeprompt	bench	1000	10000	0	1000	62.737	62.382	63.367	68.678	71.134	100.00	62.381	68.677	0	0	0	201	-	-	-	-	-	-	-	1	ok	-	0	tuned
+c8g.xlarge	arm64	0.2076	litellm	largeprompt	bench	1000	8860	1140	886	7337.129	5633.401	17623.171	18758.507	19474.022	88.60	5633.374	18758.506	0	0	1140	7348	-	-	-	-	-	-	python	1	ok	-	23989	-

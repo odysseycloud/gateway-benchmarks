@@ -1,0 +1,1 @@
+[litellm] first error: HTTP 502: 

@@ -1,0 +1,15 @@
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[agentrouter] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[agentrouter] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 

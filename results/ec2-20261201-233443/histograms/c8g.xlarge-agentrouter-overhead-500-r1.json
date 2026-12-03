@@ -1,0 +1,85 @@
+{
+ "latency_ms": [
+  {
+   "lo_ms": 60.5,
+   "hi_ms": 61,
+   "count": 12
+  },
+  {
+   "lo_ms": 61,
+   "hi_ms": 61.5,
+   "count": 2478
+  },
+  {
+   "lo_ms": 61.5,
+   "hi_ms": 62,
+   "count": 1772
+  },
+  {
+   "lo_ms": 62,
+   "hi_ms": 63,
+   "count": 712
+  },
+  {
+   "lo_ms": 63,
+   "hi_ms": 65,
+   "count": 11
+  },
+  {
+   "lo_ms": 65,
+   "hi_ms": 70,
+   "count": 15
+  }
+ ],
+ "latency_percentiles_ms": {
+  "max": 68.267,
+  "p50": 61.502,
+  "p90": 62.079,
+  "p99": 62.379,
+  "p99.9": 67.122,
+  "p99.99": 67.603
+ },
+ "load": 500,
+ "name": "agentrouter",
+ "requests": 5000,
+ "ttfb_ms": [
+  {
+   "lo_ms": 60.5,
+   "hi_ms": 61,
+   "count": 12
+  },
+  {
+   "lo_ms": 61,
+   "hi_ms": 61.5,
+   "count": 2483
+  },
+  {
+   "lo_ms": 61.5,
+   "hi_ms": 62,
+   "count": 1770
+  },
+  {
+   "lo_ms": 62,
+   "hi_ms": 63,
+   "count": 709
+  },
+  {
+   "lo_ms": 63,
+   "hi_ms": 65,
+   "count": 11
+  },
+  {
+   "lo_ms": 65,
+   "hi_ms": 70,
+   "count": 15
+  }
+ ],
+ "ttfb_percentiles_ms": {
+  "max": 68.266,
+  "p50": 61.501,
+  "p90": 62.078,
+  "p99": 62.374,
+  "p99.9": 67.121,
+  "p99.99": 67.601
+ }
+}

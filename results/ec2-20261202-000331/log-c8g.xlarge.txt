@@ -1,0 +1,59 @@
+[c8g.xlarge] gateway host 3.25.155.55 (arm64, 4 vCPU, $0.2076/hr); load generator 16.176.197.21
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.xlarge] pulling gateway images
+[c8g.xlarge] agentrouter: agentrouter/config-tuned.yaml (its default routing plus raised circuit-breaker limits)
+[c8g.xlarge] scenario overhead: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct overhead load=500 ...
+[c8g.xlarge] direct overhead load=500 rep=1: rps=500 p50=60.21ms p99=61.16ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct overhead load=2000 ...
+[c8g.xlarge] direct overhead load=2000 rep=1: rps=2000 p50=60.51ms p99=61.09ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentgateway overhead load=500 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-agentgateway-overhead-500-r1 (sampler file: 0 lines)
+[c8g.xlarge] agentgateway overhead load=500 rep=1: rps=500 p50=60.75ms p99=61.53ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] agentgateway overhead load=2000 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-agentgateway-overhead-2000-r1 (sampler file: 0 lines)
+[c8g.xlarge] agentgateway overhead load=2000 rep=1: rps=2000 p50=60.95ms p99=61.57ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] agentrouter overhead load=500 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-agentrouter-overhead-500-r1 (sampler file: 0 lines)
+[c8g.xlarge] agentrouter overhead load=500 rep=1: rps=500 p50=61.53ms p99=62.24ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] agentrouter overhead load=2000 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-agentrouter-overhead-2000-r1 (sampler file: 0 lines)
+[c8g.xlarge] agentrouter overhead load=2000 rep=1: rps=2000 p50=61.59ms p99=64.79ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] litellm overhead served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm overhead load=500 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-litellm-overhead-500-r1 (sampler file: 0 lines)
+[c8g.xlarge] litellm overhead load=500 rep=1: rps=500 p50=788.70ms p99=1185.65ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] litellm overhead served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm overhead load=2000 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-litellm-overhead-2000-r1 (sampler file: 0 lines)
+[c8g.xlarge] litellm overhead load=2000 rep=1: rps=1713 p50=19024.77ms p99=45784.54ms success=85.67% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] scenario realistic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[c8g.xlarge] direct realistic load=200 ...
+[c8g.xlarge] direct realistic load=200 rep=1: rps=198 p50=2720.47ms p99=4889.22ms success=99.10% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentgateway realistic load=200 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-agentgateway-realistic-200-r1 (sampler file: 0 lines)
+[c8g.xlarge] agentgateway realistic load=200 rep=1: rps=198 p50=2816.30ms p99=4900.63ms success=98.95% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] agentrouter realistic load=200 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-agentrouter-realistic-200-r1 (sampler file: 0 lines)
+[c8g.xlarge] agentrouter realistic load=200 rep=1: rps=198 p50=2719.75ms p99=4902.98ms success=98.75% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] litellm realistic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realistic load=200 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-litellm-realistic-200-r1 (sampler file: 0 lines)
+[c8g.xlarge] litellm realistic load=200 rep=1: rps=198 p50=9667.64ms p99=14244.10ms success=99.10% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] scenario largeprompt: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct largeprompt load=1000 ...
+[c8g.xlarge] direct largeprompt load=1000 rep=1: rps=1000 p50=60.91ms p99=61.76ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentgateway largeprompt load=1000 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-agentgateway-largeprompt-1000-r1 (sampler file: 0 lines)
+[c8g.xlarge] agentgateway largeprompt load=1000 rep=1: rps=1000 p50=61.40ms p99=62.41ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] agentrouter largeprompt load=1000 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-agentrouter-largeprompt-1000-r1 (sampler file: 0 lines)
+[c8g.xlarge] agentrouter largeprompt load=1000 rep=1: rps=1000 p50=62.38ms p99=68.68ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=0
+[c8g.xlarge] litellm largeprompt served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm largeprompt load=1000 ...
+[c8g.xlarge] !! no CPU/memory samples for c8g.xlarge-litellm-largeprompt-1000-r1 (sampler file: 0 lines)
+[c8g.xlarge] litellm largeprompt load=1000 rep=1: rps=886 p50=5633.40ms p99=18758.51ms success=88.60% gw cpu avg/peak=-/-% mem peak=-MiB state=ok other-cpu=-% ena=23989
+[c8g.xlarge] done

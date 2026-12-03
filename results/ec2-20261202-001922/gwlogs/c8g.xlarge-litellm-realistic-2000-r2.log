@@ -1,0 +1,300 @@
+INFO:     172.31.39.228:39079 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:34021 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43825 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:51587 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:63816 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:34381 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:51611 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39083 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:28991 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:34475 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:22155 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:10295 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:34291 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:10575 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:59703 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:20229 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43527 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:28333 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:14661 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:10603 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:5017 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43637 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43249 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43465 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:10943 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:9415 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:11029 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39621 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:10895 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:11033 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:30905 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:4967 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:31007 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:33987 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:51689 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:60153 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43613 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:59721 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:22243 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:4463 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:10771 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:18330 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:25324 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:27939 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:11063 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:59959 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:63355 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:20077 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43535 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:31405 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:10811 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43449 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:64596 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:18379 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39689 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:31319 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:34287 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:31401 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:39051 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:9405 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43651 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:53203 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.39.228:43495 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+15:02:36 - LiteLLM Proxy:ERROR: common_request_processing.py:2341 - litellm.proxy.proxy_server._handle_llm_api_exception(): Exception occured - litellm_call_id=c17d4dae-4ef7-4176-8343-117c8035f01b - litellm.InternalServerError: InternalServerError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 1207, in async_streaming
+    headers, response = await self.make_openai_chat_completion_request(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/logging_utils.py", line 372, in async_wrapper
+    result: Final = await func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 603, in make_openai_chat_completion_request
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 566, in make_openai_chat_completion_request
+    await openai_aclient.post(
+    ...<6 lines>...
+    )
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1913, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1698, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.InternalServerError: Error code: 500 - {'error': {'message': 'injected by mock', 'type': 'api_error', 'code': 500}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 965, in acompletion
+    response = await _resolve_dispatched_chat_response(init_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1035, in _resolve_dispatched_chat_response
+    return await pending
+           ^^^^^^^^^^^^^
+ ... (litellm_truncated skipped 3881 chars. Truncation is a stdout logging safeguard. Full, untruncated data is logged to logging callbacks (OTEL, Datadog, etc.) and at DEBUG level. To increase the truncation limit, set `MAX_STRING_LENGTH_STDOUT_LOG` in your env.) .../lib/python3.13/site-packages/litellm/chat_completions/dispatch.py", line 130, in acompletion
+    return await _ADISPATCH.arun(
+           ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/rust_bridge/dispatch.py", line 108, in arun
+    return await python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2859, in wrapper_async
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2648, in wrapper_async
+    result = await original_function(*args, **call_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1023, in acompletion
+    raise exception_type(
+          ~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        extra_kwargs=kwargs,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2999, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2741, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 555, in _map_openai_exception
+    raise InternalServerError(
+    ...<6 lines>...
+    )
+litellm.exceptions.InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+15:02:36 - LiteLLM Proxy:ERROR: common_request_processing.py:2341 - litellm.proxy.proxy_server._handle_llm_api_exception(): Exception occured - litellm_call_id=661136eb-8483-4fef-b3fa-9a80e071246a - litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 1207, in async_streaming
+    headers, response = await self.make_openai_chat_completion_request(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/logging_utils.py", line 372, in async_wrapper
+    result: Final = await func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 603, in make_openai_chat_completion_request
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 566, in make_openai_chat_completion_request
+    await openai_aclient.post(
+    ...<6 lines>...
+    )
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1913, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1698, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'injected by mock', 'type': 'rate_limit_error', 'code': 429}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 965, in acompletion
+    response = await _resolve_dispatched_chat_response(init_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1035, in _resolve_dispatched_chat_response
+    return await pending
+           ^^^^^^^^^^^^^... (litellm_truncated skipped 3870 chars. Truncation is a stdout logging safeguard. Full, untruncated data is logged to logging callbacks (OTEL, Datadog, etc.) and at DEBUG level. To increase the truncation limit, set `MAX_STRING_LENGTH_STDOUT_LOG` in your env.) ...^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/chat_completions/dispatch.py", line 130, in acompletion
+    return await _ADISPATCH.arun(
+           ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/rust_bridge/dispatch.py", line 108, in arun
+    return await python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2859, in wrapper_async
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2648, in wrapper_async
+    result = await original_function(*args, **call_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1023, in acompletion
+    raise exception_type(
+          ~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        extra_kwargs=kwargs,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2999, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2741, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 368, in _map_openai_exception
+    raise RateLimitError(
+    ...<5 lines>...
+    )
+litellm.exceptions.RateLimitError: litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+15:02:36 - LiteLLM Proxy:ERROR: common_request_processing.py:2341 - litellm.proxy.proxy_server._handle_llm_api_exception(): Exception occured - litellm_call_id=4da52258-1f23-4371-a6ca-94225adc765c - litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 1207, in async_streaming
+    headers, response = await self.make_openai_chat_completion_request(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/logging_utils.py", line 372, in async_wrapper
+    result: Final = await func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 603, in make_openai_chat_completion_request
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 566, in make_openai_chat_completion_request
+    await openai_aclient.post(
+    ...<6 lines>...
+    )
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1913, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1698, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'injected by mock', 'type': 'rate_limit_error', 'code': 429}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 965, in acompletion
+    response = await _resolve_dispatched_chat_response(init_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1035, in _resolve_dispatched_chat_response
+    return await pending
+           ^^^^^^^^^^^^^... (litellm_truncated skipped 3870 chars. Truncation is a stdout logging safeguard. Full, untruncated data is logged to logging callbacks (OTEL, Datadog, etc.) and at DEBUG level. To increase the truncation limit, set `MAX_STRING_LENGTH_STDOUT_LOG` in your env.) ...^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/chat_completions/dispatch.py", line 130, in acompletion
+    return await _ADISPATCH.arun(
+           ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/rust_bridge/dispatch.py", line 108, in arun
+    return await python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2859, in wrapper_async
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2648, in wrapper_async
+    result = await original_function(*args, **call_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1023, in acompletion
+    raise exception_type(
+          ~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        extra_kwargs=kwargs,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2999, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2741, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 368, in _map_openai_exception
+    raise RateLimitError(
+    ...<5 lines>...
+    )
+litellm.exceptions.RateLimitError: litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.

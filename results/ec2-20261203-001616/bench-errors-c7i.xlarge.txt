@@ -1,0 +1,22 @@
+[litellm] first error: Post "http://172.31.42.142:4000/v1/messages": read tcp 172.31.36.182:22096->172.31.42.142:4000: read: connection reset by peer
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[litellm] first error: Post "http://172.31.42.142:4000/v1/messages": read tcp 172.31.36.182:38318->172.31.42.142:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.42.142:4000/v1/messages": read tcp 172.31.36.182:52612->172.31.42.142:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.42.142:4000/v1/messages": read tcp 172.31.36.182:46102->172.31.42.142:4000: read: connection reset by peer
+[agentgateway] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}

@@ -1,0 +1,217 @@
+[c8g.xlarge] gateway host 15.134.215.205 (arm64, 4 vCPU, $0.2076/hr); load generator 16.179.110.251
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.xlarge] pulling gateway images
+[c8g.xlarge] scenario linanthropic: mock LATENCY_MS=0 RESP_BYTES=1024
+[c8g.xlarge] direct linanthropic load=max ...
+[c8g.xlarge] direct linanthropic load=max rep=1: rps=82187 p50=0.26ms p99=1.71ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct linanthropic load=max ...
+[c8g.xlarge] direct linanthropic load=max rep=2: rps=81773 p50=0.26ms p99=1.71ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct linanthropic load=max ...
+[c8g.xlarge] direct linanthropic load=max rep=3: rps=81568 p50=0.27ms p99=1.71ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct linanthropic load=3000 ...
+[c8g.xlarge] direct linanthropic load=3000 rep=1: rps=2999 p50=0.24ms p99=0.87ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct linanthropic load=3000 ...
+[c8g.xlarge] direct linanthropic load=3000 rep=2: rps=2999 p50=0.24ms p99=0.88ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct linanthropic load=3000 ...
+[c8g.xlarge] direct linanthropic load=3000 rep=3: rps=2999 p50=0.24ms p99=0.88ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] bifrost linanthropic load=max ...
+[c8g.xlarge] bifrost linanthropic load=max rep=1: rps=11015 p50=2.47ms p99=10.26ms success=100% gw cpu avg/peak=234/401% mem peak=678MiB state=ok other-cpu=3% ena=0
+[c8g.xlarge] bifrost linanthropic load=max ...
+[c8g.xlarge] bifrost linanthropic load=max rep=2: rps=10880 p50=2.52ms p99=9.70ms success=100% gw cpu avg/peak=290/399% mem peak=688MiB state=ok other-cpu=2% ena=0
+[c8g.xlarge] bifrost linanthropic load=max ...
+[c8g.xlarge] bifrost linanthropic load=max rep=3: rps=10834 p50=2.51ms p99=9.88ms success=100% gw cpu avg/peak=289/397% mem peak=723MiB state=ok other-cpu=3% ena=0
+[c8g.xlarge] bifrost linanthropic load=3000 ...
+[c8g.xlarge] bifrost linanthropic load=3000 rep=1: rps=2999 p50=1.93ms p99=5.07ms success=100% gw cpu avg/peak=102/121% mem peak=626MiB state=ok other-cpu=5% ena=0
+[c8g.xlarge] bifrost linanthropic load=3000 ...
+[c8g.xlarge] bifrost linanthropic load=3000 rep=2: rps=2999 p50=2.00ms p99=5.66ms success=100% gw cpu avg/peak=110/164% mem peak=617MiB state=ok other-cpu=5% ena=0
+[c8g.xlarge] bifrost linanthropic load=3000 ...
+[c8g.xlarge] bifrost linanthropic load=3000 rep=3: rps=2999 p50=1.93ms p99=5.07ms success=100% gw cpu avg/peak=109/115% mem peak=638MiB state=ok other-cpu=5% ena=0
+[c8g.xlarge] litellm linanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm linanthropic load=max ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm linanthropic max answered by: mixed (last 30 s of logs: rust-gateway 11716, python 0
+0)
+[c8g.xlarge] litellm linanthropic load=max rep=1: rps=3884 p50=7.97ms p99=15.70ms success=100% gw cpu avg/peak=184/253% mem peak=5521MiB state=ok other-cpu=52% ena=0
+[c8g.xlarge] litellm linanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm linanthropic load=max ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm linanthropic max answered by: mixed (last 30 s of logs: rust-gateway 11653, python 0
+0)
+[c8g.xlarge] litellm linanthropic load=max rep=2: rps=3865 p50=8.03ms p99=15.81ms success=100% gw cpu avg/peak=148/247% mem peak=5523MiB state=ok other-cpu=39% ena=0
+[c8g.xlarge] litellm linanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm linanthropic load=max ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm linanthropic max answered by: mixed (last 30 s of logs: rust-gateway 11683, python 0
+0)
+[c8g.xlarge] litellm linanthropic load=max rep=3: rps=3875 p50=7.95ms p99=15.98ms success=100% gw cpu avg/peak=186/251% mem peak=5526MiB state=ok other-cpu=51% ena=0
+[c8g.xlarge] litellm linanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm linanthropic load=3000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm linanthropic 3000 answered by: mixed (last 30 s of logs: rust-gateway 71068, python 0
+0)
+[c8g.xlarge] litellm linanthropic load=3000 rep=1: rps=2999 p50=4.01ms p99=6.99ms success=100% gw cpu avg/peak=179/188% mem peak=5524MiB state=ok other-cpu=29% ena=0
+[c8g.xlarge] litellm linanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm linanthropic load=3000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm linanthropic 3000 answered by: mixed (last 30 s of logs: rust-gateway 71008, python 0
+0)
+[c8g.xlarge] litellm linanthropic load=3000 rep=2: rps=2999 p50=3.96ms p99=6.98ms success=100% gw cpu avg/peak=177/186% mem peak=5528MiB state=ok other-cpu=29% ena=0
+[c8g.xlarge] litellm linanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm linanthropic load=3000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm linanthropic 3000 answered by: mixed (last 30 s of logs: rust-gateway 66496, python 0
+0)
+[c8g.xlarge] litellm linanthropic load=3000 rep=3: rps=2999 p50=4.02ms p99=7.06ms success=100% gw cpu avg/peak=174/189% mem peak=5531MiB state=ok other-cpu=24% ena=0
+[c8g.xlarge] agentgateway linanthropic load=max ...
+[c8g.xlarge] agentgateway linanthropic load=max rep=1: rps=34413 p50=0.91ms p99=1.55ms success=100% gw cpu avg/peak=215/367% mem peak=21MiB state=ok other-cpu=17% ena=0
+[c8g.xlarge] agentgateway linanthropic load=max ...
+[c8g.xlarge] agentgateway linanthropic load=max rep=2: rps=34516 p50=0.91ms p99=1.56ms success=100% gw cpu avg/peak=270/363% mem peak=22MiB state=ok other-cpu=22% ena=0
+[c8g.xlarge] agentgateway linanthropic load=max ...
+[c8g.xlarge] agentgateway linanthropic load=max rep=3: rps=34631 p50=0.91ms p99=1.54ms success=100% gw cpu avg/peak=269/365% mem peak=21MiB state=ok other-cpu=22% ena=0
+[c8g.xlarge] agentgateway linanthropic load=3000 ...
+[c8g.xlarge] agentgateway linanthropic load=3000 rep=1: rps=2999 p50=0.84ms p99=1.32ms success=100% gw cpu avg/peak=29/32% mem peak=19MiB state=ok other-cpu=5% ena=0
+[c8g.xlarge] agentgateway linanthropic load=3000 ...
+[c8g.xlarge] agentgateway linanthropic load=3000 rep=2: rps=2999 p50=0.84ms p99=1.32ms success=100% gw cpu avg/peak=29/32% mem peak=18MiB state=ok other-cpu=4% ena=0
+[c8g.xlarge] agentgateway linanthropic load=3000 ...
+[c8g.xlarge] agentgateway linanthropic load=3000 rep=3: rps=2999 p50=0.86ms p99=1.32ms success=100% gw cpu avg/peak=31/33% mem peak=18MiB state=ok other-cpu=6% ena=0
+[c8g.xlarge] scenario anthropic: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct anthropic load=500 ...
+[c8g.xlarge] direct anthropic load=500 rep=1: rps=500 p50=60.23ms p99=61.17ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct anthropic load=2000 ...
+[c8g.xlarge] direct anthropic load=2000 rep=1: rps=2000 p50=60.50ms p99=61.13ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct anthropic load=5000 ...
+[c8g.xlarge] direct anthropic load=5000 rep=1: rps=5000 p50=60.40ms p99=61.20ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] bifrost anthropic load=500 ...
+[c8g.xlarge] bifrost anthropic load=500 rep=1: rps=500 p50=60.96ms p99=61.77ms success=100.00% gw cpu avg/peak=26/32% mem peak=571MiB state=ok other-cpu=0% ena=0
+[c8g.xlarge] bifrost anthropic load=2000 ...
+[c8g.xlarge] bifrost anthropic load=2000 rep=1: rps=2000 p50=60.96ms p99=61.86ms success=100.00% gw cpu avg/peak=98/100% mem peak=726MiB state=ok other-cpu=2% ena=0
+[c8g.xlarge] bifrost anthropic load=5000 ...
+[c8g.xlarge] bifrost anthropic load=5000 rep=1: rps=5000 p50=61.01ms p99=70.67ms success=100.00% gw cpu avg/peak=224/237% mem peak=1203MiB state=ok other-cpu=7% ena=0
+[c8g.xlarge] litellm anthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm anthropic load=500 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm anthropic 500 answered by: mixed (last 30 s of logs: rust-gateway 12039, python 0
+0)
+[c8g.xlarge] litellm anthropic load=500 rep=1: rps=500 p50=61.32ms p99=62.05ms success=100.00% gw cpu avg/peak=35/36% mem peak=5526MiB state=ok other-cpu=21% ena=0
+[c8g.xlarge] litellm anthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm anthropic load=2000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm anthropic 2000 answered by: mixed (last 30 s of logs: rust-gateway 46418, python 0
+0)
+[c8g.xlarge] litellm anthropic load=2000 rep=1: rps=2000 p50=61.39ms p99=62.43ms success=100.00% gw cpu avg/peak=140/142% mem peak=5586MiB state=ok other-cpu=46% ena=0
+[c8g.xlarge] litellm anthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm anthropic load=5000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm anthropic 5000 answered by: python-server (last 30 s of logs: rust-gateway 0
+0, python 0
+0)
+[c8g.xlarge] litellm anthropic load=5000 rep=1: rps=0 p50=0.00ms p99=0.00ms success=0.00% gw cpu avg/peak=99/101% mem peak=2336MiB state=oom other-cpu=2% ena=0
+[c8g.xlarge] agentgateway anthropic load=500 ...
+[c8g.xlarge] agentgateway anthropic load=500 rep=1: rps=500 p50=60.74ms p99=61.55ms success=100.00% gw cpu avg/peak=8/8% mem peak=20MiB state=ok other-cpu=4% ena=0
+[c8g.xlarge] agentgateway anthropic load=2000 ...
+[c8g.xlarge] agentgateway anthropic load=2000 rep=1: rps=2000 p50=60.96ms p99=61.59ms success=100.00% gw cpu avg/peak=31/32% mem peak=56MiB state=ok other-cpu=9% ena=0
+[c8g.xlarge] agentgateway anthropic load=5000 ...
+[c8g.xlarge] agentgateway anthropic load=5000 rep=1: rps=5000 p50=60.82ms p99=62.69ms success=100.00% gw cpu avg/peak=75/77% mem peak=163MiB state=ok other-cpu=22% ena=0
+[c8g.xlarge] scenario realisticanthropic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[c8g.xlarge] direct realisticanthropic load=200 ...
+[c8g.xlarge] direct realisticanthropic load=200 rep=1: rps=198 p50=2750.33ms p99=4898.04ms success=98.96% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=500 ...
+[c8g.xlarge] direct realisticanthropic load=500 rep=1: rps=495 p50=2719.86ms p99=4898.96ms success=99.05% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=1000 ...
+[c8g.xlarge] direct realisticanthropic load=1000 rep=1: rps=989 p50=2747.35ms p99=4897.23ms success=98.92% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=2000 ...
+[c8g.xlarge] direct realisticanthropic load=2000 rep=1: rps=1981 p50=2728.25ms p99=4898.64ms success=99.03% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=2000 ...
+[c8g.xlarge] direct realisticanthropic load=2000 rep=2: rps=1979 p50=2732.74ms p99=4899.93ms success=98.96% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=2000 ...
+[c8g.xlarge] direct realisticanthropic load=2000 rep=3: rps=1979 p50=2725.74ms p99=4900.22ms success=98.95% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] bifrost realisticanthropic load=200 ...
+[c8g.xlarge] bifrost realisticanthropic load=200 rep=1: rps=198 p50=2727.16ms p99=4895.22ms success=98.92% gw cpu avg/peak=71/82% mem peak=776MiB state=ok other-cpu=3% ena=0
+[c8g.xlarge] bifrost realisticanthropic load=500 ...
+[c8g.xlarge] bifrost realisticanthropic load=500 rep=1: rps=495 p50=2739.88ms p99=4905.05ms success=99.04% gw cpu avg/peak=174/188% mem peak=1241MiB state=ok other-cpu=11% ena=0
+[c8g.xlarge] bifrost realisticanthropic load=1000 ...
+[c8g.xlarge] bifrost realisticanthropic load=1000 rep=1: rps=990 p50=2771.74ms p99=4947.81ms success=99.03% gw cpu avg/peak=335/352% mem peak=2149MiB state=ok other-cpu=2% ena=0
+[c8g.xlarge] bifrost realisticanthropic load=2000 ...
+[c8g.xlarge] bifrost realisticanthropic load=2000 rep=1: rps=414 p50=8854.49ms p99=23581.46ms success=20.71% gw cpu avg/peak=387/411% mem peak=6005MiB state=oom other-cpu=5% ena=0
+[c8g.xlarge] bifrost realisticanthropic load=2000 ...
+[c8g.xlarge] bifrost realisticanthropic load=2000 rep=2: rps=696 p50=9931.28ms p99=36075.86ms success=34.81% gw cpu avg/peak=390/407% mem peak=6023MiB state=oom other-cpu=5% ena=0
+[c8g.xlarge] bifrost realisticanthropic load=2000 ...
+[c8g.xlarge] bifrost realisticanthropic load=2000 rep=3: rps=323 p50=8134.78ms p99=19036.30ms success=16.13% gw cpu avg/peak=386/409% mem peak=5744MiB state=oom other-cpu=5% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=200 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm realisticanthropic 200 answered by: mixed (last 30 s of logs: rust-gateway 3844, python 0
+0)
+[c8g.xlarge] litellm realisticanthropic load=200 rep=1: rps=200 p50=2743.54ms p99=4915.82ms success=100.00% gw cpu avg/peak=44/46% mem peak=5615MiB state=ok other-cpu=4% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=500 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm realisticanthropic 500 answered by: mixed (last 30 s of logs: rust-gateway 9144, python 0
+0)
+[c8g.xlarge] litellm realisticanthropic load=500 rep=1: rps=500 p50=2768.26ms p99=4917.14ms success=100.00% gw cpu avg/peak=103/107% mem peak=5750MiB state=ok other-cpu=0% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=1000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm realisticanthropic 1000 answered by: mixed (last 30 s of logs: rust-gateway 18968, python 0
+0)
+[c8g.xlarge] litellm realisticanthropic load=1000 rep=1: rps=1000 p50=2751.20ms p99=4917.17ms success=100.00% gw cpu avg/peak=210/213% mem peak=5969MiB state=ok other-cpu=108% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=2000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm realisticanthropic 2000 answered by: python-server (last 30 s of logs: rust-gateway 0
+0, python 0
+0)
+[c8g.xlarge] litellm realisticanthropic load=2000 rep=1: rps=0 p50=0.00ms p99=0.00ms success=0.00% gw cpu avg/peak=99/100% mem peak=2346MiB state=oom other-cpu=1% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=2000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm realisticanthropic 2000 answered by: python-server (last 30 s of logs: rust-gateway 0
+0, python 0
+0)
+[c8g.xlarge] litellm realisticanthropic load=2000 rep=2: rps=0 p50=0.00ms p99=0.00ms success=0.00% gw cpu avg/peak=141/202% mem peak=3720MiB state=oom other-cpu=1% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=2000 ...
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+./ec2/benchmark-ec2.sh: line 456: ((: 0
+0: syntax error in expression (error token is "0")
+[c8g.xlarge] litellm realisticanthropic 2000 answered by: python-server (last 30 s of logs: rust-gateway 0
+0, python 0
+0)
+[c8g.xlarge] litellm realisticanthropic load=2000 rep=3: rps=0 p50=0.00ms p99=0.00ms success=0.00% gw cpu avg/peak=99/100% mem peak=2343MiB state=oom other-cpu=2% ena=0
+[c8g.xlarge] agentgateway realisticanthropic load=200 ...
+[c8g.xlarge] agentgateway realisticanthropic load=200 rep=1: rps=198 p50=2738.25ms p99=4906.48ms success=99.02% gw cpu avg/peak=23/25% mem peak=76MiB state=ok other-cpu=25% ena=0
+[c8g.xlarge] agentgateway realisticanthropic load=500 ...
+[c8g.xlarge] agentgateway realisticanthropic load=500 rep=1: rps=495 p50=2743.28ms p99=4897.21ms success=99.01% gw cpu avg/peak=57/60% mem peak=168MiB state=ok other-cpu=0% ena=0
+[c8g.xlarge] agentgateway realisticanthropic load=1000 ...
+[c8g.xlarge] agentgateway realisticanthropic load=1000 rep=1: rps=990 p50=2732.01ms p99=4897.52ms success=99.00% gw cpu avg/peak=118/122% mem peak=316MiB state=ok other-cpu=85% ena=0
+[c8g.xlarge] agentgateway realisticanthropic load=2000 ...
+[c8g.xlarge] agentgateway realisticanthropic load=2000 rep=1: rps=1982 p50=2718.21ms p99=4890.29ms success=99.09% gw cpu avg/peak=242/250% mem peak=603MiB state=ok other-cpu=49% ena=0
+[c8g.xlarge] agentgateway realisticanthropic load=2000 ...
+[c8g.xlarge] agentgateway realisticanthropic load=2000 rep=2: rps=1980 p50=2726.07ms p99=4890.82ms success=98.99% gw cpu avg/peak=243/250% mem peak=608MiB state=ok other-cpu=41% ena=0
+[c8g.xlarge] agentgateway realisticanthropic load=2000 ...
+[c8g.xlarge] agentgateway realisticanthropic load=2000 rep=3: rps=1981 p50=2728.00ms p99=4891.73ms success=99.05% gw cpu avg/peak=247/254% mem peak=609MiB state=ok other-cpu=30% ena=0
+[c8g.xlarge] done

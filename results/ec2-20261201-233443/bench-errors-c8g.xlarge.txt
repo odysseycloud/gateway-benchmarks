@@ -1,0 +1,8 @@
+[litellm] first error: Post "http://172.31.40.235:4000/v1/chat/completions": read tcp 172.31.38.198:37384->172.31.40.235:4000: read: connection reset by peer
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentgateway] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[bifrost] first error: HTTP 500: {"is_bifrost_error":false,"status_code":500,"error":{"type":"api_error","code":"500","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","original_model
+[agentrouter] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 413: Payload Too Large
+[litellm] first error: Post "http://172.31.40.235:4000/v1/chat/completions": read tcp 172.31.38.198:2238->172.31.40.235:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.40.235:4000/v1/messages": read tcp 172.31.38.198:60992->172.31.40.235:4000: read: connection reset by peer

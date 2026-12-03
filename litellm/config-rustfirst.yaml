@@ -1,0 +1,11 @@
+# Minimal LiteLLM config for its Rust front door (LITELLM_RUST_FIRST=1, LiteLLM >= 1.112.0).
+# One Anthropic model, no extra settings. The master key is in the config file (not only the environment)
+# so the Rust gateway can check callers itself. Benchmark-only key: never reuse it.
+model_list:
+  - model_name: claude-mock
+    litellm_params:
+      model: anthropic/claude-haiku-4-5
+      api_base: http://mock:8000
+      api_key: mock-upstream-key
+general_settings:
+  master_key: sk-benchmark

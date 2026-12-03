@@ -1,0 +1,6 @@
+[litellm] first error: Post "http://172.31.43.150:4000/v1/chat/completions": read tcp 172.31.41.254:27694->172.31.43.150:4000: read: connection reset by peer
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[agentgateway] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[litellm] first error: HTTP 429: {"error":{"message":"litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock\n\nLiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.","type":"throttling_error","param":null,"code":"429"}}
+[litellm] first error: Post "http://172.31.43.150:4000/v1/chat/completions": read tcp 172.31.41.254:42110->172.31.43.150:4000: read: connection reset by peer

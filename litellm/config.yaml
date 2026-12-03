@@ -1,0 +1,28 @@
+# LiteLLM proxy: same mock upstream, for a multi-way comparison.
+model_list:
+  - model_name: gpt-4o-mini
+    litellm_params:
+      model: openai/gpt-4o-mini
+      api_base: http://mock:8000/v1
+      api_key: mock-upstream-key
+      max_retries: 0      # no client-side retries (the OpenAI SDK retries 429/5xx twice by default)
+  # Anthropic Messages API (POST /v1/messages) on LiteLLM's Rust fast path,
+  # as in Lin Sun's LiteLLM Rust-mode benchmark. Needs LiteLLM >= 1.94.
+  - model_name: claude-mock
+    litellm_params:
+      model: anthropic/claude-3-5-haiku-20241022
+      api_base: http://mock:8000
+      api_key: mock-upstream-key
+      rust: true
+      max_retries: 0
+litellm_settings:
+  drop_params: true
+  set_verbose: false
+  num_retries: 0         # no router retries: every gateway passes upstream errors through
+router_settings:
+  num_retries: 0
+  disable_cooldowns: true  # one deployment: don't take it out of rotation after injected errors
+general_settings:
+  # Benchmark only: no auth on any gateway, so all of them do the same work.
+  # Never use this outside a local test.
+  dangerously_permit_weak_or_unset_master_key: true

@@ -1,0 +1,93 @@
+# Gateway benchmark: agentgateway vs Bifrost vs Agent Router (vs LiteLLM), all fronting the same mock LLM.
+# Image defaults are pinned to the exact builds used for the published results (multi-arch digests, so the same
+# default works on Graviton and Intel). Override with AGW_IMAGE / BIFROST_IMAGE / AR_IMAGE / LITELLM_IMAGE.
+# Every gateway and the mock get the same open-file limit, so no gateway is held back by a default ulimit.
+x-ulimits: &ulimits
+  nofile: {soft: 1048576, hard: 1048576}
+services:
+  mock:
+    platform: ${PLATFORM:-linux/arm64}
+    build: .
+    image: gwbench-tools:local
+    environment:
+      LATENCY_MS: ${LATENCY_MS:-60}
+      LATENCY_MIN_MS: ${LATENCY_MIN_MS:-}
+      LATENCY_MAX_MS: ${LATENCY_MAX_MS:-}
+      RESP_BYTES: ${RESP_BYTES:-}
+      STREAM_CHUNKS: ${STREAM_CHUNKS:-}
+      TTFT_FRACTION: ${TTFT_FRACTION:-}
+      ERROR_RATE: ${ERROR_RATE:-}
+    ports: ["8000:8000"]
+    cpus: ${MOCK_CPUS:-3}
+    ulimits: *ulimits
+
+  agentgateway:
+    platform: ${PLATFORM:-linux/arm64}
+    image: ${AGW_IMAGE:-cr.agentgateway.dev/agentgateway@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b}
+    command: ["-f", "/config.yaml"]
+    environment:
+      ADMIN_ADDR: 0.0.0.0:15000
+    volumes: ["./agentgateway/config.yaml:/config.yaml:ro"]
+    ports: ["3000:3000", "15000:15000", "15020:15020"]
+    depends_on: [mock]
+    cpus: ${GW_CPUS:-2}
+    mem_limit: ${GW_MEM:-4g}
+    ulimits: *ulimits
+
+  bifrost:
+    platform: ${PLATFORM:-linux/arm64}
+    image: ${BIFROST_IMAGE:-maximhq/bifrost@sha256:5d36913face05d0c55119846fd4bba12f1f7f973b8db40a9df8ff606aad01bfc}
+    environment:
+      APP_HOST: 0.0.0.0
+      APP_PORT: "8080"
+      LOG_LEVEL: warn
+      # Bifrost's Docker tuning guide: GOMEMLIMIT at ~90% of the container memory limit.
+      GOMEMLIMIT: ${BIFROST_GOMEMLIMIT:-3600MiB}
+    volumes: ["./bifrost/data:/app/data"]
+    ports: ["8080:8080"]
+    depends_on: [mock]
+    cpus: ${GW_CPUS:-2}
+    mem_limit: ${GW_MEM:-4g}
+    ulimits: *ulimits
+
+  litellm:
+    platform: ${PLATFORM:-linux/arm64}
+    image: ${LITELLM_IMAGE:-ghcr.io/berriai/litellm@sha256:83ead050a8e93842f3468a6cad3c43a0abb267915cdc84a0db8354cfd42dfd7c}  # v1.111.1 (main-stable on 2 Dec 2026)
+    command: ["--config", "/app/config.yaml", "--port", "4000", "--num_workers", "${LITELLM_WORKERS:-4}"]
+    environment:
+      # Lets /v1/messages requests use LiteLLM's Rust path where the installed version supports it.
+      # Each run probes which path actually served requests (x-litellm-rust header) and records it.
+      LITELLM_RUST: "1"
+      # Rust front door (LiteLLM >= 1.112.0): Rust owns the port and answers the /v1/messages requests it admits
+      # (they must carry the master key), forwarding everything else to Python. Off unless set.
+      LITELLM_RUST_FIRST: ${LITELLM_RUST_FIRST:-}
+      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY:-}
+    volumes: ["${LITELLM_CONFIG:-./litellm/config.yaml}:/app/config.yaml:ro"]
+    ports: ["4000:4000"]
+    depends_on: [mock]
+    cpus: ${GW_CPUS:-2}
+    mem_limit: ${GW_MEM:-4g}
+    ulimits: *ulimits
+    profiles: ["litellm"]
+
+  agentrouter:
+    # Agent Router (formerly Envoy AI Gateway), standalone mode via the aigw CLI.
+    # Default pinned to the v1.3.0 release (18 Nov 2026). Note: the image's `latest` tag is a nightly dev build.
+    platform: ${PLATFORM:-linux/arm64}
+    image: ${AR_IMAGE:-envoyproxy/ai-gateway-cli@sha256:efaa8b0bc8a3fd43131dbcadab98cb260bd17487a020f3ea0c5b6d9babb2522e}
+    command: ["run"]
+    environment:
+      OPENAI_BASE_URL: http://mock:8000/v1
+      OPENAI_API_KEY: mock-upstream-key
+    ports: ["1975:1975", "1064:1064"]
+    depends_on: [mock]
+    cpus: ${GW_CPUS:-2}
+    mem_limit: ${GW_MEM:-4g}
+    ulimits: *ulimits
+
+  bench:
+    platform: ${PLATFORM:-linux/arm64}
+    image: gwbench-tools:local
+    entrypoint: ["bench"]
+    profiles: ["bench"]
+    cpus: ${BENCH_CPUS:-2}

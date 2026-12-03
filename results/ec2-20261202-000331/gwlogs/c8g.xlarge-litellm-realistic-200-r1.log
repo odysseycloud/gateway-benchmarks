@@ -1,0 +1,300 @@
+INFO:     172.31.41.254:22376 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23346 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22574 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22660 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22612 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22598 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22750 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22926 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23004 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23420 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23042 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22326 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22992 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22762 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22624 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22452 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23366 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22768 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22330 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22886 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22652 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22928 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22468 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22726 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22710 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22870 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22788 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22588 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:18566 - "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests
+INFO:     172.31.41.254:23436 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23160 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22978 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23376 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23022 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23170 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22666 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22882 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23256 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23130 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22774 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23138 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23056 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23122 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23458 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23068 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22860 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22770 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23714 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22822 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23286 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22740 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23604 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22920 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22716 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22966 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23010 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22914 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23012 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23654 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22800 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23496 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23414 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22970 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23684 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23096 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22980 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23252 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23802 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23450 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23840 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23026 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23208 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23568 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23222 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23830 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23358 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23270 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+13:13:29 - LiteLLM Proxy:ERROR: common_request_processing.py:2341 - litellm.proxy.proxy_server._handle_llm_api_exception(): Exception occured - litellm_call_id=a79ad489-3c2c-43c9-84df-c3a3e2f440f7 - litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 1207, in async_streaming
+    headers, response = await self.make_openai_chat_completion_request(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/logging_utils.py", line 372, in async_wrapper
+    result: Final = await func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 603, in make_openai_chat_completion_request
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 566, in make_openai_chat_completion_request
+    await openai_aclient.post(
+    ...<6 lines>...
+    )
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1913, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1698, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'injected by mock', 'type': 'rate_limit_error', 'code': 429}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 965, in acompletion
+    response = await _resolve_dispatched_chat_response(init_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1035, in _resolve_dispatched_chat_response
+    return await pending
+           ^^^^^^^^^^^^^... (litellm_truncated skipped 3870 chars. Truncation is a stdout logging safeguard. Full, untruncated data is logged to logging callbacks (OTEL, Datadog, etc.) and at DEBUG level. To increase the truncation limit, set `MAX_STRING_LENGTH_STDOUT_LOG` in your env.) ...^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/chat_completions/dispatch.py", line 130, in acompletion
+    return await _ADISPATCH.arun(
+           ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/rust_bridge/dispatch.py", line 108, in arun
+    return await python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2859, in wrapper_async
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2648, in wrapper_async
+    result = await original_function(*args, **call_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1023, in acompletion
+    raise exception_type(
+          ~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        extra_kwargs=kwargs,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2999, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2741, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 368, in _map_openai_exception
+    raise RateLimitError(
+    ...<5 lines>...
+    )
+litellm.exceptions.RateLimitError: litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+INFO:     172.31.41.254:23140 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22808 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23320 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22964 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23048 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22832 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23812 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23192 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23534 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23302 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23136 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23780 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23620 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23622 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23850 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23860 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23728 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23744 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23196 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23060 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23318 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23404 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23516 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23116 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:21252 - "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests
+INFO:     172.31.41.254:23548 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23188 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23336 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23406 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23836 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23238 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23180 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23150 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23726 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23632 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23542 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23848 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23470 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23876 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23566 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23378 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23482 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23900 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23668 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23754 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23474 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23582 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23794 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23394 - "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests
+INFO:     172.31.41.254:23276 - "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests
+INFO:     172.31.41.254:23522 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23500 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23646 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23502 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23884 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23588 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:21756 - "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests
+INFO:     172.31.41.254:23700 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23818 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23572 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23770 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:23758 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.41.254:22008 - "POST /v1/chat/completions HTTP/1.1" 500 Internal Server Error
+INFO:     172.31.41.254:23844 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+13:13:30 - LiteLLM Proxy:ERROR: common_request_processing.py:2341 - litellm.proxy.proxy_server._handle_llm_api_exception(): Exception occured - litellm_call_id=cf2b6a20-5dbf-425c-b10b-93787a626023 - litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 1207, in async_streaming
+    headers, response = await self.make_openai_chat_completion_request(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/logging_utils.py", line 372, in async_wrapper
+    result: Final = await func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 603, in make_openai_chat_completion_request
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/llms/openai/openai.py", line 566, in make_openai_chat_completion_request
+    await openai_aclient.post(
+    ...<6 lines>...
+    )
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1913, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1698, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'injected by mock', 'type': 'rate_limit_error', 'code': 429}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 965, in acompletion
+    response = await _resolve_dispatched_chat_response(init_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1035, in _resolve_dispatched_chat_response
+    return await pending
+           ^^^^^^^^^^^^^... (litellm_truncated skipped 3870 chars. Truncation is a stdout logging safeguard. Full, untruncated data is logged to logging callbacks (OTEL, Datadog, etc.) and at DEBUG level. To increase the truncation limit, set `MAX_STRING_LENGTH_STDOUT_LOG` in your env.) ...^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/chat_completions/dispatch.py", line 130, in acompletion
+    return await _ADISPATCH.arun(
+           ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/rust_bridge/dispatch.py", line 108, in arun
+    return await python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2859, in wrapper_async
+    raise e
+  File "/app/.venv/lib/python3.13/site-packages/litellm/utils.py", line 2648, in wrapper_async
+    result = await original_function(*args, **call_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/main.py", line 1023, in acompletion
+    raise exception_type(
+          ~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        extra_kwargs=kwargs,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2999, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2741, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 368, in _map_openai_exception
+    raise RateLimitError(
+    ...<5 lines>...
+    )
+litellm.exceptions.RateLimitError: litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock
+
+LiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.

@@ -1,0 +1,10 @@
+# Temporary SSH keys written by the EC2 scripts: never commit
+**/key.pem
+*.pem
+
+# Invalid first run (sampler leak), kept locally for reference only
+results/ec2-20261129-144221/
+
+# Local tooling output
+graphify-out/
+.DS_Store

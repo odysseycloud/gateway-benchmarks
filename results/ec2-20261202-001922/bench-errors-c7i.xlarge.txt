@@ -1,0 +1,40 @@
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 
+[litellm] first error: Post "http://172.31.37.83:4000/v1/chat/completions": read tcp 172.31.40.117:33358->172.31.37.83:4000: read: connection reset by peer
+[litellm] first error: client-side drop: max in-flight reached
+[litellm] first error: client-side drop: max in-flight reached
+[litellm] first error: client-side drop: max in-flight reached
+[litellm] first error: client-side drop: max in-flight reached
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[agentrouter] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[agentrouter] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentrouter] first error: HTTP 500: 
+[litellm] first error: HTTP 429: {"error":{"message":"litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock\n\nLiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.","type":"throttling_error","param":null,"code":"429"}}
+[litellm] first error: HTTP 500: {"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected by mock\n\nLiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.","type":"internal_server_error","param":null,"code":"500"}}
+[litellm] first error: HTTP 429: {"error":{"message":"litellm.RateLimitError: RateLimitError: OpenAIException - injected by mock\n\nLiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.","type":"throttling_error","param":null,"code":"429"}}
+[litellm] first error: HTTP 500: {"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected by mock\n\nLiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.","type":"internal_server_error","param":null,"code":"500"}}
+[litellm] first error: HTTP 500: {"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected by mock\n\nLiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.","type":"internal_server_error","param":null,"code":"500"}}
+[litellm] first error: HTTP 500: {"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected by mock\n\nLiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.","type":"internal_server_error","param":null,"code":"500"}}
+[agentgateway] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[agentgateway] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentgateway] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[agentgateway] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[agentgateway] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[agentgateway] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[bifrost] first error: HTTP 500: {"is_bifrost_error":false,"status_code":500,"error":{"type":"api_error","code":"500","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","original_model
+[bifrost] first error: HTTP 500: {"is_bifrost_error":false,"status_code":500,"error":{"type":"api_error","code":"500","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","original_model
+[bifrost] first error: HTTP 500: {"is_bifrost_error":false,"status_code":500,"error":{"type":"api_error","code":"500","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","original_model
+[bifrost] first error: HTTP 500: {"is_bifrost_error":false,"status_code":500,"error":{"type":"api_error","code":"500","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","original_model
+[bifrost] first error: HTTP 429: {"is_bifrost_error":false,"status_code":429,"error":{"type":"rate_limit_error","code":"429","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","origina
+[bifrost] first error: HTTP 429: {"is_bifrost_error":false,"status_code":429,"error":{"type":"rate_limit_error","code":"429","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","origina
+[litellm] first error: Post "http://172.31.37.83:4000/v1/chat/completions": read tcp 172.31.40.117:39736->172.31.37.83:4000: read: connection reset by peer
+[litellm] first error: client-side drop: max in-flight reached

@@ -1,0 +1,18 @@
+[c8g.xlarge] gateway host 54.252.208.7 (arm64, 4 vCPU, $0.2076/hr); load generator 3.25.124.211
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.xlarge] pulling gateway images
+[c8g.xlarge] scenario linanthropic: mock LATENCY_MS=0 RESP_BYTES=1024
+[c8g.xlarge] direct linanthropic load=max ...
+[c8g.xlarge] direct linanthropic load=max rep=1: rps=77926 p50=0.27ms p99=1.80ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct linanthropic load=3000 ...
+[c8g.xlarge] direct linanthropic load=3000 rep=1: rps=2999 p50=0.27ms p99=0.89ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] litellm linanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm linanthropic load=max ...
+[c8g.xlarge] litellm linanthropic load=max rep=1: rps=342 p50=102.24ms p99=170.43ms success=100% gw cpu avg/peak=313/392% mem peak=5650MiB state=ok other-cpu=6% ena=0
+[c8g.xlarge] litellm linanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm linanthropic load=3000 ...
+[c8g.xlarge] litellm linanthropic load=3000 rep=1: rps=328 p50=73.97ms p99=196.88ms success=100% gw cpu avg/peak=374/402% mem peak=5659MiB state=ok other-cpu=6% ena=0
+[c8g.xlarge] done

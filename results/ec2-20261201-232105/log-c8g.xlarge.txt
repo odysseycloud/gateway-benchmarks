@@ -1,0 +1,9 @@
+[c8g.xlarge] gateway host 3.26.219.143 (arm64, 4 vCPU, $0.2076/hr); load generator 3.107.32.132
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.xlarge] pulling gateway images
+[c8g.xlarge] agentrouter: could not read its default config (aigw run --show-default); testing it with defaults
+[c8g.xlarge] scenario lin: mock LATENCY_MS=0 RESP_BYTES=1024
+Connection to 3.107.32.132 closed by remote host.
