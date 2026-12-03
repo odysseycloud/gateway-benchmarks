@@ -1,5 +1,7 @@
 # AI gateway benchmarks: agentgateway, Bifrost, Agent Router, LiteLLM
 
+**Results and write-up:** [AI gateway benchmark 2026: agentgateway vs Bifrost vs LiteLLM vs Agent Router](https://odysseycloud.io/blog/ai-gateway-benchmark-2026/) (charts, cost model and what we got wrong the first time).
+
 This kit puts four open-source AI gateways in front of the same mock LLM (OpenAI and Anthropic formats, normal and streaming). The mock's latency is fixed or drawn from a known range, so differences in the results come from the gateways. It runs locally (Docker / Colima) or on EC2 (Graviton and Intel side by side) and writes a results table, raw TSV, per-second CPU/memory and latency histograms.
 
 Gateways tested: **agentgateway** (Rust, Linux Foundation), **Bifrost** (Go, Maxim AI), **Agent Router** (formerly Envoy AI Gateway; Envoy + Go), **LiteLLM** (Python, with a Rust path for some routes). All are tested in their open-source form.
