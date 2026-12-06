@@ -52,7 +52,7 @@ run() {
                           GW_TYPES=c8g.xlarge SCENARIOS=realisticanthropic ANTHROPIC_REALISTIC_RATES="500 1000 2000" ;;
     bifrost-mem)     step "$1" GATEWAYS=bifrost GW_TYPES=r8g.xlarge GW_MEM_GIB=24 PRICE_OVERRIDE="r8g.xlarge=0" \
                           SCENARIOS=realistic REALISTIC_RATES=2000 ;;
-    scaling-ar)      step "$1" GATEWAYS=agentrouter GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
+    scaling-ar)      step "$1" GATEWAYS=agentrouter GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 PARALLEL=0 \
                           SCENARIOS="lin overhead" OVERHEAD_RATES="5000 10000 20000" ;;
     scaling)         step "$1" GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
                           SCENARIOS="lin overhead" OVERHEAD_RATES="5000 10000 20000" ;;
