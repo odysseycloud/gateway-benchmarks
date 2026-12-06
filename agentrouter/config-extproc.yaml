@@ -1,0 +1,125 @@
+# Agent Router (aigw run) config for the benchmarks: the same shape as its built-in default
+# (Gateway "aigw-run" on port 1975, one OpenAI-schema backend), pointed at the mock,
+# plus a BackendTrafficPolicy that lifts Envoy's default circuit-breaker limits
+# (1,024 connections / pending / parallel requests per backend),
+# PLUS the same limits raised on Agent Router's own body-processor cluster (ai-gateway-extproc-uds).
+# That cluster is generated after policies are applied, so no BackendTrafficPolicy or EnvoyPatchPolicy
+# reaches it (envoyproxy/gateway#9997). Envoy reads every circuit-breaker limit from its runtime as well
+# (circuit_breakers.<cluster>.<priority>.<setting>), so we set those runtime keys in Envoy's bootstrap
+# through an EnvoyProxy resource, a supported Envoy Gateway API that also works on Kubernetes.
+apiVersion: gateway.networking.k8s.io/v1
+kind: GatewayClass
+metadata:
+  name: aigw-run
+spec:
+  controllerName: gateway.envoyproxy.io/gatewayclass-controller
+  parametersRef:
+    group: gateway.envoyproxy.io
+    kind: EnvoyProxy
+    name: bench-extproc-limits
+    namespace: default
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: Gateway
+metadata:
+  name: aigw-run
+  namespace: default
+spec:
+  gatewayClassName: aigw-run
+  listeners:
+    - name: http
+      protocol: HTTP
+      port: 1975
+---
+apiVersion: aigateway.envoyproxy.io/v1beta1
+kind: AIGatewayRoute
+metadata:
+  name: aigw-run
+  namespace: default
+spec:
+  parentRefs:
+    - name: aigw-run
+      kind: Gateway
+      group: gateway.networking.k8s.io
+  rules:
+    - matches:
+        - headers:
+            - type: Exact
+              name: x-ai-eg-model
+              value: gpt-4o-mini
+      backendRefs:
+        - name: mock
+---
+apiVersion: aigateway.envoyproxy.io/v1beta1
+kind: AIServiceBackend
+metadata:
+  name: mock
+  namespace: default
+spec:
+  schema:
+    name: OpenAI
+    version: v1
+  backendRef:
+    name: mock
+    kind: Backend
+    group: gateway.envoyproxy.io
+---
+apiVersion: gateway.envoyproxy.io/v1alpha1
+kind: Backend
+metadata:
+  name: mock
+  namespace: default
+spec:
+  endpoints:
+    - fqdn:
+        hostname: mock
+        port: 8000
+---
+apiVersion: gateway.envoyproxy.io/v1alpha1
+kind: BackendTrafficPolicy
+metadata:
+  name: bench-circuit-breaker
+  namespace: default
+spec:
+  targetRefs:
+    - group: gateway.networking.k8s.io
+      kind: Gateway
+      name: aigw-run
+  circuitBreaker:
+    maxConnections: 65536
+    maxPendingRequests: 65536
+    maxParallelRequests: 65536
+---
+# Request bodies are buffered for model routing; Envoy's default per-connection buffer (32 KiB) rejects
+# large prompts with 413. Raise it the way the Agent Router docs do for large payloads.
+apiVersion: gateway.envoyproxy.io/v1alpha1
+kind: ClientTrafficPolicy
+metadata:
+  name: bench-buffer
+  namespace: default
+spec:
+  targetRefs:
+    - group: gateway.networking.k8s.io
+      kind: Gateway
+      name: aigw-run
+  connection:
+    bufferLimit: 50Mi
+---
+apiVersion: gateway.envoyproxy.io/v1alpha1
+kind: EnvoyProxy
+metadata:
+  name: bench-extproc-limits
+  namespace: default
+spec:
+  bootstrap:
+    type: JSONPatch
+    jsonPatches:
+      - op: add
+        path: /layered_runtime/layers/0/static_layer/circuit_breakers.ai-gateway-extproc-uds.default.max_connections
+        value: 65536
+      - op: add
+        path: /layered_runtime/layers/0/static_layer/circuit_breakers.ai-gateway-extproc-uds.default.max_pending_requests
+        value: 65536
+      - op: add
+        path: /layered_runtime/layers/0/static_layer/circuit_breakers.ai-gateway-extproc-uds.default.max_requests
+        value: 65536

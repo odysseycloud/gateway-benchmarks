@@ -45,6 +45,11 @@ def agg(h, g, s, l, col):
     rs = groups.get((h, g, s, str(l)), [])
     v = [f(r[col]) for r in rs if f(r[col]) is not None]
     return st.mean(v) if v else None
+def rng(h, g, s, l, col, minus=0.0):
+    """(low, high) across repeats, or None when there is only one run."""
+    rs = groups.get((h, g, s, str(l)), [])
+    v = [f(r[col]) - minus for r in rs if f(r[col]) is not None]
+    return (max(0.0, min(v)), max(v)) if len(v) > 1 else None
 def ok_row(r):
     """Clean = no crash and success >= 99.9 %. In the realistic scenario the mock fails 1% on purpose, so there
     clean = success within 0.5 points of the direct-to-mock baseline at the same rate on the same host."""
@@ -95,7 +100,7 @@ def finish(fig, name, title, sub, note=None):
     nl = sub.count("\n")
     fig.tight_layout(rect=(0, (0.05 + 0.03 * note.count("\n")) if note else 0, 1, 0.88 - 0.05 * nl))
     fig.savefig(os.path.join(out, name), dpi=200, facecolor="white"); plt.close(fig)
-def bars(ax, names, vals, fmt, notes=None, horizontal=True):
+def bars(ax, names, vals, fmt, notes=None, horizontal=True, errs=None):
     pos = range(len(names))
     for i, (g, v) in enumerate(zip(names, vals)):
         if v is None:
@@ -104,7 +109,9 @@ def bars(ax, names, vals, fmt, notes=None, horizontal=True):
             continue
         if horizontal:
             ax.barh(i, v, color=COLOR[g], height=0.62, edgecolor="white", linewidth=2)
-            ax.text(v, i, "  " + fmt(v), va="center", ha="left", color=INK, fontsize=9)
+            e = (errs or {}).get(g)
+            if e: ax.errorbar(v, i, xerr=[[v - e[0]], [e[1] - v]], fmt="none", ecolor=INK, elinewidth=1, capsize=4)
+            ax.text(max(v, e[1] if e else v), i, "  " + fmt(v), va="center", ha="left", color=INK, fontsize=9)
         else:
             ax.bar(i, v, color=COLOR[g], width=0.62, edgecolor="white", linewidth=2)
             ax.text(i, v, fmt(v), ha="center", va="bottom", color=INK, fontsize=9)
@@ -123,11 +130,12 @@ if any(r["scenario"] == "lin" for r in rows):
     d = agg(host, "direct", "lin", "max", "rps")
     for g, v in zip(gws, vals): rec("1-max-throughput", host=host, gateway=g, value=v, unit="req/s")
     fig, ax = plt.subplots(figsize=(10, 4.2))
-    bars(ax, gws, vals, lambda v: f"{v:,.0f} req/s")
+    errs = {g: rng(host, g, "lin", "max", "rps") for g in gws}
+    bars(ax, gws, vals, lambda v: f"{v:,.0f} req/s", errs=errs)
     ax.set_xlabel("requests per second (higher is better)"); ax.set_xlim(0, max(v for v in vals if v) * 1.22)
     finish(fig, "1-max-throughput.png", "Maximum throughput through one gateway",
            f"Lin Sun's method: fortio, 32 connections, instant mock LLM, 1 KB request and response. {H}, 4 vCPU. Mean of repeats.",
-           f"Direct to the mock, no gateway: {d:,.0f} req/s." if d else None)
+           (f"Direct to the mock, no gateway: {d:,.0f} req/s. " if d else "") + ("Whiskers show the lowest and highest of the repeated runs." if any(errs.values()) else "") or None)
     summary.append(("Max throughput, " + H, {LABEL[g]: (f"{v:,.0f} req/s" if v else "n/a") for g, v in zip(gws, vals)}))
 
 # 2. Lin method: latency at 3000 QPS
@@ -156,7 +164,7 @@ if any(r["scenario"] == "lin" and r["load"] == "3000" for r in rows):
 rates = sorted({int(r["load"]) for r in rows if r["scenario"] == "overhead"})
 if rates:
     fig, axes = plt.subplots(1, len(rates), figsize=(4 * len(rates), 3.9), sharey=True)
-    axes = axes if len(rates) > 1 else [axes]; tops = []
+    axes = axes if len(rates) > 1 else [axes]; tops = []; any_err = False
     for ax, L in zip(axes, rates):
         base = agg(host, "direct", "overhead", L, "p99")
         vals, notes = [], {}
@@ -166,14 +174,17 @@ if rates:
             else:
                 v = None; notes[g] = status(host, g, "overhead", L)
             vals.append(v); rec("3-added-p99", host=host, gateway=g, rate=L, value=v, unit="ms", status=status(host, g, "overhead", L))
-        bars(ax, gws, vals, lambda v: f"+{v:.1f} ms", notes)
+        errs3 = {g: rng(host, g, "overhead", L, "p99", minus=base) for g in gws if base is not None and clean(host, g, "overhead", L)}
+        any_err = any_err or any(errs3.values())
+        bars(ax, gws, vals, lambda v: f"+{v:.1f} ms", notes, errs=errs3)
         tops.append(max([v for v in vals if v is not None] or [1]))
         ax.set_title(f"{L:,} req/s", fontsize=11, loc="left")
         ax.set_xlabel("added p99, ms")
     for ax in axes: ax.set_xlim(0, max(tops) * 1.45)   # one shared scale across rates
     finish(fig, "3-added-p99-latency.png", "Latency each gateway adds at the 99th percentile",
            f"Fixed request rate, 60 ms mock LLM, 1 KB requests, 60 s after warm-up. Gateway p99 minus direct-to-mock p99. {H}.",
-           "All panels share one scale. Includes ~0.1-0.3 ms of in-AZ network that every gateway pays equally.")
+           "All panels share one scale. Includes ~0.1-0.3 ms of in-AZ network that every gateway pays equally."
+           + (" Whiskers show the lowest and highest of the repeated runs (direct baseline mean subtracted)." if any_err else ""))
 
 # 4. Realistic: success vs rate
 rr = sorted({int(r["load"]) for r in rows if r["scenario"] == "realistic"})

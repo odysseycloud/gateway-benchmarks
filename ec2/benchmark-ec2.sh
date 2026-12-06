@@ -27,6 +27,9 @@
 #         OVERHEAD_RATES="500 2000 5000"  REALISTIC_RATES="200 1000 2000"  DURATION=60s  WARMUP=10s
 #         PARALLEL=1  KEEP=1 (leave instances running)  HEADLINE_REPEATS=3 (repeat lin + top overhead/realistic rates)
 #         QUICK=1  smoke test of the whole pipeline: one host (c8g.xlarge), short runs, low rates. ~25 min, < US$1.
+#         AR_TUNED=2 also raise the limit on Agent Router's own body-processor cluster (ai-gateway-extproc-uds)
+#                   through Envoy runtime keys in its bootstrap (agentrouter/config-extproc.yaml). Falls back to 1.
+#         GW_MEM_GIB=6 (default) memory limit per gateway; GW_MEM_PER_VCPU=1.5 scales it with the host's vCPUs.
 #         AR_TUNED=1 (default) raise Agent Router's Envoy circuit-breaker limits (default 1024 concurrent requests per
 #                   backend) so it is not capped by a default. Falls back to the default config if the tuned one fails.
 #
@@ -104,7 +107,8 @@ price_of() {
   case $t in
     c7g.xlarge) echo 0.1887;; c8g.xlarge) echo 0.2076;; c7i.xlarge) echo 0.2331;;
     c7a.xlarge) echo 0.2603;; c6a.xlarge) echo 0.1998;; c6i.xlarge) echo 0.2220;;
-    c7g.4xlarge) echo 0.7549;; *) echo "";;
+    c7g.4xlarge) echo 0.7549;; c7g.8xlarge) echo 1.5098;;
+    c8g.2xlarge) echo 0.4152;; c8g.4xlarge) echo 0.8304;; *) echo "";;
   esac
 }
 
@@ -344,7 +348,9 @@ run_pair() { # index
     for svc in agentgateway bifrost litellm agentrouter; do
       printf '  %s:\n    network_mode: host\n    ports: !reset []\n    extra_hosts: ["mock:%s"]\n' "$svc" "$lpriv"
     done; } | rsh "$gip" "cat > kit/ec2-override.yml"
-  local DC="cd kit && sudo PLATFORM=$(plat "$arch") GW_CPUS=$vcpu GW_MEM=6g BIFROST_GOMEMLIMIT=5400MiB LITELLM_WORKERS=$vcpu LITELLM_IMAGE=${LITELLM_IMAGE:-ghcr.io/berriai/litellm@sha256:83ead050a8e93842f3468a6cad3c43a0abb267915cdc84a0db8354cfd42dfd7c} ${AGW_IMAGE:+AGW_IMAGE=$AGW_IMAGE} ${BIFROST_IMAGE:+BIFROST_IMAGE=$BIFROST_IMAGE} ${AR_IMAGE:+AR_IMAGE=$AR_IMAGE} LITELLM_RUST_FIRST=${LITELLM_RUST_FIRST:-} LITELLM_MASTER_KEY=${LITELLM_MASTER_KEY:-} LITELLM_CONFIG=${LITELLM_CONFIG:-./litellm/config.yaml} docker compose -f docker-compose.yml -f ec2-override.yml --profile litellm"
+  local memg; memg=${GW_MEM_GIB:-$(awk -v v="$vcpu" -v p="${GW_MEM_PER_VCPU:-0}" 'BEGIN{print (p>0 ? v*p : 6)}')}
+  local memmib; memmib=$(awk -v g="$memg" 'BEGIN{printf "%d", g*1024}')
+  local DC="cd kit && sudo PLATFORM=$(plat "$arch") GW_CPUS=$vcpu GW_MEM=${memmib}m BIFROST_GOMEMLIMIT=$((memmib*9/10))MiB LITELLM_WORKERS=$vcpu LITELLM_IMAGE=${LITELLM_IMAGE:-ghcr.io/berriai/litellm@sha256:83ead050a8e93842f3468a6cad3c43a0abb267915cdc84a0db8354cfd42dfd7c} ${AGW_IMAGE:+AGW_IMAGE=$AGW_IMAGE} ${BIFROST_IMAGE:+BIFROST_IMAGE=$BIFROST_IMAGE} ${AR_IMAGE:+AR_IMAGE=$AR_IMAGE} LITELLM_RUST_FIRST=${LITELLM_RUST_FIRST:-} LITELLM_MASTER_KEY=${LITELLM_MASTER_KEY:-} LITELLM_CONFIG=${LITELLM_CONFIG:-./litellm/config.yaml} docker compose -f docker-compose.yml -f ec2-override.yml --profile litellm"
   echo "[$t] pulling gateway images"
   rsh "$gip" "$DC pull -q $GATEWAYS" >/dev/null 2>&1
 
@@ -353,7 +359,11 @@ run_pair() { # index
   local ar_cfg="-" DC_AR="$DC"
   if [[ " $GATEWAYS " == *" agentrouter "* ]]; then
     ar_cfg=default
-    if [[ "$AR_TUNED" == "1" && -f agentrouter/config-tuned.yaml ]]; then
+    if [[ "$AR_TUNED" == "2" && -f agentrouter/config-extproc.yaml ]]; then
+      printf 'services:\n  agentrouter:\n    command: ["run", "/aigw/config.yaml"]\n    volumes: ["./agentrouter/config-extproc.yaml:/aigw/config.yaml:ro"]\n' | rsh "$gip" "cat > kit/ar-tuned.yml"
+      ar_cfg=extproc; DC_AR="$DC -f ar-tuned.yml"
+      echo "[$t] agentrouter: agentrouter/config-extproc.yaml (raised limits, including its ai-gateway-extproc-uds cluster)"
+    elif [[ "$AR_TUNED" != "0" && -f agentrouter/config-tuned.yaml ]]; then
       printf 'services:\n  agentrouter:\n    command: ["run", "/aigw/config.yaml"]\n    volumes: ["./agentrouter/config-tuned.yaml:/aigw/config.yaml:ro"]\n' | rsh "$gip" "cat > kit/ar-tuned.yml"
       ar_cfg=tuned; DC_AR="$DC -f ar-tuned.yml"
       echo "[$t] agentrouter: agentrouter/config-tuned.yaml (its default routing plus raised circuit-breaker limits)"
@@ -397,7 +407,15 @@ run_pair() { # index
             else hb="{\\\"model\\\":\\\"$model\\\",\\\"messages\\\":[{\\\"role\\\":\\\"user\\\",\\\"content\\\":\\\"hi\\\"}]}"; fi
             hc="for k in \$(seq 1 90); do c=\$(curl -s -o /tmp/hc -w '%{http_code}' -H 'Content-Type: application/json' $AUTHH -d \"$hb\" localhost:$port$path); [ \"\$c\" = 200 ] && exit 0; sleep 2; done; echo \"last status \$c: \$(head -c 300 /tmp/hc)\"; exit 1"
             healthy=0; rsh "$gip" "$hc" && healthy=1
-            if (( !healthy )) && [[ "$g" == agentrouter && "$ar_cfg" == tuned ]]; then
+            if (( !healthy )) && [[ "$g" == agentrouter && "$ar_cfg" == extproc ]]; then
+              echo "[$t] !! agentrouter did not answer with the extproc runtime limits; falling back to the tuned config. Logs:"
+              rsh "$gip" "$GDC logs --tail 30 $g" || true
+              printf 'services:\n  agentrouter:\n    command: ["run", "/aigw/config.yaml"]\n    volumes: ["./agentrouter/config-tuned.yaml:/aigw/config.yaml:ro"]\n' | rsh "$gip" "cat > kit/ar-tuned.yml"
+              ar_cfg=tuned-fallback
+              rsh "$gip" "$GDC up -d --no-deps --force-recreate $g" >/dev/null 2>&1
+              rsh "$gip" "$hc" && healthy=1
+            fi
+            if (( !healthy )) && [[ "$g" == agentrouter && "$ar_cfg" == tuned* ]]; then
               echo "[$t] !! agentrouter did not answer with the raised circuit-breaker limits; falling back to its default config. Logs:"
               rsh "$gip" "$GDC logs --tail 20 $g" || true
               ar_cfg=default-fallback; DC_AR=$DC; GDC=$DC
@@ -409,6 +427,16 @@ run_pair() { # index
               continue
             fi
             cid=$(rsh "$gip" "$GDC ps -q $g")
+            if [[ "$g" == agentrouter ]]; then
+              # Evidence of the limits Envoy is actually using: its runtime and the extproc cluster's stats.
+              # (aigw runs Envoy with host networking; find its admin port from the listening sockets.)
+              rsh "$gip" 'for ap in $(sudo ss -ltnpH 2>/dev/null | grep -i envoy | grep -o "127.0.0.1:[0-9]*" | cut -d: -f2 | sort -u) 19000; do
+                  curl -fs "localhost:$ap/ready" >/dev/null 2>&1 || continue
+                  echo "admin port $ap"; echo "--- runtime (circuit_breakers keys)"; curl -s "localhost:$ap/runtime" | grep -A3 circuit_breakers || echo "(none)"
+                  echo "--- extproc cluster thresholds"; curl -s "localhost:$ap/clusters" | grep -i "extproc" | grep -i "max_\|priority" | head -20
+                  echo "--- extproc overflow counters"; curl -s "localhost:$ap/stats" | grep -i "extproc" | grep -i "overflow\|remaining\|cx_open\|rq_open" | head -20
+                  break; done' >"$OUTDIR/gwlogs/$rid.envoy-limits.txt" 2>&1 || true
+            fi
             if [[ "$g" == "litellm" ]]; then
               hdrs=$(rsh "$gip" "curl -s -D - -o /dev/null -H 'Content-Type: application/json' $AUTHH -d \"$hb\" localhost:$port$path | tr -d '\r'" 2>/dev/null || true)
               rust=$(awk 'tolower($1)=="x-litellm-rust:"{print $2}' <<<"$hdrs"); lver=$(awk 'tolower($1)=="x-litellm-version:"{print $2}' <<<"$hdrs")
@@ -448,6 +476,12 @@ run_pair() { # index
               | awk '{ if ($2=="true") print "oom"; else if ($1!="true") print "exited:"$3; else if ($4+0>0) print "restarted"; else print "ok" }')
             [[ -z "$gstate" ]] && gstate=unknown
             { echo "=== first 150 lines (startup) ==="; rsh "$gip" "sudo docker logs $cid 2>&1 | head -150"; echo "=== last 300 lines ==="; rsh "$gip" "sudo docker logs --tail 300 $cid 2>&1"; } >"$OUTDIR/gwlogs/$rid.log" 2>&1 || true
+            if [[ "$g" == agentrouter ]]; then   # after the test: did any cluster hit a circuit breaker?
+              rsh "$gip" 'for ap in $(sudo ss -ltnpH 2>/dev/null | grep -i envoy | grep -o "127.0.0.1:[0-9]*" | cut -d: -f2 | sort -u) 19000; do
+                  curl -fs "localhost:$ap/ready" >/dev/null 2>&1 || continue
+                  echo "--- after the test: circuit-breaker overflows by cluster"; curl -s "localhost:$ap/stats" | grep -E "upstream_(rq_pending|rq|cx)_overflow|_overflow:" | grep -v ": 0$" || echo "(no overflows)"
+                  break; done' >>"$OUTDIR/gwlogs/$rid.envoy-limits.txt" 2>&1 || true
+            fi
             # LiteLLM: which server answered. Its Rust gateway logs each request as litellm_gateway request_log;
             # its Python server logs uvicorn "POST" lines. (The x-litellm-rust header is not reliable across versions.)
             if [[ "$g" == litellm ]]; then
@@ -477,7 +511,7 @@ run_pair() { # index
     done
   done
   {
-    echo "- Agent Router circuit-breaker config: $ar_cfg (tuned = maxConnections/maxPendingRequests/maxParallelRequests 65536)"
+    echo "- Agent Router circuit-breaker config: $ar_cfg (tuned = maxConnections/maxPendingRequests/maxParallelRequests 65536 towards the model; extproc = the same, plus 65536 on its ai-gateway-extproc-uds cluster through Envoy runtime keys)"
     echo "- fortio: \`$(rsh "$lip" "sudo docker image inspect --format '{{index .RepoDigests 0}}' fortio/fortio:latest" 2>/dev/null || echo unknown)\`"
     echo "- Gateway order on this host: $(rotate "$i")"
     echo

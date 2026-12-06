@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# Follow-up runs that close the open questions from the first write-up.
+#
+#   ./ec2/gap-runs.sh ar-check        ~20 min  Agent Router, Graviton4, streaming at 2,000 req/s, extproc limit raised.
+#                                              Run this first: it shows whether the raised limit takes effect.
+#   ./ec2/gap-runs.sh smoke           ~25 min  Quick pass of every gateway on the latest releases (catches config breaks).
+#   ./ec2/gap-runs.sh main            ~2.5 h   Everything again on the latest releases, all three chips.
+#   ./ec2/gap-runs.sh ar-extproc      ~45 min  Agent Router, all three chips, with its extproc limit raised.
+#   ./ec2/gap-runs.sh litellm-rust    ~45 min  /v1/messages: agentgateway, Bifrost, LiteLLM's Rust gateway (latest).
+#   ./ec2/gap-runs.sh litellm-noretry ~15 min  LiteLLM Rust gateway streaming with retries off: does it stay on Rust?
+#   ./ec2/gap-runs.sh bifrost-mem     ~15 min  Bifrost streaming at 2,000 req/s with 24 GB: leak, or just a bigger footprint?
+#   ./ec2/gap-runs.sh scaling         ~1 h     All gateways on 8 and 16 vCPU (memory scaled 1.5 GB per vCPU).
+#   ./ec2/gap-runs.sh all                      All of the above, one after another.
+#
+# Each step writes its own results/ec2-<timestamp>/ folder. Steps can run side by side in separate terminals
+# if your EC2 vCPU quota in ap-southeast-2 allows it (the script checks the quota before it starts).
+# Usage: AWS_PROFILE=<profile> ./ec2/gap-runs.sh <step>
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+# Latest releases as of 6 Dec 2026. The run records the exact digests in environment.md.
+export AGW_IMAGE=${AGW_IMAGE:-cr.agentgateway.dev/agentgateway:v1.8.1}
+export BIFROST_IMAGE=${BIFROST_IMAGE:-maximhq/bifrost:v2.8.0}
+export LITELLM_IMAGE=${LITELLM_IMAGE:-ghcr.io/berriai/litellm:v1.112.2}
+# Agent Router v1.3.0 (18 Nov 2026) is still the latest release: docker-compose.yml already pins it.
+
+B=./ec2/benchmark-ec2.sh
+RUST="LITELLM_RUST_FIRST=1 LITELLM_MASTER_KEY=sk-benchmark"
+
+step() {
+  echo; echo "######## $1"; shift
+  env "$@" "$B"
+}
+
+run() {
+  case $1 in
+    ar-check)        step "$1" GATEWAYS=agentrouter AR_TUNED=2 GW_TYPES=c8g.xlarge SCENARIOS=realistic REALISTIC_RATES=2000 HEADLINE_REPEATS=1 ;;
+    smoke)           step "$1" QUICK=1 ;;
+    main)            step "$1" ;;
+    ar-extproc)      step "$1" GATEWAYS=agentrouter AR_TUNED=2 SCENARIOS="lin overhead realistic largeprompt" ;;
+    litellm-rust)    step "$1" GATEWAYS="agentgateway bifrost litellm" $RUST LITELLM_CONFIG=./litellm/config-rustfirst.yaml \
+                          SCENARIOS="linanthropic anthropic realisticanthropic" ANTHROPIC_RATES="500 2000 5000" ;;
+    litellm-noretry) step "$1" GATEWAYS=litellm $RUST LITELLM_CONFIG=./litellm/config-rustfirst-noretry.yaml \
+                          GW_TYPES=c8g.xlarge SCENARIOS=realisticanthropic ANTHROPIC_REALISTIC_RATES="500 1000 2000" ;;
+    bifrost-mem)     step "$1" GATEWAYS=bifrost GW_TYPES=r8g.xlarge GW_MEM_GIB=24 PRICE_OVERRIDE="r8g.xlarge=0" \
+                          SCENARIOS=realistic REALISTIC_RATES=2000 ;;
+    scaling)         step "$1" GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
+                          SCENARIOS="lin overhead" OVERHEAD_RATES="5000 10000 20000" ;;
+    all) for s in ar-check smoke main ar-extproc litellm-rust litellm-noretry bifrost-mem scaling; do run "$s"; done ;;
+    *) sed -n '2,17p' "$0"; exit 1 ;;
+  esac
+}
+run "${1:-}"
