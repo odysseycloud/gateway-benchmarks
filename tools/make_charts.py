@@ -78,8 +78,15 @@ plt.rcParams.update({"font.size": 10, "axes.edgecolor": GRID, "axes.labelcolor":
                      "ytick.color": MUTED, "axes.titlesize": 13, "axes.titleweight": "bold", "axes.titlecolor": INK,
                      "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": GRID,
                      "grid.linewidth": 0.8, "axes.axisbelow": True, "text.parse_math": False})
+BETTER = {"1": "higher", "2": "lower", "3": "lower", "4": "higher", "5": "lower", "6": "lower",
+          "7": "lower", "8": "lower", "9": "lower"}   # chart 10 says it per panel
 def finish(fig, name, title, sub, note=None):
     fig.suptitle(title, x=0.01, ha="left", fontsize=14, fontweight="bold", color=INK, y=0.995)
+    b = BETTER.get(name.split("-")[0])
+    if b:
+        fig.text(0.99, 0.985, ("\u2191 Higher" if b == "higher" else "\u2193 Lower") + " is better", ha="right", va="top",
+                 fontsize=10, fontweight="bold", color="white",
+                 bbox=dict(boxstyle="round,pad=0.35", fc="#1E7B4F", ec="none"))
     width = int(fig.get_figwidth() * 14)
     sub = "\n".join(textwrap.wrap(sub, width))
     fig.text(0.01, 0.935, sub, ha="left", va="top", fontsize=9.5, color=MUTED)
@@ -149,7 +156,7 @@ if any(r["scenario"] == "lin" and r["load"] == "3000" for r in rows):
 rates = sorted({int(r["load"]) for r in rows if r["scenario"] == "overhead"})
 if rates:
     fig, axes = plt.subplots(1, len(rates), figsize=(4 * len(rates), 3.9), sharey=True)
-    axes = axes if len(rates) > 1 else [axes]
+    axes = axes if len(rates) > 1 else [axes]; tops = []
     for ax, L in zip(axes, rates):
         base = agg(host, "direct", "overhead", L, "p99")
         vals, notes = [], {}
@@ -160,12 +167,13 @@ if rates:
                 v = None; notes[g] = status(host, g, "overhead", L)
             vals.append(v); rec("3-added-p99", host=host, gateway=g, rate=L, value=v, unit="ms", status=status(host, g, "overhead", L))
         bars(ax, gws, vals, lambda v: f"+{v:.1f} ms", notes)
-        top = max([v for v in vals if v is not None] or [1])
-        ax.set_xlim(0, top * 1.45); ax.set_title(f"{L:,} req/s", fontsize=11, loc="left")
+        tops.append(max([v for v in vals if v is not None] or [1]))
+        ax.set_title(f"{L:,} req/s", fontsize=11, loc="left")
         ax.set_xlabel("added p99, ms")
+    for ax in axes: ax.set_xlim(0, max(tops) * 1.45)   # one shared scale across rates
     finish(fig, "3-added-p99-latency.png", "Latency each gateway adds at the 99th percentile",
            f"Fixed request rate, 60 ms mock LLM, 1 KB requests, 60 s after warm-up. Gateway p99 minus direct-to-mock p99. {H}.",
-           "Each panel has its own scale. Includes ~0.1-0.3 ms of in-AZ network that every gateway pays equally.")
+           "All panels share one scale. Includes ~0.1-0.3 ms of in-AZ network that every gateway pays equally.")
 
 # 4. Realistic: success vs rate
 rr = sorted({int(r["load"]) for r in rows if r["scenario"] == "realistic"})
@@ -341,7 +349,7 @@ if any(r["scenario"] == "linanthropic" for r in rows):
             ax.barh(i, v, color=COLOR[g], height=0.62, edgecolor="white", linewidth=2); ax.text(v, i, "  " + fmt(v), va="center", fontsize=9, color=INK)
         ax.set_yticks(range(len(ag))); ax.set_yticklabels([lab[g] for g in ag]); ax.set_ylim(len(ag) - 0.35, -0.6)
         ax.grid(axis="y", visible=False); ax.set_xlim(0, max(v for v in vals if v) * 1.3); ax.set_xlabel(xl)
-        ax.set_title("Max throughput" if load == "max" else "Latency at 3,000 req/s", fontsize=11, loc="left")
+        ax.set_title("Max throughput  (\u2191 higher is better)" if load == "max" else "Latency at 3,000 req/s  (\u2193 lower is better)", fontsize=11, loc="left", color=INK)
         if load == "max":
             from matplotlib.ticker import FuncFormatter, MaxNLocator
             ax.xaxis.set_major_locator(MaxNLocator(5)); ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v/1000:.0f}k" if v else "0"))
