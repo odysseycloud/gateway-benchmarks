@@ -61,7 +61,9 @@ services:
       # Rust front door (LiteLLM >= 1.112.0): Rust owns the port and answers the /v1/messages requests it admits
       # (they must carry the master key), forwarding everything else to Python. Off unless set.
       LITELLM_RUST_FIRST: ${LITELLM_RUST_FIRST:-}
-      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY:-}
+      # Passed through only when set. From 1.112.2 an empty value counts as a master key of "" and every request
+      # gets 401, so with no key set the variable must be absent (no auth, like the other gateways).
+      LITELLM_MASTER_KEY:
     volumes: ["${LITELLM_CONFIG:-./litellm/config.yaml}:/app/config.yaml:ro"]
     ports: ["4000:4000"]
     depends_on: [mock]

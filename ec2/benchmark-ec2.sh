@@ -350,7 +350,7 @@ run_pair() { # index
     done; } | rsh "$gip" "cat > kit/ec2-override.yml"
   local memg; memg=${GW_MEM_GIB:-$(awk -v v="$vcpu" -v p="${GW_MEM_PER_VCPU:-0}" 'BEGIN{print (p>0 ? v*p : 6)}')}
   local memmib; memmib=$(awk -v g="$memg" 'BEGIN{printf "%d", g*1024}')
-  local DC="cd kit && sudo PLATFORM=$(plat "$arch") GW_CPUS=$vcpu GW_MEM=${memmib}m BIFROST_GOMEMLIMIT=$((memmib*9/10))MiB LITELLM_WORKERS=$vcpu LITELLM_IMAGE=${LITELLM_IMAGE:-ghcr.io/berriai/litellm@sha256:83ead050a8e93842f3468a6cad3c43a0abb267915cdc84a0db8354cfd42dfd7c} ${AGW_IMAGE:+AGW_IMAGE=$AGW_IMAGE} ${BIFROST_IMAGE:+BIFROST_IMAGE=$BIFROST_IMAGE} ${AR_IMAGE:+AR_IMAGE=$AR_IMAGE} LITELLM_RUST_FIRST=${LITELLM_RUST_FIRST:-} LITELLM_MASTER_KEY=${LITELLM_MASTER_KEY:-} LITELLM_CONFIG=${LITELLM_CONFIG:-./litellm/config.yaml} docker compose -f docker-compose.yml -f ec2-override.yml --profile litellm"
+  local DC="cd kit && sudo PLATFORM=$(plat "$arch") GW_CPUS=$vcpu GW_MEM=${memmib}m BIFROST_GOMEMLIMIT=$((memmib*9/10))MiB LITELLM_WORKERS=$vcpu LITELLM_IMAGE=${LITELLM_IMAGE:-ghcr.io/berriai/litellm@sha256:83ead050a8e93842f3468a6cad3c43a0abb267915cdc84a0db8354cfd42dfd7c} ${AGW_IMAGE:+AGW_IMAGE=$AGW_IMAGE} ${BIFROST_IMAGE:+BIFROST_IMAGE=$BIFROST_IMAGE} ${AR_IMAGE:+AR_IMAGE=$AR_IMAGE} LITELLM_RUST_FIRST=${LITELLM_RUST_FIRST:-} ${LITELLM_MASTER_KEY:+LITELLM_MASTER_KEY=$LITELLM_MASTER_KEY} LITELLM_CONFIG=${LITELLM_CONFIG:-./litellm/config.yaml} docker compose -f docker-compose.yml -f ec2-override.yml --profile litellm"
   echo "[$t] pulling gateway images"
   rsh "$gip" "$DC pull -q $GATEWAYS" >/dev/null 2>&1
 
