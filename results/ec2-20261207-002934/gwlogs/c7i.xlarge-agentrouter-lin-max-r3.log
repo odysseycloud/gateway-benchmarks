@@ -1,0 +1,8 @@
+=== first 150 lines (startup) ===
+time=2026-12-06T13:36:23.894Z level=WARN msg="Files/Batch API id encryption seed is set to the well-known default value; this allows anyone who knows this public default to decrypt and forge file and batch ids. Set the Helm value controller.fileIDEncryption.seed (or --fileIDEncryptionSeed when running without the controller) to a secret, randomly-generated value before exposing this gateway to untrusted or multi-tenant clients."
+AI Gateway External Processor is ready
+Envoy AI Gateway listening on http://localhost:1975 (admin http://localhost:29513) after 2s
+=== last 300 lines ===
+time=2026-12-06T13:36:23.894Z level=WARN msg="Files/Batch API id encryption seed is set to the well-known default value; this allows anyone who knows this public default to decrypt and forge file and batch ids. Set the Helm value controller.fileIDEncryption.seed (or --fileIDEncryptionSeed when running without the controller) to a secret, randomly-generated value before exposing this gateway to untrusted or multi-tenant clients."
+AI Gateway External Processor is ready
+Envoy AI Gateway listening on http://localhost:1975 (admin http://localhost:29513) after 2s

@@ -1,0 +1,56 @@
+=== first 150 lines (startup) ===
+2026/12/06 13:52:30 maxprocs: Updating GOMAXPROCS=4: determined from CPU quota
+
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║   ██████╗ ██╗███████╗██████╗  ██████╗ ███████╗████████╗   ║
+║   ██╔══██╗██║██╔════╝██╔══██╗██╔═══██╗██╔════╝╚══██╔══╝   ║
+║   ██████╔╝██║█████╗  ██████╔╝██║   ██║███████╗   ██║      ║
+║   ██╔══██╗██║██╔══╝  ██╔══██╗██║   ██║╚════██║   ██║      ║
+║   ██████╔╝██║██║     ██║  ██║╚██████╔╝███████║   ██║      ║
+║   ╚═════╝ ╚═╝╚═╝     ╚═╝  ╚═╝ ╚═════╝ ╚══════╝   ╚═╝      ║
+║                                                           ║
+║═══════════════════════════════════════════════════════════║
+║                          v2.8.0                           ║
+║═══════════════════════════════════════════════════════════║
+║                 The Fastest LLM Gateway                   ║
+║═══════════════════════════════════════════════════════════║
+║             https://github.com/maximhq/bifrost            ║
+╚═══════════════════════════════════════════════════════════╝
+
+{"level":"warn","time":"2026-12-06T13:52:31Z","message":"config store is nil, skipping token refresh worker"}
+{"level":"warn","time":"2026-12-06T13:52:31Z","message":"per-user OAuth sweep worker not started: provider or config store is nil"}
+{"level":"warn","time":"2026-12-06T13:52:31Z","message":"per-user headers credential sweep worker not started: provider or config store is nil"}
+{"level":"warn","time":"2026-12-06T13:52:32Z","message":"governance plugin requires config store to persist data, running in memory only mode"}
+{"level":"error","time":"2026-12-06T13:52:32Z","message":"failed to initialize governance plugin: failed to initialize governance store: failed to load governance data from config memory: governance config is nil"}
+{"level":"warn","time":"2026-12-06T13:52:32Z","message":"batch accounting sweeper not wired: logging plugin not found (err=plugin logging not found)"}
+{"level":"error","time":"2026-12-06T13:52:32Z","message":"auth middleware requires config store, skipping auth middleware initialization"}
+{"level":"warn","time":"2026-12-06T13:52:32Z","message":"[Bifrost MCP] the Bifrost MCP spec is unavailable: the Bifrost MCP needs bifrost_url set: its tool calls address Bifrost through that URL"}
+=== last 300 lines ===
+2026/12/06 13:52:30 maxprocs: Updating GOMAXPROCS=4: determined from CPU quota
+
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║   ██████╗ ██╗███████╗██████╗  ██████╗ ███████╗████████╗   ║
+║   ██╔══██╗██║██╔════╝██╔══██╗██╔═══██╗██╔════╝╚══██╔══╝   ║
+║   ██████╔╝██║█████╗  ██████╔╝██║   ██║███████╗   ██║      ║
+║   ██╔══██╗██║██╔══╝  ██╔══██╗██║   ██║╚════██║   ██║      ║
+║   ██████╔╝██║██║     ██║  ██║╚██████╔╝███████║   ██║      ║
+║   ╚═════╝ ╚═╝╚═╝     ╚═╝  ╚═╝ ╚═════╝ ╚══════╝   ╚═╝      ║
+║                                                           ║
+║═══════════════════════════════════════════════════════════║
+║                          v2.8.0                           ║
+║═══════════════════════════════════════════════════════════║
+║                 The Fastest LLM Gateway                   ║
+║═══════════════════════════════════════════════════════════║
+║             https://github.com/maximhq/bifrost            ║
+╚═══════════════════════════════════════════════════════════╝
+
+{"level":"warn","time":"2026-12-06T13:52:31Z","message":"config store is nil, skipping token refresh worker"}
+{"level":"warn","time":"2026-12-06T13:52:31Z","message":"per-user OAuth sweep worker not started: provider or config store is nil"}
+{"level":"warn","time":"2026-12-06T13:52:31Z","message":"per-user headers credential sweep worker not started: provider or config store is nil"}
+{"level":"warn","time":"2026-12-06T13:52:32Z","message":"governance plugin requires config store to persist data, running in memory only mode"}
+{"level":"error","time":"2026-12-06T13:52:32Z","message":"failed to initialize governance plugin: failed to initialize governance store: failed to load governance data from config memory: governance config is nil"}
+{"level":"warn","time":"2026-12-06T13:52:32Z","message":"batch accounting sweeper not wired: logging plugin not found (err=plugin logging not found)"}
+{"level":"error","time":"2026-12-06T13:52:32Z","message":"auth middleware requires config store, skipping auth middleware initialization"}
+{"level":"warn","time":"2026-12-06T13:52:32Z","message":"[Bifrost MCP] the Bifrost MCP spec is unavailable: the Bifrost MCP needs bifrost_url set: its tool calls address Bifrost through that URL"}

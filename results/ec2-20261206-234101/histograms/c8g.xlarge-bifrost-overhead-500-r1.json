@@ -1,0 +1,85 @@
+{
+ "latency_ms": [
+  {
+   "lo_ms": 60.5,
+   "hi_ms": 61,
+   "count": 3242
+  },
+  {
+   "lo_ms": 61,
+   "hi_ms": 61.5,
+   "count": 1044
+  },
+  {
+   "lo_ms": 61.5,
+   "hi_ms": 62,
+   "count": 699
+  },
+  {
+   "lo_ms": 62,
+   "hi_ms": 63,
+   "count": 7
+  },
+  {
+   "lo_ms": 63,
+   "hi_ms": 65,
+   "count": 6
+  },
+  {
+   "lo_ms": 65,
+   "hi_ms": 70,
+   "count": 2
+  }
+ ],
+ "latency_percentiles_ms": {
+  "max": 66.838,
+  "p50": 60.84,
+  "p90": 61.564,
+  "p99": 61.685,
+  "p99.9": 63.836,
+  "p99.99": 65.977
+ },
+ "load": 500,
+ "name": "bifrost",
+ "requests": 5000,
+ "ttfb_ms": [
+  {
+   "lo_ms": 60.5,
+   "hi_ms": 61,
+   "count": 3317
+  },
+  {
+   "lo_ms": 61,
+   "hi_ms": 61.5,
+   "count": 1021
+  },
+  {
+   "lo_ms": 61.5,
+   "hi_ms": 62,
+   "count": 647
+  },
+  {
+   "lo_ms": 62,
+   "hi_ms": 63,
+   "count": 7
+  },
+  {
+   "lo_ms": 63,
+   "hi_ms": 65,
+   "count": 6
+  },
+  {
+   "lo_ms": 65,
+   "hi_ms": 70,
+   "count": 2
+  }
+ ],
+ "ttfb_percentiles_ms": {
+  "max": 66.828,
+  "p50": 60.823,
+  "p90": 61.544,
+  "p99": 61.664,
+  "p99.9": 63.824,
+  "p99.99": 65.967
+ }
+}

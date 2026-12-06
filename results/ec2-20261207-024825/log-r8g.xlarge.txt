@@ -1,0 +1,20 @@
+[r8g.xlarge] gateway host 16.178.42.226 (arm64, 4 vCPU, $0/hr); load generator 16.178.25.200
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[r8g.xlarge] pulling gateway images
+[r8g.xlarge] scenario realistic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[r8g.xlarge] direct realistic load=2000 ...
+[r8g.xlarge] direct realistic load=2000 rep=1: rps=1980 p50=2729.47ms p99=4899.35ms success=98.99% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[r8g.xlarge] direct realistic load=2000 ...
+[r8g.xlarge] direct realistic load=2000 rep=2: rps=1979 p50=2723.38ms p99=4898.76ms success=98.97% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[r8g.xlarge] direct realistic load=2000 ...
+[r8g.xlarge] direct realistic load=2000 rep=3: rps=1980 p50=2728.87ms p99=4898.60ms success=98.99% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[r8g.xlarge] bifrost realistic load=2000 ...
+[r8g.xlarge] bifrost realistic load=2000 rep=1: rps=1917 p50=12732.13ms p99=19931.42ms success=95.83% gw cpu avg/peak=394/408% mem peak=11309MiB state=ok other-cpu=4% ena=0
+[r8g.xlarge] bifrost realistic load=2000 ...
+[r8g.xlarge] bifrost realistic load=2000 rep=2: rps=1920 p50=12715.98ms p99=20028.54ms success=95.99% gw cpu avg/peak=394/411% mem peak=11388MiB state=ok other-cpu=4% ena=0
+[r8g.xlarge] bifrost realistic load=2000 ...
+[r8g.xlarge] bifrost realistic load=2000 rep=3: rps=1920 p50=12660.84ms p99=20008.98ms success=96.01% gw cpu avg/peak=394/410% mem peak=11530MiB state=ok other-cpu=5% ena=0
+[r8g.xlarge] done

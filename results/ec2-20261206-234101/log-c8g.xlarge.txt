@@ -1,0 +1,221 @@
+[c8g.xlarge] gateway host 16.179.54.80 (arm64, 4 vCPU, $0.2076/hr); load generator 16.179.185.230
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.xlarge] pulling gateway images
+[c8g.xlarge] agentrouter: agentrouter/config-tuned.yaml (its default routing plus raised circuit-breaker limits)
+[c8g.xlarge] scenario lin: mock LATENCY_MS=0 RESP_BYTES=1024
+[c8g.xlarge] direct lin load=max ...
+[c8g.xlarge] direct lin load=max rep=1: rps=78529 p50=0.26ms p99=1.80ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct lin load=3000 ...
+[c8g.xlarge] direct lin load=3000 rep=1: rps=2999 p50=0.29ms p99=0.92ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentgateway lin load=max ...
+[c8g.xlarge] agentgateway lin load=max rep=1: rps=30692 p50=1.04ms p99=1.75ms success=100% gw cpu avg/peak=219/369% mem peak=23MiB state=ok other-cpu=16% ena=0
+[c8g.xlarge] agentgateway lin load=3000 ...
+[c8g.xlarge] agentgateway lin load=3000 rep=1: rps=2999 p50=0.93ms p99=1.38ms success=100% gw cpu avg/peak=37/40% mem peak=20MiB state=ok other-cpu=7% ena=0
+[c8g.xlarge] bifrost lin load=max ...
+[c8g.xlarge] bifrost lin load=max rep=1: rps=10941 p50=2.53ms p99=9.91ms success=100% gw cpu avg/peak=234/397% mem peak=761MiB state=ok other-cpu=2% ena=0
+[c8g.xlarge] bifrost lin load=3000 ...
+[c8g.xlarge] bifrost lin load=3000 rep=1: rps=2999 p50=2.00ms p99=5.69ms success=100% gw cpu avg/peak=106/126% mem peak=640MiB state=ok other-cpu=6% ena=0
+[c8g.xlarge] agentrouter lin load=max ...
+[c8g.xlarge] agentrouter lin load=max rep=1: rps=7354 p50=4.21ms p99=9.69ms success=100% gw cpu avg/peak=213/358% mem peak=183MiB state=ok other-cpu=1% ena=0
+[c8g.xlarge] agentrouter lin load=3000 ...
+[c8g.xlarge] agentrouter lin load=3000 rep=1: rps=2999 p50=3.60ms p99=8.26ms success=100% gw cpu avg/peak=124/139% mem peak=182MiB state=ok other-cpu=4% ena=0
+last status 401: {"error":{"message":"Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.","type":"auth_error","param":null,"code":"401"}}
+[c8g.xlarge] !! litellm not answering lin requests; skipping. Logs:
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:37638 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:51:42 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:37640 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:51:44 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:37652 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:51:46 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22650 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:51:48 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22662 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:51:50 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22672 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:51:52 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22684 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+last status 401: {"error":{"message":"Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.","type":"auth_error","param":null,"code":"401"}}
+[c8g.xlarge] !! litellm not answering lin requests; skipping. Logs:
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:43020 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:54:49 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:43032 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:54:51 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:43046 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:54:53 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:43058 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:54:55 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:60406 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:54:57 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:60416 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 12:54:59 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:60432 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+[c8g.xlarge] scenario overhead: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct overhead load=500 ...
+[c8g.xlarge] direct overhead load=500 rep=1: rps=500 p50=60.23ms p99=61.17ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct overhead load=2000 ...
+[c8g.xlarge] direct overhead load=2000 rep=1: rps=2000 p50=60.44ms p99=61.13ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentgateway overhead load=500 ...
+[c8g.xlarge] agentgateway overhead load=500 rep=1: rps=500 p50=60.59ms p99=61.44ms success=100.00% gw cpu avg/peak=10/10% mem peak=21MiB state=ok other-cpu=0% ena=0
+[c8g.xlarge] agentgateway overhead load=2000 ...
+[c8g.xlarge] agentgateway overhead load=2000 rep=1: rps=2000 p50=60.81ms p99=61.52ms success=100.00% gw cpu avg/peak=38/39% mem peak=59MiB state=ok other-cpu=20% ena=0
+[c8g.xlarge] bifrost overhead load=500 ...
+[c8g.xlarge] bifrost overhead load=500 rep=1: rps=500 p50=60.84ms p99=61.69ms success=100.00% gw cpu avg/peak=28/33% mem peak=518MiB state=ok other-cpu=3% ena=0
+[c8g.xlarge] bifrost overhead load=2000 ...
+[c8g.xlarge] bifrost overhead load=2000 rep=1: rps=2000 p50=60.97ms p99=61.81ms success=100.00% gw cpu avg/peak=99/107% mem peak=700MiB state=ok other-cpu=1% ena=0
+[c8g.xlarge] agentrouter overhead load=500 ...
+[c8g.xlarge] agentrouter overhead load=500 rep=1: rps=500 p50=61.45ms p99=62.19ms success=100.00% gw cpu avg/peak=63/65% mem peak=157MiB state=ok other-cpu=0% ena=0
+[c8g.xlarge] agentrouter overhead load=2000 ...
+[c8g.xlarge] agentrouter overhead load=2000 rep=1: rps=2000 p50=61.47ms p99=64.80ms success=100.00% gw cpu avg/peak=201/212% mem peak=242MiB state=ok other-cpu=1% ena=0
+last status 401: {"error":{"message":"Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.","type":"auth_error","param":null,"code":"401"}}
+[c8g.xlarge] !! litellm not answering overhead requests; skipping. Logs:
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:12300 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:02:20 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:12304 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:02:22 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:12308 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:02:24 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:12312 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:02:26 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:31038 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:02:28 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:31044 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:02:30 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:31052 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+last status 401: {"error":{"message":"Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.","type":"auth_error","param":null,"code":"401"}}
+[c8g.xlarge] !! litellm not answering overhead requests; skipping. Logs:
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22106 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:05:27 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22118 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:05:29 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22132 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:05:31 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22138 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:05:33 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:22146 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:05:35 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:36884 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:05:37 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:36898 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+[c8g.xlarge] scenario realistic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[c8g.xlarge] direct realistic load=200 ...
+[c8g.xlarge] direct realistic load=200 rep=1: rps=199 p50=2746.24ms p99=4902.93ms success=99.45% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentgateway realistic load=200 ...
+[c8g.xlarge] agentgateway realistic load=200 rep=1: rps=198 p50=2668.73ms p99=4895.31ms success=98.90% gw cpu avg/peak=28/29% mem peak=84MiB state=ok other-cpu=11% ena=0
+[c8g.xlarge] bifrost realistic load=200 ...
+[c8g.xlarge] bifrost realistic load=200 rep=1: rps=197 p50=2782.36ms p99=4887.72ms success=98.70% gw cpu avg/peak=71/85% mem peak=700MiB state=ok other-cpu=0% ena=0
+[c8g.xlarge] agentrouter realistic load=200 ...
+[c8g.xlarge] agentrouter realistic load=200 rep=1: rps=198 p50=2779.48ms p99=4909.79ms success=99.00% gw cpu avg/peak=121/131% mem peak=272MiB state=ok other-cpu=2% ena=0
+last status 401: {"error":{"message":"Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.","type":"auth_error","param":null,"code":"401"}}
+[c8g.xlarge] !! litellm not answering realistic requests; skipping. Logs:
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:21776 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:11:18 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:21788 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:11:20 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:21804 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:11:22 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:21814 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:11:24 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:10294 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:11:26 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:10304 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:11:28 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:10320 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+[c8g.xlarge] scenario largeprompt: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct largeprompt load=1000 ...
+[c8g.xlarge] direct largeprompt load=1000 rep=1: rps=1000 p50=60.91ms p99=61.75ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentgateway largeprompt load=1000 ...
+[c8g.xlarge] agentgateway largeprompt load=1000 rep=1: rps=1000 p50=61.35ms p99=62.32ms success=100.00% gw cpu avg/peak=32/33% mem peak=82MiB state=ok other-cpu=14% ena=81
+[c8g.xlarge] bifrost largeprompt load=1000 ...
+[c8g.xlarge] bifrost largeprompt load=1000 rep=1: rps=1000 p50=61.95ms p99=63.51ms success=100.00% gw cpu avg/peak=142/144% mem peak=663MiB state=ok other-cpu=3% ena=0
+[c8g.xlarge] agentrouter largeprompt load=1000 ...
+[c8g.xlarge] agentrouter largeprompt load=1000 rep=1: rps=1000 p50=62.27ms p99=68.61ms success=100.00% gw cpu avg/peak=162/164% mem peak=238MiB state=ok other-cpu=8% ena=0
+last status 401: {"error":{"message":"Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.","type":"auth_error","param":null,"code":"401"}}
+[c8g.xlarge] !! litellm not answering largeprompt requests; skipping. Logs:
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:28450 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:16:39 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:28460 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:16:41 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:28472 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:16:43 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:28488 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:16:45 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:2346 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:16:47 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:2348 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:16:49 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:2356 - "POST /v1/chat/completions HTTP/1.1" 401 Unauthorized
+[c8g.xlarge] scenario anthropic: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct anthropic load=2000 ...
+[c8g.xlarge] direct anthropic load=2000 rep=1: rps=2000 p50=60.49ms p99=61.14ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentgateway anthropic load=2000 ...
+[c8g.xlarge] agentgateway anthropic load=2000 rep=1: rps=2000 p50=60.79ms p99=61.49ms success=100.00% gw cpu avg/peak=36/37% mem peak=51MiB state=ok other-cpu=16% ena=0
+[c8g.xlarge] bifrost anthropic load=2000 ...
+[c8g.xlarge] bifrost anthropic load=2000 rep=1: rps=2000 p50=60.94ms p99=62.07ms success=100.00% gw cpu avg/peak=101/103% mem peak=716MiB state=ok other-cpu=4% ena=0
+last status 401: {"type":"error","error":{"type":"authentication_error","message":"Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.","litellm_error_type":"auth_error"}}
+[c8g.xlarge] !! litellm not answering anthropic requests; skipping. Logs:
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:6344 - "POST /v1/messages HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:21:25 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:35534 - "POST /v1/messages HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:21:27 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:35544 - "POST /v1/messages HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:21:29 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:35546 - "POST /v1/messages HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:21:31 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:35548 - "POST /v1/messages HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:21:33 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:35552 - "POST /v1/messages HTTP/1.1" 401 Unauthorized
+litellm-1  | 13:21:35 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:244 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, Invalid proxy server token passed. The key does not match the master key, and no database is configured to look up virtual keys. Set DATABASE_URL to use virtual keys.
+litellm-1  | Requester IP Address:127.0.0.1
+litellm-1  | INFO:     127.0.0.1:26538 - "POST /v1/messages HTTP/1.1" 401 Unauthorized
+[c8g.xlarge] done

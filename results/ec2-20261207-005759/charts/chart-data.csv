@@ -1,0 +1,7 @@
+chart,gateway,host,load,metric,value
+10-messages-api,agentgateway,c8g.xlarge,max,rps,32612.666666666668
+10-messages-api,bifrost,c8g.xlarge,max,rps,9882.0
+10-messages-api,litellm,c8g.xlarge,max,rps,3817.3333333333335
+10-messages-api,agentgateway,c8g.xlarge,3000,p99,1.3844933834513677
+10-messages-api,bifrost,c8g.xlarge,3000,p99,5.401480653710942
+10-messages-api,litellm,c8g.xlarge,3000,p99,7.392214172506537

@@ -1,0 +1,5 @@
+[litellm] first error: Post "http://172.31.42.227:4000/v1/chat/completions": read tcp 172.31.43.240:25064->172.31.42.227:4000: read: connection reset by peer
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[litellm] first error: HTTP 500: {"error":{"message":"litellm.InternalServerError: InternalServerError: OpenAIException - injected by mock\n\nLiteLLM: model group 'gpt-4o-mini' failed with the error above. No fallback was attempted.","type":"internal_server_error","param":null,"code":"500"}}
+[litellm] first error: Post "http://172.31.42.227:4000/v1/chat/completions": read tcp 172.31.43.240:3244->172.31.42.227:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.42.227:4000/v1/messages": read tcp 172.31.43.240:33040->172.31.42.227:4000: read: connection reset by peer

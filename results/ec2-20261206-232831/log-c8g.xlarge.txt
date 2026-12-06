@@ -1,0 +1,13 @@
+[c8g.xlarge] gateway host 3.26.62.145 (arm64, 4 vCPU, $0.2076/hr); load generator 3.26.182.242
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.xlarge] pulling gateway images
+[c8g.xlarge] agentrouter: agentrouter/config-extproc.yaml (raised limits, including its ai-gateway-extproc-uds cluster)
+[c8g.xlarge] scenario realistic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[c8g.xlarge] direct realistic load=2000 ...
+[c8g.xlarge] direct realistic load=2000 rep=1: rps=1980 p50=2726.09ms p99=4896.23ms success=98.99% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] agentrouter realistic load=2000 ...
+[c8g.xlarge] agentrouter realistic load=2000 rep=1: rps=1909 p50=4740.23ms p99=21045.97ms success=95.47% gw cpu avg/peak=396/408% mem peak=2844MiB state=ok other-cpu=5% ena=0
+[c8g.xlarge] done

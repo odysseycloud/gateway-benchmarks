@@ -1,0 +1,452 @@
+=== first 150 lines (startup) ===
+INFO:     Uvicorn running on http://0.0.0.0:4000 (Press CTRL+C to quit)
+INFO:     Started parent process [1]
+INFO:     Started server process [10]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#       'This feature doesn't meet my needs because...'       #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+15:56:08 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:56:08 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+15:56:08 - LiteLLM Proxy:CRITICAL: proxy_server.py:7233 - LITELLM_MASTER_KEY is not set! All requests will be treated as INTERNAL_USER with no admin access. Set LITELLM_MASTER_KEY for production use.
+LiteLLM: Proxy initialized with Config, Set models:
+    gpt-4o-mini
+    claude-mock
+INFO:     Started server process [13]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#       'This feature doesn't meet my needs because...'       #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+INFO:     Started server process [11]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#            'The thing I wish you improved is...'            #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+15:56:08 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:56:08 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+15:56:08 - LiteLLM Proxy:CRITICAL: proxy_server.py:7233 - LITELLM_MASTER_KEY is not set! All requests will be treated as INTERNAL_USER with no admin access. Set LITELLM_MASTER_KEY for production use.
+LiteLLM: Proxy initialized with Config, Set models:
+    gpt-4o-mini
+    claude-mock
+INFO:     Started server process [12]
+INFO:     Waiting for application startup.
+15:56:08 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:56:08 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#              'I don't like how this works...'               #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+15:56:08 - LiteLLM Proxy:CRITICAL: proxy_server.py:7233 - LITELLM_MASTER_KEY is not set! All requests will be treated as INTERNAL_USER with no admin access. Set LITELLM_MASTER_KEY for production use.
+LiteLLM: Proxy initialized with Config, Set models:
+    gpt-4o-mini
+    claude-mock
+15:56:08 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:56:08 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+15:56:08 - LiteLLM Proxy:CRITICAL: proxy_server.py:7233 - LITELLM_MASTER_KEY is not set! All requests will be treated as INTERNAL_USER with no admin access. Set LITELLM_MASTER_KEY for production use.
+LiteLLM: Proxy initialized with Config, Set models:
+    gpt-4o-mini
+    claude-mock
+15:56:08 - LiteLLM Proxy:WARNING: master_key_boot_check.py:125 - dangerously_permit_weak_or_unset_master_key is on, so the proxy is starting with no master key, which accepts every request without authentication. Never run this outside local development.
+15:56:09 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508356 startup objects
+INFO:     Application startup complete.
+15:56:09 - LiteLLM Proxy:WARNING: master_key_boot_check.py:125 - dangerously_permit_weak_or_unset_master_key is on, so the proxy is starting with no master key, which accepts every request without authentication. Never run this outside local development.
+15:56:09 - LiteLLM Proxy:WARNING: master_key_boot_check.py:125 - dangerously_permit_weak_or_unset_master_key is on, so the proxy is starting with no master key, which accepts every request without authentication. Never run this outside local development.
+15:56:09 - LiteLLM Proxy:WARNING: master_key_boot_check.py:125 - dangerously_permit_weak_or_unset_master_key is on, so the proxy is starting with no master key, which accepts every request without authentication. Never run this outside local development.
+15:56:09 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508356 startup objects
+INFO:     Application startup complete.
+15:56:09 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508356 startup objects
+INFO:     Application startup complete.
+15:56:09 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508356 startup objects
+INFO:     Application startup complete.
+INFO:     127.0.0.1:9176 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53792 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21386 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21380 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21500 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21486 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21512 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21542 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21558 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21520 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21668 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:21528 - "POST /v1/messages HTTP/1.1" 200 OK
+=== last 300 lines ===
+INFO:     172.31.45.69:54783 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52749 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51445 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52115 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52005 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:33546 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52103 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:41995 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:46895 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50329 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47715 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52549 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47347 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52049 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52473 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:35397 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49329 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36451 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52365 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49605 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52537 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51113 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51649 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:35309 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47349 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52227 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52407 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49145 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52067 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:53147 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52293 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48553 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51775 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50747 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47327 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52003 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49041 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52215 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47331 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:46813 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51393 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51967 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52501 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49597 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49203 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52149 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52647 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36309 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50827 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:46715 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49271 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48537 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50727 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51855 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52545 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52349 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51927 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52057 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51969 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:45165 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52727 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:24067 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50555 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48805 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36311 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48551 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49429 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:24775 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:41717 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47509 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51355 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36431 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49787 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51737 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50335 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52547 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48733 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51535 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49005 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51471 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49331 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:24379 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49193 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51115 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50425 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48745 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52447 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:45111 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47313 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49995 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:24397 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:24249 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:37507 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32927 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48517 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48861 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49459 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:43345 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49503 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48541 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48781 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:24443 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49177 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36157 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49515 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48303 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49853 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49739 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:40659 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48833 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49615 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48723 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48981 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49929 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48707 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48751 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49341 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36211 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48257 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50281 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48377 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50193 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49957 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50319 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49727 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49191 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48323 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48321 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49617 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48735 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48835 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49189 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49113 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50313 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49513 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49083 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49017 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50459 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50305 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49011 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49081 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48653 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49973 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48901 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:43347 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48267 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48889 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49213 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48993 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49669 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48785 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55459 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:42763 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:42705 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50279 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48529 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48495 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49387 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49401 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48813 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48659 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48979 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48259 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49855 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48985 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49373 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55939 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48359 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48117 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48133 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54913 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49347 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:40645 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36881 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49773 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49147 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48425 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51919 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49199 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49131 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49771 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49865 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32581 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49337 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:33716 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48631 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49733 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:53917 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49121 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48431 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32661 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32913 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:50325 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48825 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48577 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55705 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:33806 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32709 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55941 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48679 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:30186 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32431 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48967 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55755 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:46687 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32911 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48929 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47185 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48511 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36893 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54821 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32351 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49101 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32901 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55785 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49737 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54665 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54727 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48471 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55381 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:53983 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32595 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:41407 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:46699 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55265 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48895 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56075 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48561 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48827 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49123 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55279 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:47375 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49033 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48697 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49105 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48579 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55413 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55225 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:57227 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54061 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32429 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54177 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48559 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48853 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:49071 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48673 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:48549 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54817 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54573 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:32917 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56013 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55961 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:46645 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36845 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:46653 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55321 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52371 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55567 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52853 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:41409 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54513 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52571 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:54997 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56073 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:57225 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:57223 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55783 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51989 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55277 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:51799 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55419 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55655 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55645 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:36847 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55179 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:57229 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55261 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55989 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:33770 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55751 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55539 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:53745 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55375 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56071 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55747 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56739 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55223 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:53739 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55581 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55505 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55591 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:52373 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56003 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:53981 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55285 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56837 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55555 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56295 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:56125 - "POST /v1/messages HTTP/1.1" 200 OK
+INFO:     172.31.45.69:55831 - "POST /v1/messages HTTP/1.1" 200 OK

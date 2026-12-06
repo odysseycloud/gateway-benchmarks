@@ -1,0 +1,39 @@
+admin port 15747
+--- runtime (circuit_breakers keys)
+  "circuit_breakers.ai-gateway-extproc-uds.default.max_pending_requests": {
+   "final_value": "65536",
+   "layer_values": [
+    "65536"
+--
+  "circuit_breakers.ai-gateway-extproc-uds.default.max_requests": {
+   "final_value": "65536",
+   "layer_values": [
+    "65536"
+--
+  "circuit_breakers.ai-gateway-extproc-uds.default.max_connections": {
+   "layer_values": [
+    "65536"
+   ],
+--- extproc cluster thresholds
+ai-gateway-extproc-uds::default_priority::max_connections::65536
+ai-gateway-extproc-uds::default_priority::max_pending_requests::65536
+ai-gateway-extproc-uds::default_priority::max_requests::65536
+ai-gateway-extproc-uds::default_priority::max_retries::3
+ai-gateway-extproc-uds::high_priority::max_connections::1024
+ai-gateway-extproc-uds::high_priority::max_pending_requests::1024
+ai-gateway-extproc-uds::high_priority::max_requests::1024
+ai-gateway-extproc-uds::high_priority::max_retries::3
+ai-gateway-extproc-uds::/tmp/aigw-/0/uds.sock::priority::0
+--- extproc overflow counters
+cluster.ai-gateway-extproc-uds.circuit_breakers.default.cx_open: 0
+cluster.ai-gateway-extproc-uds.circuit_breakers.default.rq_open: 0
+cluster.ai-gateway-extproc-uds.circuit_breakers.high.cx_open: 0
+cluster.ai-gateway-extproc-uds.circuit_breakers.high.rq_open: 0
+cluster.ai-gateway-extproc-uds.http2.header_overflow: 0
+cluster.ai-gateway-extproc-uds.upstream_cx_overflow: 0
+cluster.ai-gateway-extproc-uds.upstream_cx_pool_overflow: 0
+cluster.ai-gateway-extproc-uds.upstream_rq_active_overflow: 0
+cluster.ai-gateway-extproc-uds.upstream_rq_pending_overflow: 0
+cluster.ai-gateway-extproc-uds.upstream_rq_retry_overflow: 0
+--- after the test: circuit-breaker overflows by cluster
+(no overflows)

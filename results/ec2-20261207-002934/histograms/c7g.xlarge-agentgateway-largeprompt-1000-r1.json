@@ -1,0 +1,75 @@
+{
+ "latency_ms": [
+  {
+   "lo_ms": 61,
+   "hi_ms": 61.5,
+   "count": 40301
+  },
+  {
+   "lo_ms": 61.5,
+   "hi_ms": 62,
+   "count": 14276
+  },
+  {
+   "lo_ms": 62,
+   "hi_ms": 63,
+   "count": 5421
+  },
+  {
+   "lo_ms": 63,
+   "hi_ms": 65,
+   "count": 1
+  },
+  {
+   "lo_ms": 65,
+   "hi_ms": 70,
+   "count": 1
+  }
+ ],
+ "latency_percentiles_ms": {
+  "max": 67.825,
+  "p50": 61.37,
+  "p90": 61.963,
+  "p99": 62.407,
+  "p99.9": 62.623,
+  "p99.99": 62.85
+ },
+ "load": 1000,
+ "name": "agentgateway",
+ "requests": 60000,
+ "ttfb_ms": [
+  {
+   "lo_ms": 61,
+   "hi_ms": 61.5,
+   "count": 40428
+  },
+  {
+   "lo_ms": 61.5,
+   "hi_ms": 62,
+   "count": 14172
+  },
+  {
+   "lo_ms": 62,
+   "hi_ms": 63,
+   "count": 5398
+  },
+  {
+   "lo_ms": 63,
+   "hi_ms": 65,
+   "count": 1
+  },
+  {
+   "lo_ms": 65,
+   "hi_ms": 70,
+   "count": 1
+  }
+ ],
+ "ttfb_percentiles_ms": {
+  "max": 67.824,
+  "p50": 61.368,
+  "p90": 61.961,
+  "p99": 62.405,
+  "p99.9": 62.621,
+  "p99.99": 62.847
+ }
+}

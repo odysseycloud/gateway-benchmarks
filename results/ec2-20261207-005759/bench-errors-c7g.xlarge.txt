@@ -1,0 +1,22 @@
+[litellm] first error: Post "http://172.31.40.99:4000/v1/messages": read tcp 172.31.37.52:4948->172.31.40.99:4000: read: connection reset by peer
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[direct] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[litellm] first error: Post "http://172.31.40.99:4000/v1/messages": read tcp 172.31.37.52:46424->172.31.40.99:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.40.99:4000/v1/messages": read tcp 172.31.37.52:59466->172.31.40.99:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.40.99:4000/v1/messages": read tcp 172.31.37.52:61396->172.31.40.99:4000: read: connection reset by peer

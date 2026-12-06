@@ -1,0 +1,452 @@
+=== first 150 lines (startup) ===
+INFO:     Uvicorn running on socket ('127.0.0.1', 2139) (Press CTRL+C to quit)
+INFO:     Started parent process [8]
+INFO:     Started server process [13]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#            'This product would be better if...'             #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+15:06:36 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:06:36 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+LiteLLM: Proxy initialized with Config, Set models:
+    claude-mock
+INFO:     Started server process [15]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#            'This product would be better if...'             #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+15:06:36 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:06:36 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+LiteLLM: Proxy initialized with Config, Set models:
+    claude-mock
+INFO:     Started server process [14]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#           'It would help me if you could add...'            #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+15:06:36 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:06:36 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+LiteLLM: Proxy initialized with Config, Set models:
+    claude-mock
+INFO:     Started server process [16]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#            'The thing I wish you improved is...'            #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+15:06:37 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:06:37 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+LiteLLM: Proxy initialized with Config, Set models:
+    claude-mock
+15:06:37 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508343 startup objects
+INFO:     Application startup complete.
+15:06:37 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508343 startup objects
+INFO:     Application startup complete.
+15:06:37 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508343 startup objects
+INFO:     Application startup complete.
+{"timestamp_ms":1796569597302,"level":"INFO","target":"litellm_gateway","message":"loaded the config file python runs with","fields":{"models":1}}
+15:06:37 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508343 startup objects
+INFO:     Application startup complete.
+{"timestamp_ms":1796569597419,"level":"INFO","target":"litellm_gateway_forward","message":"forwarding gateway listening","fields":{"address":"0.0.0.0:4000"}}
+{"timestamp_ms":1796569600806,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":false,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":1969.441889}}
+{"timestamp_ms":1796569600806,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"df7b9b0f-ae99-48c6-9b9f-4653d6328584","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1970.054791}}
+{"timestamp_ms":1796569605210,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":false,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":2326.928949}}
+{"timestamp_ms":1796569605211,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"c6eb0ec3-eee5-4d31-98fd-dd641a5b4654","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":2327.475579}}
+{"timestamp_ms":1796569611730,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b69361e1-ddfb-4cca-b0b2-a7e08d3c5f09","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":169.67067799999998}}
+{"timestamp_ms":1796569611751,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"28b9484b-15c7-48e5-a88e-4e80c38ce078","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":192.286543}}
+{"timestamp_ms":1796569611778,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"961f3fa6-2d65-471c-a28c-8e516fc73bbf","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":134.680453}}
+{"timestamp_ms":1796569611778,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e76db2c6-326c-44a0-838c-b7be298ac304","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":214.312019}}
+{"timestamp_ms":1796569611809,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"84fa80cd-2b88-40e3-9e35-38eb713b42e8","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":166.20543800000002}}
+{"timestamp_ms":1796569611823,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e60e78dc-cf5c-4d64-b6f1-1185722d6f4c","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":264.289163}}
+{"timestamp_ms":1796569611826,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"d26a355f-5458-4b11-a75a-0f9a6408e71f","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":123.652132}}
+{"timestamp_ms":1796569611828,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"c6b6305c-7e8c-470d-b43e-2bb677d2f7e1","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":186.87313799999998}}
+{"timestamp_ms":1796569611831,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9744a030-fa4a-4773-aa3d-0b2c4874f575","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":188.433944}}
+{"timestamp_ms":1796569611843,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"437e155d-c722-48d0-adf8-e38f85e2c55a","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":280.84806000000003}}
+{"timestamp_ms":1796569611844,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"d7ae04ef-f11a-4b70-b185-fd73e8b0436d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":141.289332}}
+{"timestamp_ms":1796569611852,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"c097ebae-a290-44a6-85a9-e0de03ab1b8a","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":150.00868400000002}}
+{"timestamp_ms":1796569611862,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e7f8c323-e09f-4d09-a52a-040bbe75481c","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":159.330219}}
+{"timestamp_ms":1796569611862,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e630de04-4d08-4889-8a7a-98d126541683","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":219.14824299999998}}
+{"timestamp_ms":1796569611864,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"dc03150f-eda1-45b9-810f-b557e693706e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":161.974334}}
+{"timestamp_ms":1796569611887,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"dd78e2c6-ea66-46af-b1c2-287528eafff7","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":245.517966}}
+{"timestamp_ms":1796569611895,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"14bdee36-c929-4090-b5ee-8d58ca11597f","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":252.76199}}
+{"timestamp_ms":1796569611905,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"200c5391-2109-4002-8fcd-65b13c59308c","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":202.034323}}
+=== last 300 lines ===
+{"timestamp_ms":1796569617009,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5029.825809}}
+{"timestamp_ms":1796569617010,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"113a6f98-9a02-42d6-b9b1-25d914721acb","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":862.549265}}
+{"timestamp_ms":1796569617010,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":3693.9576880000004}}
+{"timestamp_ms":1796569617011,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"2c7e2a7b-712c-421d-9534-92d4f870ff85","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":386.650059}}
+{"timestamp_ms":1796569617013,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4684.232266999999}}
+{"timestamp_ms":1796569617014,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0889ef54-f613-4d4c-87db-7b3507373a77","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1056.124096}}
+{"timestamp_ms":1796569617014,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1db37dae-5cf1-4e7e-a68f-f4d0ba0cae85","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1258.302845}}
+{"timestamp_ms":1796569617014,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e6cc727e-2dac-40c2-9f0c-3bba9a0e35ff","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1388.6846349999998}}
+{"timestamp_ms":1796569617016,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"aac9c5df-27ff-4415-af28-0bb5c76e197e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":899.187366}}
+{"timestamp_ms":1796569617016,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ff66b83b-2fa7-4720-acc7-a78e11419a66","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":365.37287200000003}}
+{"timestamp_ms":1796569617016,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"784d60c0-f20c-4454-a0df-2deceec3ff03","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1052.533756}}
+{"timestamp_ms":1796569617017,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b75fa802-f785-4cc5-9f0c-5c504aa45eb7","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":241.654398}}
+{"timestamp_ms":1796569617014,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5098.401588}}
+{"timestamp_ms":1796569617017,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"833869fa-ec5c-4618-a814-faba5e98d2d1","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":453.101229}}
+{"timestamp_ms":1796569617017,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1d1df4e2-6043-4b41-a5b9-f87b82c30974","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":820.981527}}
+{"timestamp_ms":1796569617018,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e06056ec-c6e1-4f1c-923f-2a74b76f0ca2","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":620.64225}}
+{"timestamp_ms":1796569617018,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"04812d68-169f-45ef-948d-3682c3dbdb92","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":313.064646}}
+{"timestamp_ms":1796569617021,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4815.148244}}
+{"timestamp_ms":1796569617022,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"2936d10c-4033-4cc6-a77b-015dd8d9ca97","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":876.742073}}
+{"timestamp_ms":1796569617021,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"42791810-d6b3-4f99-99dd-44f8dc8aa5f1","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":808.569489}}
+{"timestamp_ms":1796569617022,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"2a4b3d5f-4edb-457f-9a28-77207dfdf072","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1506.61157}}
+{"timestamp_ms":1796569617023,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"f03d4952-992f-45d9-a1b1-cc81568de849","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1337.498027}}
+{"timestamp_ms":1796569617023,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4825.469736999999}}
+{"timestamp_ms":1796569617024,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1fef1239-86b7-4245-bee8-c899f4aebfd5","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1144.834554}}
+{"timestamp_ms":1796569617025,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"4030e067-edeb-439d-9956-7da029023a67","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":549.0455039999999}}
+{"timestamp_ms":1796569617025,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1c7b7b4f-184c-4842-b8bb-01071d05cff9","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1223.626992}}
+{"timestamp_ms":1796569617027,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ede7c87d-812d-4058-b45f-08dc9bab666b","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":787.6001849999999}}
+{"timestamp_ms":1796569617027,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"fe7e907f-e1f9-427f-9ef3-729df8d1e58d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1011.609285}}
+{"timestamp_ms":1796569617028,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4141.131192}}
+{"timestamp_ms":1796569617028,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"01b0a2c7-2b29-4413-948e-49a374b862e1","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":707.042211}}
+{"timestamp_ms":1796569617029,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"55bafe2c-964f-40ab-ab5b-d73b0b084ddc","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":783.615655}}
+{"timestamp_ms":1796569617030,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4706.455385}}
+{"timestamp_ms":1796569617030,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4178.17329}}
+{"timestamp_ms":1796569617031,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"c2851f1b-14b5-42eb-ac4d-0dc61b9b51fe","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":658.836652}}
+{"timestamp_ms":1796569617032,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"fa85f86e-9a87-4f8b-a3cd-89d890196e2f","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":865.2410689999999}}
+{"timestamp_ms":1796569617034,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4356.150063}}
+{"timestamp_ms":1796569617034,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a77c40f2-5d8c-4992-b014-aad99a3c64e0","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1206.770281}}
+{"timestamp_ms":1796569617032,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"acd53c45-928a-4985-b195-b001c1cbd945","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":831.2534919999999}}
+{"timestamp_ms":1796569617035,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"5050bad8-d2e7-4b16-90f8-008d332de272","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1362.818409}}
+{"timestamp_ms":1796569617036,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a9106142-6eb5-4934-85ab-173a328bcda3","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1018.9340460000001}}
+{"timestamp_ms":1796569617036,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"cd2e979f-ddd0-4d95-9948-5c51f4a23016","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1746.638387}}
+{"timestamp_ms":1796569617037,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5483.469469}}
+{"timestamp_ms":1796569617037,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"851ff61e-d03e-4d56-9466-58417a166620","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":763.813257}}
+{"timestamp_ms":1796569617040,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"00ed2e50-4db8-4c67-aa69-ea4acfff8e5f","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":498.328612}}
+{"timestamp_ms":1796569617040,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"d49b4bab-8d5b-431f-a342-11a9857bd530","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1065.0706599999999}}
+{"timestamp_ms":1796569617040,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e4e378ba-83ac-43ae-becf-ee705d5a8efd","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":558.12719}}
+{"timestamp_ms":1796569617040,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"2d6a0dab-5c58-486d-a948-6bf4b830f0cf","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1197.533966}}
+{"timestamp_ms":1796569617042,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"936117ba-2176-414c-8654-ae2fc1bd09a2","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1099.280819}}
+{"timestamp_ms":1796569617042,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1ee1a4d9-a317-4585-a65c-a1d7ca1147bc","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":699.9497839999999}}
+{"timestamp_ms":1796569617042,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"881b4d89-1f15-4b51-8f84-08142e013ed8","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":874.396021}}
+{"timestamp_ms":1796569617042,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"c1a61c78-a2a1-4415-a3e3-235680ca793b","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":869.000839}}
+{"timestamp_ms":1796569617043,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4982.076449}}
+{"timestamp_ms":1796569617043,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"3bc43e90-c4d3-41a7-a70e-d4ecb7991ae9","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":673.3595369999999}}
+{"timestamp_ms":1796569617044,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6eeb42cd-67b3-4df7-9518-5a54da249dc9","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":673.815862}}
+{"timestamp_ms":1796569617046,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e398b7ca-fdaa-44e6-ab5c-635ff1f6e285","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":743.8418409999999}}
+{"timestamp_ms":1796569617046,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1137f7a3-cf3b-4385-93ae-fa74cf0603fb","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":832.5464380000001}}
+{"timestamp_ms":1796569617047,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b7d92135-7004-4633-ac58-85511be12f96","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":768.5312690000001}}
+{"timestamp_ms":1796569617048,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"297169d0-6b3a-4606-8f76-fdd54d195c73","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":375.551539}}
+{"timestamp_ms":1796569617049,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4604.084956999999}}
+{"timestamp_ms":1796569617050,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"7308de4a-0f4a-49ea-8de4-33ffdb4f510f","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":347.530241}}
+{"timestamp_ms":1796569617050,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5086.442422}}
+{"timestamp_ms":1796569617051,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1ce31490-1b0d-4f31-962e-77b9f8a8f5f1","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":481.72468000000003}}
+{"timestamp_ms":1796569617051,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"eceb87d8-b172-4c4b-917e-1fbd8012f816","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":535.028789}}
+{"timestamp_ms":1796569617052,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"bfb14796-a3a2-4f3b-8d20-315026be0ed3","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1792.487087}}
+{"timestamp_ms":1796569617054,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"52136853-4f6c-4935-b89d-2d3a25b515d1","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":858.046557}}
+{"timestamp_ms":1796569617054,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"22158c7b-9bd8-4e82-9955-1cf1d6fb75ec","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":806.348291}}
+{"timestamp_ms":1796569617052,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9426a826-8988-4deb-aa09-6d2e806040ab","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":879.955319}}
+{"timestamp_ms":1796569617056,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6d6ec533-4839-4b23-a5fb-0ef4e31e5cbe","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":264.053859}}
+{"timestamp_ms":1796569617058,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"7f3222dc-f935-46f0-99c0-d3c4a28ace53","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":944.24774}}
+{"timestamp_ms":1796569617058,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"950c02fd-c90c-4d54-8e32-adbe3987a5ad","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":813.97671}}
+{"timestamp_ms":1796569617058,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"3b720b76-7ffb-48d7-80d7-a2dff9d453b4","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":254.040021}}
+{"timestamp_ms":1796569617058,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"7d925b47-3d01-45d2-8325-a459cc645a1a","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":559.7302109999999}}
+{"timestamp_ms":1796569617058,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ee55e927-38df-43d1-b55d-9bb726987835","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":727.811455}}
+{"timestamp_ms":1796569617059,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"476ce8f8-7ebf-43f5-b938-2590ce055f19","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":802.468932}}
+{"timestamp_ms":1796569617059,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"56db9fd0-bfac-4bce-a0d7-6f3ea08d85df","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":994.566501}}
+{"timestamp_ms":1796569617057,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1c3898ac-e307-40de-a0a0-92b0e01c1095","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1413.203409}}
+{"timestamp_ms":1796569617061,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"325f551b-74bf-43c9-8dbd-4a882497d62e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":392.046174}}
+{"timestamp_ms":1796569617065,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b1b877e4-b48b-4918-b2af-fa31a6ac145c","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":595.580581}}
+{"timestamp_ms":1796569617065,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b939300a-7eb6-473c-9098-6f49c5e1c84f","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":910.9681280000001}}
+{"timestamp_ms":1796569617065,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0bcb426b-2acd-42da-a985-b3c3761b7013","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":751.2542559999999}}
+{"timestamp_ms":1796569617066,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"f87328f0-b9fd-45f5-98ea-674d30163410","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":934.574169}}
+{"timestamp_ms":1796569617067,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"463eddcb-84f3-4327-a185-8342b671c117","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":351.81701599999997}}
+{"timestamp_ms":1796569617067,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"40640e88-4e99-4750-bac7-418caa74dadf","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":798.385303}}
+{"timestamp_ms":1796569617067,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4653.837294999999}}
+{"timestamp_ms":1796569617068,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"508d55c7-072f-4894-af42-aa7db817de64","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":417.459338}}
+{"timestamp_ms":1796569617068,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"19ffa9cd-33e9-4fa9-8619-b4a36516b051","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":984.399033}}
+{"timestamp_ms":1796569617069,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"61d339c8-a5e7-445e-8b83-a33ef3f676e4","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":179.4829}}
+{"timestamp_ms":1796569617069,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"f16c26e0-61d3-44dd-9005-8024fa6f1a48","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":757.443458}}
+{"timestamp_ms":1796569617070,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e1583d3b-4db0-4e09-8882-20ee496f5e48","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":586.703251}}
+{"timestamp_ms":1796569617070,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"3f29213a-819b-4c55-82f1-67bbc9706e7c","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":945.042054}}
+{"timestamp_ms":1796569617070,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4161.69291}}
+{"timestamp_ms":1796569617071,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0ffad394-51d1-415a-a1a7-165542fc0e73","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1030.6036709999998}}
+{"timestamp_ms":1796569617072,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6faa0b46-bce2-45af-96c3-e4436aed673d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1210.707897}}
+{"timestamp_ms":1796569617071,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":3630.971626}}
+{"timestamp_ms":1796569617072,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b6067f1b-a850-44de-874f-3258f48be819","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1140.35702}}
+{"timestamp_ms":1796569617073,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"f2f3a413-66c0-42c0-8b83-6d33cee233b8","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":311.22025399999995}}
+{"timestamp_ms":1796569617073,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b0ed97f4-522e-4dc0-93fd-64fff35ee626","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":704.12876}}
+{"timestamp_ms":1796569617073,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"5000e410-6e12-4330-badc-03d183b6299e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1305.146626}}
+{"timestamp_ms":1796569617074,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4691.380118}}
+{"timestamp_ms":1796569617074,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"17f1ac1a-8db8-47d8-ac63-9b737a7e6dd4","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":750.4051430000001}}
+{"timestamp_ms":1796569617075,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"80f8ebca-cb0d-4fcf-8040-c622ca1abe39","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":710.8465659999999}}
+{"timestamp_ms":1796569617075,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"46628dd0-eb6c-4291-8496-420c4ad08299","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":942.700217}}
+{"timestamp_ms":1796569617076,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"aa6cab40-4e86-40aa-99c0-64ebbf28ad78","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1400.155812}}
+{"timestamp_ms":1796569617076,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6cea7385-cf73-4494-9d03-3b0bcf056db2","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":919.7008079999999}}
+{"timestamp_ms":1796569617078,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"300b1a71-1667-43fd-8d09-c1faa6cb4d8e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":2631.077179}}
+{"timestamp_ms":1796569617079,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4371.956725}}
+{"timestamp_ms":1796569617080,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"48e33822-cf7e-4d45-a048-4c0b0afb5e5e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":863.9191010000001}}
+{"timestamp_ms":1796569617078,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e9539d41-e0f2-453f-9f0e-d69ce43ee85e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":964.456789}}
+{"timestamp_ms":1796569617081,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"497a7568-0150-4588-988e-1d9e2f424f96","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1545.09066}}
+{"timestamp_ms":1796569617081,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9abbc2e3-4bbc-4186-83ee-72a1be5428ca","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1224.655252}}
+{"timestamp_ms":1796569617082,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"83366e16-ea30-4cc6-b310-ccf05f0df599","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1180.460085}}
+{"timestamp_ms":1796569617082,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"5971e40e-1228-46f1-9433-9d0134b2b97d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":577.4319839999999}}
+{"timestamp_ms":1796569617083,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1746dc82-2ef3-465a-b37a-d2eeaceb14dc","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":889.605286}}
+{"timestamp_ms":1796569617083,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"927b9ff1-5817-4fa2-ad2a-72f25a0cd504","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1170.805315}}
+{"timestamp_ms":1796569617084,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6bea9ae0-e3ad-48b7-a4f3-051b43a36e95","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1023.449702}}
+{"timestamp_ms":1796569617084,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"7b63c167-9135-4c30-9165-5305243c1bc3","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1282.7251589999998}}
+{"timestamp_ms":1796569617086,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5295.685787}}
+{"timestamp_ms":1796569617086,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"315f1e50-1822-4b38-9a48-e783d1954379","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":267.183941}}
+{"timestamp_ms":1796569617086,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4899.475853}}
+{"timestamp_ms":1796569617086,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ea445d4e-8706-426a-ab50-3ffd8c36ac84","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1122.950848}}
+{"timestamp_ms":1796569617088,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"f71ae7e2-7785-4e16-a945-812a4a43f1ad","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1538.4214969999998}}
+{"timestamp_ms":1796569617088,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5127.5482090000005}}
+{"timestamp_ms":1796569617088,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9c7f1ff2-d27a-4077-80bd-634388d1b7d9","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1069.359841}}
+{"timestamp_ms":1796569617089,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"5ac3ce05-422d-4f26-85de-5f2fd14247f7","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":786.0705099999999}}
+{"timestamp_ms":1796569617089,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a6a53407-107a-4ef1-a45a-b9b3567645fd","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":803.744661}}
+{"timestamp_ms":1796569617089,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9a735659-6417-4d9c-a561-bc3864054c38","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1544.928218}}
+{"timestamp_ms":1796569617090,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"745916b0-224e-48fd-8e8f-861ca2a501ea","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":655.113019}}
+{"timestamp_ms":1796569617090,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e3fc28c9-b1d0-4c3c-b479-e3e80e9f1f7a","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":726.0863119999999}}
+{"timestamp_ms":1796569617091,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4087.963204}}
+{"timestamp_ms":1796569617091,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1283bf31-9fb4-4f64-83c0-726f3d5700a5","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":750.911611}}
+{"timestamp_ms":1796569617092,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"fa4c905f-1477-45c7-8f65-ffe8e2e6f629","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":340.06482700000004}}
+{"timestamp_ms":1796569617092,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e3d3693c-5196-497c-ba76-7ca876470e49","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1127.274726}}
+{"timestamp_ms":1796569617092,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0de06772-3975-4a20-8bc3-4a88cb520cbb","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1723.3649440000002}}
+{"timestamp_ms":1796569617093,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0e48b115-06ed-4654-aaab-ad0d472cc7f5","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":688.041559}}
+{"timestamp_ms":1796569617094,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"c1997be1-e715-48b7-b173-b37e13afd663","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1075.639663}}
+{"timestamp_ms":1796569617094,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"23c20a9a-93f7-4124-896a-a69cbf844c47","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":699.951373}}
+{"timestamp_ms":1796569617094,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"4365dccd-d135-4902-ae48-4293a50d3301","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":672.983192}}
+{"timestamp_ms":1796569617094,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ec469cc6-e0ef-4b0d-933c-1eb11db4653d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":989.240393}}
+{"timestamp_ms":1796569617095,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"5b1797e7-6e6c-455e-83c4-983f2d4a2dc5","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1198.813342}}
+{"timestamp_ms":1796569617092,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"2c128618-c15e-4dbd-90c4-ad726f1392bf","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1287.660439}}
+{"timestamp_ms":1796569617096,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"5ca0ceb3-56d0-467e-b2ba-b91e3778411b","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1053.050277}}
+{"timestamp_ms":1796569617096,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a236b1d0-6f49-4b3f-9ee0-439369cb3607","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1182.996133}}
+{"timestamp_ms":1796569617096,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"93002156-0d29-4bb9-9cac-7d0fc4540fba","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1357.0635300000001}}
+{"timestamp_ms":1796569617096,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9cea35ce-027f-4d3c-abb1-a94118b9747e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1733.350208}}
+{"timestamp_ms":1796569617097,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6b2a6591-902c-440d-831a-6ff389fc4084","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1228.1582099999998}}
+{"timestamp_ms":1796569617097,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4900.83729}}
+{"timestamp_ms":1796569617098,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9edead29-06ce-468c-a1f4-5a6cd1151bb3","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1550.2968589999998}}
+{"timestamp_ms":1796569617098,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5183.42836}}
+{"timestamp_ms":1796569617099,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4587.1563479999995}}
+{"timestamp_ms":1796569617099,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"5775ab68-bd9b-4861-8e24-ba02775356f1","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":777.482632}}
+{"timestamp_ms":1796569617100,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ea2a522b-a03f-4738-bf3c-9cdadc707446","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1150.760819}}
+{"timestamp_ms":1796569617101,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a8608a81-30b6-43f3-8758-62f722bf5e68","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":988.948834}}
+{"timestamp_ms":1796569617103,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9374e28a-8900-4cac-a24c-e82eb10b2a02","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":858.1271360000001}}
+{"timestamp_ms":1796569617104,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"822f3a4f-d616-400d-956a-f116c10ba606","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":356.45749}}
+{"timestamp_ms":1796569617104,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"519e651c-34d8-485a-b17b-6b7e54748667","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":959.561335}}
+{"timestamp_ms":1796569617104,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9b52d1ea-56b7-4fcb-9d8d-1230fa87491e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":673.047943}}
+{"timestamp_ms":1796569617105,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"9e816d77-c2ca-4e55-acc2-ba923e97c996","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1402.16712}}
+{"timestamp_ms":1796569617105,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"bf7d31ae-8c2d-438e-ac1d-0598281ace66","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1253.604948}}
+{"timestamp_ms":1796569617106,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"3b93190b-57de-4b4d-bdb5-3aa9f4cdf678","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1017.104269}}
+{"timestamp_ms":1796569617106,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"36ea295c-7844-4e4f-8b35-a7e98f99ab56","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1413.635044}}
+{"timestamp_ms":1796569617106,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"75fa7e8b-b7e5-4d72-b08b-534aec927362","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1218.7793920000001}}
+{"timestamp_ms":1796569617105,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"f8ffed94-28de-45ca-8de4-069ea1023430","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1023.769345}}
+{"timestamp_ms":1796569617107,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"4b989623-24d8-4b25-92ea-a16f63d4144d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":735.229455}}
+{"timestamp_ms":1796569617108,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e7a634b8-f9ce-4d3d-bce7-829883a60cc3","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1229.4105769999999}}
+{"timestamp_ms":1796569617109,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ff6f5ea2-8a0a-4528-a75f-adb4481dbb9d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":323.963717}}
+{"timestamp_ms":1796569617109,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4082.154601}}
+{"timestamp_ms":1796569617110,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"94f8543c-fa14-4326-9159-a8528b0e62f1","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1194.572711}}
+{"timestamp_ms":1796569617111,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"225b915f-b08f-4f50-ab0f-68221b7575a3","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":830.949136}}
+{"timestamp_ms":1796569617112,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4809.591015}}
+{"timestamp_ms":1796569617112,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"2f7e23bf-4a06-4261-9db0-306de6bbd791","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":210.62960999999999}}
+{"timestamp_ms":1796569617113,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b8b7d9e7-f244-49b8-ac02-2c70e6a19711","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":689.449469}}
+{"timestamp_ms":1796569617113,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"33667cb2-e281-4e1a-ad3f-524abfba6d79","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":359.936665}}
+{"timestamp_ms":1796569617115,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"39a4e037-5066-4c65-a8b8-6282457d7068","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1170.524671}}
+{"timestamp_ms":1796569617116,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"dd4d61b6-5da0-49bc-8708-2826dec4460d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1755.695016}}
+{"timestamp_ms":1796569617116,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"92ddcc95-1569-4ae2-ac1c-75c5d8053518","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":493.588905}}
+{"timestamp_ms":1796569617115,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4493.219337}}
+{"timestamp_ms":1796569617116,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"93cbdd96-ed2c-4234-9c8c-0fc298b2120b","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1803.194814}}
+{"timestamp_ms":1796569617116,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"1988c9c5-4f37-4716-baad-401a9bb05469","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":880.896456}}
+{"timestamp_ms":1796569617117,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"77374260-55c9-47bd-b78e-5ab0e61bb786","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1337.382663}}
+{"timestamp_ms":1796569617118,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"326d5cb7-7b21-4eba-9df4-66f651cbbdf0","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":337.124626}}
+{"timestamp_ms":1796569617118,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4492.913197}}
+{"timestamp_ms":1796569617118,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a5524f71-dc60-4feb-acd3-cc8dda17b3b9","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1291.01464}}
+{"timestamp_ms":1796569617119,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"3ebbc7b9-5b43-4bee-8135-5c624f716f69","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":902.9261779999999}}
+{"timestamp_ms":1796569617119,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"2b3f7840-fbe3-49be-b988-3b244a5fc1ae","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1073.995453}}
+{"timestamp_ms":1796569617119,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b49d644c-d8b8-4cd1-b2cf-3e35f2184a24","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":907.010283}}
+{"timestamp_ms":1796569617120,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"15cb7ad4-ec7d-4cee-afa0-a36cf89d7766","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1236.984189}}
+{"timestamp_ms":1796569617120,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"d013fd0a-6e23-4874-9f02-40375597608c","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1101.266852}}
+{"timestamp_ms":1796569617120,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"17322b82-4bc8-4183-9b5d-da50d6b9441f","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1454.585797}}
+{"timestamp_ms":1796569617120,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"423abfe1-f6d1-4575-ad1b-f618a15ae8ba","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1434.866209}}
+{"timestamp_ms":1796569617121,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a0228f84-3f28-4650-8f97-ebede2e25b78","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1343.818631}}
+{"timestamp_ms":1796569617122,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a3f6d88a-ee14-4560-a739-c25829f0acbd","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":929.1866140000001}}
+{"timestamp_ms":1796569617123,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"b3d0cee8-1d74-449e-aff2-cd9f29348185","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1293.100522}}
+{"timestamp_ms":1796569617123,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"68f23e72-19d5-4feb-a183-e7c7bca61066","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1057.910888}}
+{"timestamp_ms":1796569617123,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"666628c3-fd69-4647-98a2-839f8f69a3d5","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":918.133457}}
+{"timestamp_ms":1796569617124,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"adf5baf2-6bd6-48f7-a7bd-36c396c45c08","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1328.2343079999998}}
+{"timestamp_ms":1796569617124,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"cf755891-cced-469d-b910-91d54c905606","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1367.524376}}
+{"timestamp_ms":1796569617124,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"da8a0191-933c-4393-a587-ee7bc0ce237e","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1455.4185909999999}}
+{"timestamp_ms":1796569617125,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6122ddbf-0c4d-47c9-ac3a-fbf2827226fe","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":965.05262}}
+{"timestamp_ms":1796569617125,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4936.574259}}
+{"timestamp_ms":1796569617125,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4073.3420770000002}}
+{"timestamp_ms":1796569617126,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5163.488431}}
+{"timestamp_ms":1796569617126,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4662.371}}
+{"timestamp_ms":1796569617126,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"3e3685d7-9e57-406d-b15c-c4dd8466c431","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1230.605728}}
+{"timestamp_ms":1796569617127,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"616dffbe-ee60-44b3-a791-eb04237dce28","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":424.97407799999996}}
+{"timestamp_ms":1796569617127,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"912c39ac-8360-4515-87cf-09a3aa24b6fc","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1540.1853380000002}}
+{"timestamp_ms":1796569617128,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"324566cf-2b8c-4b4e-90a2-db4fa5644b88","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1248.962946}}
+{"timestamp_ms":1796569617128,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4265.326775}}
+{"timestamp_ms":1796569617128,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"dc2dd07a-7964-4520-9696-5b7c9d076d96","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":999.531897}}
+{"timestamp_ms":1796569617129,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"8a96f4e3-1b94-4ca2-9421-5df16cb9886c","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1454.513884}}
+{"timestamp_ms":1796569617129,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"d5d910c6-a5ba-4665-a59d-3f13c20c1059","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":964.515599}}
+{"timestamp_ms":1796569617129,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"22f4b1f8-be95-4a6d-aefe-0e72e694e0f0","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":980.8470510000001}}
+{"timestamp_ms":1796569617130,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"456e759c-361a-4982-985f-12d33b04f237","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":592.320961}}
+{"timestamp_ms":1796569617130,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ce99203a-dc1e-4217-9bbd-555a7321b882","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":807.114118}}
+{"timestamp_ms":1796569617130,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"f27225fc-0955-4a69-bc42-2e7e43fd21f8","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":723.562953}}
+{"timestamp_ms":1796569617129,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6908e6d7-01ef-4416-8617-5cdad9e8cb1c","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1274.3459320000002}}
+{"timestamp_ms":1796569617132,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"c0c619cc-3c98-4863-b149-40730724a2a0","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1287.8110199999999}}
+{"timestamp_ms":1796569617133,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4873.327279}}
+{"timestamp_ms":1796569617134,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"3bac54ad-73df-4995-8a1a-96c4fa72f233","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":919.84329}}
+{"timestamp_ms":1796569617134,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"ed47e94d-0c10-4035-99bc-5d25a9de2e94","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":898.9635430000001}}
+{"timestamp_ms":1796569617134,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"43107382-686e-42af-a2f5-098e7ea75885","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1094.8513950000001}}
+{"timestamp_ms":1796569617135,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5172.076379}}
+{"timestamp_ms":1796569617135,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"6ae930fb-4328-451f-bfdf-e3be46e66634","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1249.7465189999998}}
+{"timestamp_ms":1796569617135,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0355f2bc-001f-49d3-a5b4-baa043dc7ee4","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":895.9661679999999}}
+{"timestamp_ms":1796569617136,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4164.712466}}
+{"timestamp_ms":1796569617136,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"a8902747-2460-410a-b75c-2b31f19b171d","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1024.3351679999998}}
+{"timestamp_ms":1796569617136,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"250b4c00-0b42-4382-8a00-40f92e1dce99","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":509.154223}}
+{"timestamp_ms":1796569617137,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5078.440886}}
+{"timestamp_ms":1796569617138,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"efb86c22-07ea-4cd0-8313-37665efa2eba","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":706.313089}}
+{"timestamp_ms":1796569617140,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0c39a32e-1de3-49cd-8ed6-e54540b36ec9","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1061.197087}}
+{"timestamp_ms":1796569617140,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4373.678079}}
+{"timestamp_ms":1796569617140,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":5019.399949000001}}
+{"timestamp_ms":1796569617140,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"913d808a-d41b-4b3d-89ec-6e2964c8c471","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":333.850488}}
+{"timestamp_ms":1796569617141,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"8cef34c6-f982-4a34-b8b3-107a606e4e84","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":985.8463760000001}}
+{"timestamp_ms":1796569617142,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"be8bc990-d689-4745-ade3-43e91be2f897","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":700.729238}}
+{"timestamp_ms":1796569617142,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0505e5af-cd74-4b3e-9e6b-7cc1e45d6526","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":917.200653}}
+{"timestamp_ms":1796569617142,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"0575f6dd-3503-4f36-9c62-c758b2f0dd96","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":346.482146}}
+{"timestamp_ms":1796569617144,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"8e247600-1e2e-4357-ad92-96d50107d970","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1064.2607619999999}}
+{"timestamp_ms":1796569617144,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"524f2037-a21a-472d-ade7-61ba335368ea","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1636.05088}}
+{"timestamp_ms":1796569617144,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"e2d7b98c-bbba-4d72-a3f5-904cfc95040a","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":1405.015287}}
+{"timestamp_ms":1796569617144,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4581.674361}}
+{"timestamp_ms":1796569617145,"level":"INFO","target":"litellm_inference_messages","message":"span closed","fields":{"route":"messages","model":"anthropic/claude-haiku-4-5","stream":true,"resolved_model":"claude-haiku-4-5","provider":"anthropic","outcome":"success","span_name":"litellm.route","duration_ms":4228.76205}}
+{"timestamp_ms":1796569617146,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"79dafb23-3143-4c83-a15a-e89176c5ecdc","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":931.3462040000001}}
+{"timestamp_ms":1796569617150,"level":"INFO","target":"litellm_gateway::middleware::request_log","message":"response headers","fields":{"request_id":"4f6087d4-8dec-4642-9a86-04e47acdaf7f","method":"POST","path":"/v1/messages","status":200,"time_to_headers_ms":940.7997019999999}}
+INFO:     Received SIGTERM, exiting.
+INFO:     Terminated child process [216]
+INFO:     Terminated child process [14]
+INFO:     Terminated child process [15]
+INFO:     Terminated child process [16]
+INFO:     Waiting for child process [216]
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [15]
+INFO:     Waiting for application shutdown.
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16]
+INFO:     Application shutdown complete.
+INFO:     Finished server process [14]
+INFO:     Started server process [216]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#              'I don't like how this works...'               #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+15:07:08 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 4 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 4 times the configured values. Configure Redis to share one count across workers.
+15:07:08 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+LiteLLM: Proxy initialized with Config, Set models:
+    claude-mock
+15:07:08 - LiteLLM Proxy:WARNING: proxy_server.py:2163 - gc.freeze pinned 2508343 startup objects
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [216]
+INFO:     Waiting for child process [14]
+INFO:     Waiting for child process [15]
+INFO:     Waiting for child process [16]
+INFO:     Stopping parent process [8]

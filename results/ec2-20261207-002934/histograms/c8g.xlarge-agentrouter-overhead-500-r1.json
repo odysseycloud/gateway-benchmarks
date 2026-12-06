@@ -1,0 +1,95 @@
+{
+ "latency_ms": [
+  {
+   "lo_ms": 60.5,
+   "hi_ms": 61,
+   "count": 743
+  },
+  {
+   "lo_ms": 61,
+   "hi_ms": 61.5,
+   "count": 14959
+  },
+  {
+   "lo_ms": 61.5,
+   "hi_ms": 62,
+   "count": 11271
+  },
+  {
+   "lo_ms": 62,
+   "hi_ms": 63,
+   "count": 2886
+  },
+  {
+   "lo_ms": 63,
+   "hi_ms": 65,
+   "count": 61
+  },
+  {
+   "lo_ms": 65,
+   "hi_ms": 70,
+   "count": 79
+  },
+  {
+   "lo_ms": 70,
+   "hi_ms": 80,
+   "count": 1
+  }
+ ],
+ "latency_percentiles_ms": {
+  "max": 70.217,
+  "p50": 61.467,
+  "p90": 62.001,
+  "p99": 62.205,
+  "p99.9": 67.088,
+  "p99.99": 68.603
+ },
+ "load": 500,
+ "name": "agentrouter",
+ "requests": 30000,
+ "ttfb_ms": [
+  {
+   "lo_ms": 60.5,
+   "hi_ms": 61,
+   "count": 764
+  },
+  {
+   "lo_ms": 61,
+   "hi_ms": 61.5,
+   "count": 14961
+  },
+  {
+   "lo_ms": 61.5,
+   "hi_ms": 62,
+   "count": 11275
+  },
+  {
+   "lo_ms": 62,
+   "hi_ms": 63,
+   "count": 2859
+  },
+  {
+   "lo_ms": 63,
+   "hi_ms": 65,
+   "count": 61
+  },
+  {
+   "lo_ms": 65,
+   "hi_ms": 70,
+   "count": 79
+  },
+  {
+   "lo_ms": 70,
+   "hi_ms": 80,
+   "count": 1
+  }
+ ],
+ "ttfb_percentiles_ms": {
+  "max": 70.217,
+  "p50": 61.466,
+  "p90": 61.999,
+  "p99": 62.204,
+  "p99.9": 67.087,
+  "p99.99": 68.602
+ }
+}

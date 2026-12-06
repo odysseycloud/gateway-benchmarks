@@ -1,0 +1,38 @@
+[c8g.xlarge] gateway host 15.135.220.235 (arm64, 4 vCPU, $0.2076/hr); load generator 3.27.253.18
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.xlarge] pulling gateway images
+[c8g.xlarge] scenario realisticanthropic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[c8g.xlarge] direct realisticanthropic load=500 ...
+[c8g.xlarge] direct realisticanthropic load=500 rep=1: rps=495 p50=2717.84ms p99=4900.55ms success=98.98% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=1000 ...
+[c8g.xlarge] direct realisticanthropic load=1000 rep=1: rps=990 p50=2730.77ms p99=4901.27ms success=98.97% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=2000 ...
+[c8g.xlarge] direct realisticanthropic load=2000 rep=1: rps=1980 p50=2726.40ms p99=4898.63ms success=99.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=2000 ...
+[c8g.xlarge] direct realisticanthropic load=2000 rep=2: rps=1979 p50=2720.95ms p99=4899.01ms success=98.96% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct realisticanthropic load=2000 ...
+[c8g.xlarge] direct realisticanthropic load=2000 rep=3: rps=1980 p50=2738.27ms p99=4899.61ms success=99.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=500 ...
+[c8g.xlarge] litellm realisticanthropic 500 answered by: python-server (last 30 s of logs: rust-gateway 0, python 515)
+[c8g.xlarge] litellm realisticanthropic load=500 rep=1: rps=4 p50=37240.63ms p99=56068.91ms success=0.90% gw cpu avg/peak=374/401% mem peak=6143MiB state=oom other-cpu=4% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=1000 ...
+[c8g.xlarge] litellm realisticanthropic 1000 answered by: python-server (last 30 s of logs: rust-gateway 0, python 0)
+[c8g.xlarge] litellm realisticanthropic load=1000 rep=1: rps=0 p50=0.00ms p99=0.00ms success=0.00% gw cpu avg/peak=316/396% mem peak=6085MiB state=oom other-cpu=4% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=2000 ...
+[c8g.xlarge] litellm realisticanthropic 2000 answered by: python-server (last 30 s of logs: rust-gateway 0, python 0)
+[c8g.xlarge] litellm realisticanthropic load=2000 rep=1: rps=0 p50=0.00ms p99=0.00ms success=0.00% gw cpu avg/peak=279/392% mem peak=6142MiB state=oom other-cpu=5% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=2000 ...
+[c8g.xlarge] litellm realisticanthropic 2000 answered by: python-server (last 30 s of logs: rust-gateway 0, python 0)
+[c8g.xlarge] litellm realisticanthropic load=2000 rep=2: rps=0 p50=0.00ms p99=0.00ms success=0.00% gw cpu avg/peak=266/393% mem peak=6142MiB state=oom other-cpu=4% ena=0
+[c8g.xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realisticanthropic load=2000 ...
+[c8g.xlarge] litellm realisticanthropic 2000 answered by: python-server (last 30 s of logs: rust-gateway 0, python 0)
+[c8g.xlarge] litellm realisticanthropic load=2000 rep=3: rps=0 p50=0.00ms p99=0.00ms success=0.00% gw cpu avg/peak=251/389% mem peak=6144MiB state=oom other-cpu=5% ena=0
+[c8g.xlarge] done

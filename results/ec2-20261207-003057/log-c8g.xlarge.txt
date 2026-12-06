@@ -1,0 +1,54 @@
+[c8g.xlarge] gateway host 3.24.213.162 (arm64, 4 vCPU, $0.2076/hr); load generator 16.178.205.161
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.xlarge] pulling gateway images
+[c8g.xlarge] scenario lin: mock LATENCY_MS=0 RESP_BYTES=1024
+[c8g.xlarge] direct lin load=max ...
+[c8g.xlarge] direct lin load=max rep=1: rps=76751 p50=0.28ms p99=1.83ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct lin load=3000 ...
+[c8g.xlarge] direct lin load=3000 rep=1: rps=2999 p50=0.29ms p99=0.93ms success=100% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] litellm lin served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm lin load=max ...
+[c8g.xlarge] litellm lin max answered by: python-server (last 30 s of logs: rust-gateway 0, python 1089)
+[c8g.xlarge] litellm lin load=max rep=1: rps=342 p50=101.42ms p99=199.33ms success=100% gw cpu avg/peak=201/382% mem peak=5252MiB state=ok other-cpu=6% ena=0
+[c8g.xlarge] litellm lin served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm lin load=3000 ...
+[c8g.xlarge] litellm lin 3000 answered by: python-server (last 30 s of logs: rust-gateway 0, python 6165)
+[c8g.xlarge] litellm lin load=3000 rep=1: rps=341 p50=30.43ms p99=318.30ms success=100% gw cpu avg/peak=348/396% mem peak=5265MiB state=ok other-cpu=5% ena=0
+[c8g.xlarge] scenario overhead: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct overhead load=500 ...
+[c8g.xlarge] direct overhead load=500 rep=1: rps=500 p50=60.23ms p99=61.17ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] direct overhead load=2000 ...
+[c8g.xlarge] direct overhead load=2000 rep=1: rps=2000 p50=60.41ms p99=61.15ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] litellm overhead served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm overhead load=500 ...
+[c8g.xlarge] litellm overhead 500 answered by: python-server (last 30 s of logs: rust-gateway 0, python 6455)
+[c8g.xlarge] litellm overhead load=500 rep=1: rps=500 p50=1751.00ms p99=10543.16ms success=100.00% gw cpu avg/peak=374/385% mem peak=5306MiB state=ok other-cpu=6% ena=0
+[c8g.xlarge] litellm overhead served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm overhead load=2000 ...
+[c8g.xlarge] litellm overhead 2000 answered by: python-server (last 30 s of logs: rust-gateway 0, python 2652)
+[c8g.xlarge] litellm overhead load=2000 rep=1: rps=1639 p50=28870.17ms p99=56437.89ms success=81.95% gw cpu avg/peak=372/384% mem peak=5313MiB state=ok other-cpu=6% ena=0
+[c8g.xlarge] scenario realistic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[c8g.xlarge] direct realistic load=200 ...
+[c8g.xlarge] direct realistic load=200 rep=1: rps=198 p50=2639.97ms p99=4912.19ms success=99.10% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] litellm realistic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm realistic load=200 ...
+[c8g.xlarge] litellm realistic 200 answered by: python-server (last 30 s of logs: rust-gateway 0, python 1626)
+[c8g.xlarge] litellm realistic load=200 rep=1: rps=198 p50=10309.79ms p99=15230.47ms success=99.15% gw cpu avg/peak=362/375% mem peak=5619MiB state=ok other-cpu=2% ena=0
+[c8g.xlarge] scenario largeprompt: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct largeprompt load=1000 ...
+[c8g.xlarge] direct largeprompt load=1000 rep=1: rps=1000 p50=60.92ms p99=61.75ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] litellm largeprompt served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm largeprompt load=1000 ...
+[c8g.xlarge] litellm largeprompt 1000 answered by: python-server (last 30 s of logs: rust-gateway 0, python 0)
+[c8g.xlarge] litellm largeprompt load=1000 rep=1: rps=716 p50=8642.86ms p99=23708.62ms success=71.62% gw cpu avg/peak=376/384% mem peak=5314MiB state=ok other-cpu=5% ena=12152
+[c8g.xlarge] scenario anthropic: mock LATENCY_MS=60 RESP_BYTES=1024
+[c8g.xlarge] direct anthropic load=2000 ...
+[c8g.xlarge] direct anthropic load=2000 rep=1: rps=2000 p50=60.53ms p99=61.13ms success=100.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.xlarge] litellm anthropic served by: python (x-litellm-rust header)
+[c8g.xlarge] litellm anthropic load=2000 ...
+[c8g.xlarge] litellm anthropic 2000 answered by: python-server (last 30 s of logs: rust-gateway 0, python 601)
+[c8g.xlarge] litellm anthropic load=2000 rep=1: rps=1499 p50=23844.64ms p99=49188.10ms success=74.94% gw cpu avg/peak=391/402% mem peak=5370MiB state=ok other-cpu=7% ena=0
+[c8g.xlarge] done
