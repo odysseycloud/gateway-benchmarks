@@ -217,25 +217,43 @@ if rates:
     finish(fig, "5-long-tail.png", f"The long tail at {L:,} requests per second",
            f"Latency percentiles from per-request histograms (exact percentiles; older runs fall back to histogram bucket edges). 60 ms mock LLM, 60 s. {H}. Clean runs only.")
 
-# 6. CPU per 1,000 req/s by chip (small multiples per gateway) at 2000 req/s
+# Grouped bars on ONE shared scale: gateways along the x axis, one bar per chip.
+# A shared scale shows both comparisons at once: chip vs chip within a gateway, and gateway vs gateway.
+CHIPCOLOR = ["#9DB7E0", "#1F4E9C", "#9AA0A6"]  # Graviton3, Graviton4, Intel (by host order)
+def chip_groups(metric, fmt, name, title, sub, ylabel):
+    groups, failed = [], []
+    for g in gws:
+        vals = [metric(h, g) for h in hosts]
+        if all(v is None for v in vals): failed.append(g); continue
+        groups.append((g, vals))
+    fig, ax = plt.subplots(figsize=(10, 4.2))
+    w = 0.8 / max(len(hosts), 1)
+    for gi, (g, vals) in enumerate(groups):
+        for hi, v in enumerate(vals):
+            x = gi + (hi - (len(hosts) - 1) / 2) * w
+            if v is None:
+                ax.text(x, 0, "n/a", ha="center", va="bottom", fontsize=8, color=MUTED); continue
+            ax.bar(x, v, width=w * 0.92, color=CHIPCOLOR[hi % len(CHIPCOLOR)], edgecolor="white", linewidth=1,
+                   label=HOSTLABEL.get(hosts[hi], hosts[hi]).replace("\n", " ") if gi == 0 else None)
+            ax.text(x, v, fmt(v), ha="center", va="bottom", fontsize=8.5)
+    ax.set_xticks(range(len(groups))); ax.set_xticklabels([LABEL[g] for g, _ in groups], fontsize=11)
+    ax.grid(axis="x", visible=False); ax.set_ylabel(ylabel)
+    top = max([v for _, vals in groups for v in vals if v is not None] or [1])
+    ax.set_ylim(0, top * 1.18)
+    ax.legend(loc="upper left", frameon=False, ncol=len(hosts), fontsize=9)
+    note = (f"Not shown: {', '.join(LABEL[g] for g in failed)}, which did not run cleanly at this rate on any chip." if failed else None)
+    finish(fig, name, title, sub, note)
+
+# 6. CPU per 1,000 req/s by chip, all gateways on one scale, at 2000 req/s
 ref = 2000 if 2000 in rates else (rates[0] if rates else None)
 if ref:
-    fig, axes = plt.subplots(1, len(gws), figsize=(3.2 * len(gws), 3.8), sharey=False)
-    for ax, g in zip(axes, gws):
-        vals, fails = [], []
-        for i, h in enumerate(hosts):
-            v = (agg(h, g, "overhead", ref, "gw_avg_cpu") / 100) / (agg(h, g, "overhead", ref, "rps") / 1000) if clean(h, g, "overhead", ref) else None
-            vals.append(v); rec("6-cpu-per-1k", host=h, gateway=g, rate=ref, value=v, unit="vCPU per 1000 req/s")
-            if v is None: fails.append((i, status(h, g, "overhead", ref))); continue
-            ax.bar(i, v, color=COLOR[g], width=0.62, edgecolor="white", linewidth=2); ax.text(i, v, f"{v:.2f}", ha="center", va="bottom", fontsize=9)
-        ax.set_xticks(range(len(hosts))); ax.set_xticklabels([HOSTLABEL.get(h, h) for h in hosts], fontsize=8)
-        ax.set_title(LABEL[g], fontsize=11, loc="left"); ax.grid(axis="x", visible=False)
-        ax.set_ylim(0, max([v for v in vals if v] or [1]) * 1.25)
-        for i, txt in fails: ax.text(i, ax.get_ylim()[1] * 0.08, "\n".join(textwrap.wrap(txt, 12)), ha="center", va="bottom", fontsize=8, color=MUTED)
-        if len(fails) == len(hosts): ax.set_yticks([])
-    axes[0].set_ylabel("vCPU per 1,000 req/s (lower is better)")
-    finish(fig, "6-cpu-per-1000rps.png", "CPU each gateway needs, by chip",
-           f"Average gateway CPU at a steady {ref:,} req/s (60 ms mock, 1 KB), per 1,000 req/s. Each panel has its own scale.")
+    def cpu_per_1k(h, g):
+        v = (agg(h, g, "overhead", ref, "gw_avg_cpu") / 100) / (agg(h, g, "overhead", ref, "rps") / 1000) if clean(h, g, "overhead", ref) else None
+        rec("6-cpu-per-1k", host=h, gateway=g, rate=ref, value=v, unit="vCPU per 1000 req/s")
+        return v
+    chip_groups(cpu_per_1k, lambda v: f"{v:.2f}", "6-cpu-per-1000rps.png", "CPU each gateway needs, by chip",
+                f"Average gateway CPU at a steady {ref:,} req/s (60 ms mock, 1 KB), per 1,000 req/s. One shared scale.",
+                "vCPU per 1,000 req/s (lower is better)")
 
 # 7. Memory
 if ref:
@@ -293,28 +311,20 @@ if model:
            f"sized so the cluster still carries all traffic with one zone down, plus {int((HEADROOM-1)*100)}% headroom. CPU per request measured on {H}. Each panel has its own scale.",
            "Gateway resources only: no cluster, nodes' spare capacity, load balancer, licences, logging or LLM costs. Linear scaling assumed beyond the tested rate.")
 
-# 9. Cost per billion requests by chip (pay for CPU used, at instance price per vCPU)
+# 9. Cost per billion requests by chip (pay for CPU used, at instance price per vCPU), one shared scale
 PRICE = {r["host"]: f(r["price_hr"]) for r in rows}
 VCPU = 4
 if ref:
-    fig, axes = plt.subplots(1, len(gws), figsize=(3.2 * len(gws), 3.8))
-    for ax, g in zip(axes, gws):
-        vals, fails = [], []
-        for i, h in enumerate(hosts):
-            if clean(h, g, "overhead", ref) and PRICE.get(h):
-                cps = (agg(h, g, "overhead", ref, "gw_avg_cpu") / 100) / agg(h, g, "overhead", ref, "rps")
-                v = cps * PRICE[h] / VCPU / 3600 * 1e9
-            else: v = None
-            vals.append(v); rec("9-cost-per-billion", host=h, gateway=g, rate=ref, value=v, unit="US$ per 1B requests (CPU only)")
-            if v is None: fails.append((i, status(h, g, "overhead", ref))); continue
-            ax.bar(i, v, color=COLOR[g], width=0.62, edgecolor="white", linewidth=2); ax.text(i, v, f"${v:,.2f}", ha="center", va="bottom", fontsize=9)
-        ax.set_xticks(range(len(hosts))); ax.set_xticklabels([HOSTLABEL.get(h, h) for h in hosts], fontsize=8)
-        ax.set_title(LABEL[g], fontsize=11, loc="left"); ax.grid(axis="x", visible=False); ax.set_ylim(0, max([v for v in vals if v] or [1]) * 1.25)
-        for i, txt in fails: ax.text(i, ax.get_ylim()[1] * 0.08, "\n".join(textwrap.wrap(txt, 12)), ha="center", va="bottom", fontsize=8, color=MUTED)
-        if len(fails) == len(hosts): ax.set_yticks([])
-    axes[0].set_ylabel("US$ per billion requests (lower is better)")
-    finish(fig, "9-cost-per-billion-by-chip.png", "Graviton vs Intel: CPU cost per billion requests",
-           f"Gateway CPU used at {ref:,} req/s x the instance's on-demand price per vCPU (Sydney). Each panel has its own scale.")
+    def cost_per_billion(h, g):
+        if clean(h, g, "overhead", ref) and PRICE.get(h):
+            cps = (agg(h, g, "overhead", ref, "gw_avg_cpu") / 100) / agg(h, g, "overhead", ref, "rps")
+            v = cps * PRICE[h] / VCPU / 3600 * 1e9
+        else: v = None
+        rec("9-cost-per-billion", host=h, gateway=g, rate=ref, value=v, unit="US$ per 1B requests (CPU only)")
+        return v
+    chip_groups(cost_per_billion, lambda v: f"${v:,.2f}", "9-cost-per-billion-by-chip.png", "Graviton vs Intel: CPU cost per billion requests",
+                f"Gateway CPU used at {ref:,} req/s x the instance's on-demand price per vCPU (Sydney). One shared scale.",
+                "US$ per billion requests (lower is better)")
 
 # 10. Anthropic Messages API (/v1/messages): Lin's method + p99 at 3,000 req/s, with LiteLLM's Rust gateway
 if any(r["scenario"] == "linanthropic" for r in rows):
