@@ -29,7 +29,7 @@ RUST="LITELLM_RUST_FIRST=1 LITELLM_MASTER_KEY=sk-benchmark"
 
 step() {
   echo; echo "######## $1"; shift
-  env "$@" "$B"
+  env "$@" bash "$B"
 }
 
 run() {
