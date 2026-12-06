@@ -30,6 +30,8 @@ export BIFROST_IMAGE=${BIFROST_IMAGE:-maximhq/bifrost:v2.8.0}
 export LITELLM_IMAGE=${LITELLM_IMAGE:-ghcr.io/berriai/litellm:v1.112.2}
 # Agent Router v1.3.0 (18 Nov 2026) is still the latest release: docker-compose.yml already pins it.
 
+# Agent Router always with its extproc limit raised (agentrouter/config-extproc.yaml), unless overridden.
+export AR_TUNED=${AR_TUNED:-2}
 B=./ec2/benchmark-ec2.sh
 RUST="LITELLM_RUST_FIRST=1 LITELLM_MASTER_KEY=sk-benchmark"
 
@@ -50,6 +52,8 @@ run() {
                           GW_TYPES=c8g.xlarge SCENARIOS=realisticanthropic ANTHROPIC_REALISTIC_RATES="500 1000 2000" ;;
     bifrost-mem)     step "$1" GATEWAYS=bifrost GW_TYPES=r8g.xlarge GW_MEM_GIB=24 PRICE_OVERRIDE="r8g.xlarge=0" \
                           SCENARIOS=realistic REALISTIC_RATES=2000 ;;
+    scaling-ar)      step "$1" GATEWAYS=agentrouter GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
+                          SCENARIOS="lin overhead" OVERHEAD_RATES="5000 10000 20000" ;;
     scaling)         step "$1" GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
                           SCENARIOS="lin overhead" OVERHEAD_RATES="5000 10000 20000" ;;
     scaling-rust)    step "$1" GATEWAYS="agentgateway bifrost litellm" $RUST LITELLM_CONFIG=./litellm/config-rustfirst.yaml \
