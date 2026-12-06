@@ -367,7 +367,7 @@ if any(r["scenario"] == "linanthropic" for r in rows):
     d = agg(host, "direct", "linanthropic", "max", "rps")
     finish(fig, "10-messages-api.png", "Anthropic Messages API (/v1/messages), including LiteLLM's Rust gateway",
            f"Lin Sun's method on /v1/messages: fortio, 32 connections, instant mock, 1 KB. {H}, 4 vCPU. Mean of 3 runs.",
-           (f"Direct to the mock: {d:,.0f} req/s. " if d else "") + ("LiteLLM 1.112.0 with LITELLM_RUST_FIRST=1; every request answered by its Rust gateway (from its logs)." if rust else ""))
+           (f"Direct to the mock: {d:,.0f} req/s. " if d else "") + ("LiteLLM 1.112.2 with LITELLM_RUST_FIRST=1; every request answered by its Rust gateway (from its logs)." if rust else ""))
 
 # chart-data.csv + summary.md
 keys = sorted({k for d in data for k in d}, key=lambda k: (k != "chart", k))

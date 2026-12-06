@@ -13,6 +13,9 @@
 #   ./ec2/gap-runs.sh bifrost-mem     ~15 min  Bifrost streaming at 2,000 req/s with 24 GB: leak, or just a bigger footprint?
 #   ./ec2/gap-runs.sh scaling         ~1 h     All gateways on 8 and 16 vCPU (memory scaled 1.5 GB per vCPU).
 #   ./ec2/gap-runs.sh scaling-rust    ~45 min  /v1/messages on 8 and 16 vCPU: agentgateway, Bifrost, LiteLLM's Rust gateway.
+#   ./ec2/gap-runs.sh streaming-big   ~50 min  Streaming at 1,000 / 2,000 / 4,000 req/s on 8 and 16 vCPU (14 / 28 GB): how much
+#                                              CPU and memory each gateway needs to stream cleanly, and what that costs.
+#   ./ec2/gap-runs.sh streaming-big-rust ~40 min  The same on /v1/messages for LiteLLM's Rust gateway (with agentgateway, Bifrost).
 #   ./ec2/gap-runs.sh all                      All of the above, one after another.
 #
 # Each step writes its own results/ec2-<timestamp>/ folder. Steps can run side by side in separate terminals
@@ -52,8 +55,13 @@ run() {
     scaling-rust)    step "$1" GATEWAYS="agentgateway bifrost litellm" $RUST LITELLM_CONFIG=./litellm/config-rustfirst.yaml \
                           GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
                           SCENARIOS="linanthropic anthropic" ANTHROPIC_RATES="5000 10000 20000" ;;
-    all) for s in ar-check smoke main litellm-rust litellm-noretry bifrost-mem scaling scaling-rust; do run "$s"; done ;;
-    *) sed -n '2,18p' "$0"; exit 1 ;;
+    streaming-big)   step "$1" GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.75 AR_TUNED=2 \
+                          SCENARIOS=realistic REALISTIC_RATES="1000 2000 4000" ;;
+    streaming-big-rust) step "$1" GATEWAYS="agentgateway bifrost litellm" $RUST LITELLM_CONFIG=./litellm/config-rustfirst.yaml \
+                          GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.75 \
+                          SCENARIOS=realisticanthropic ANTHROPIC_REALISTIC_RATES="1000 2000 4000" ;;
+    all) for s in ar-check smoke main litellm-rust litellm-noretry bifrost-mem scaling scaling-rust streaming-big streaming-big-rust; do run "$s"; done ;;
+    *) sed -n '2,21p' "$0"; exit 1 ;;
   esac
 }
 run "${1:-}"
