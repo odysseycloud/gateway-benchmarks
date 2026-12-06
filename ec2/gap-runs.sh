@@ -4,8 +4,10 @@
 #   ./ec2/gap-runs.sh ar-check        ~20 min  Agent Router, Graviton4, streaming at 2,000 req/s, extproc limit raised.
 #                                              Run this first: it shows whether the raised limit takes effect.
 #   ./ec2/gap-runs.sh smoke           ~25 min  Quick pass of every gateway on the latest releases (catches config breaks).
-#   ./ec2/gap-runs.sh main            ~2.5 h   Everything again on the latest releases, all three chips.
-#   ./ec2/gap-runs.sh ar-extproc      ~45 min  Agent Router, all three chips, with its extproc limit raised.
+#   ./ec2/gap-runs.sh main            ~2.5 h   Everything again on the latest releases, all three chips. Agent Router runs
+#                                              with its extproc limit raised; its default-limit numbers come from the
+#                                              3 Dec run, which used the same v1.3.0 release.
+#   ./ec2/gap-runs.sh ar-default      ~45 min  Optional: Agent Router at its default limit again (only if v1.3.0 is superseded).
 #   ./ec2/gap-runs.sh litellm-rust    ~45 min  /v1/messages: agentgateway, Bifrost, LiteLLM's Rust gateway (latest).
 #   ./ec2/gap-runs.sh litellm-noretry ~15 min  LiteLLM Rust gateway streaming with retries off: does it stay on Rust?
 #   ./ec2/gap-runs.sh bifrost-mem     ~15 min  Bifrost streaming at 2,000 req/s with 24 GB: leak, or just a bigger footprint?
@@ -36,8 +38,8 @@ run() {
   case $1 in
     ar-check)        step "$1" GATEWAYS=agentrouter AR_TUNED=2 GW_TYPES=c8g.xlarge SCENARIOS=realistic REALISTIC_RATES=2000 HEADLINE_REPEATS=1 ;;
     smoke)           step "$1" QUICK=1 ;;
-    main)            step "$1" ;;
-    ar-extproc)      step "$1" GATEWAYS=agentrouter AR_TUNED=2 SCENARIOS="lin overhead realistic largeprompt" ;;
+    main)            step "$1" AR_TUNED=2 ;;
+    ar-default)      step "$1" GATEWAYS=agentrouter AR_TUNED=1 SCENARIOS="lin overhead realistic largeprompt" ;;
     litellm-rust)    step "$1" GATEWAYS="agentgateway bifrost litellm" $RUST LITELLM_CONFIG=./litellm/config-rustfirst.yaml \
                           SCENARIOS="linanthropic anthropic realisticanthropic" ANTHROPIC_RATES="500 2000 5000" ;;
     litellm-noretry) step "$1" GATEWAYS=litellm $RUST LITELLM_CONFIG=./litellm/config-rustfirst-noretry.yaml \
@@ -46,7 +48,7 @@ run() {
                           SCENARIOS=realistic REALISTIC_RATES=2000 ;;
     scaling)         step "$1" GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
                           SCENARIOS="lin overhead" OVERHEAD_RATES="5000 10000 20000" ;;
-    all) for s in ar-check smoke main ar-extproc litellm-rust litellm-noretry bifrost-mem scaling; do run "$s"; done ;;
+    all) for s in ar-check smoke main litellm-rust litellm-noretry bifrost-mem scaling; do run "$s"; done ;;
     *) sed -n '2,17p' "$0"; exit 1 ;;
   esac
 }
