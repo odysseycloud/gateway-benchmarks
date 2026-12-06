@@ -12,6 +12,7 @@
 #   ./ec2/gap-runs.sh litellm-noretry ~15 min  LiteLLM Rust gateway streaming with retries off: does it stay on Rust?
 #   ./ec2/gap-runs.sh bifrost-mem     ~15 min  Bifrost streaming at 2,000 req/s with 24 GB: leak, or just a bigger footprint?
 #   ./ec2/gap-runs.sh scaling         ~1 h     All gateways on 8 and 16 vCPU (memory scaled 1.5 GB per vCPU).
+#   ./ec2/gap-runs.sh scaling-rust    ~45 min  /v1/messages on 8 and 16 vCPU: agentgateway, Bifrost, LiteLLM's Rust gateway.
 #   ./ec2/gap-runs.sh all                      All of the above, one after another.
 #
 # Each step writes its own results/ec2-<timestamp>/ folder. Steps can run side by side in separate terminals
@@ -48,8 +49,11 @@ run() {
                           SCENARIOS=realistic REALISTIC_RATES=2000 ;;
     scaling)         step "$1" GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
                           SCENARIOS="lin overhead" OVERHEAD_RATES="5000 10000 20000" ;;
-    all) for s in ar-check smoke main litellm-rust litellm-noretry bifrost-mem scaling; do run "$s"; done ;;
-    *) sed -n '2,17p' "$0"; exit 1 ;;
+    scaling-rust)    step "$1" GATEWAYS="agentgateway bifrost litellm" $RUST LITELLM_CONFIG=./litellm/config-rustfirst.yaml \
+                          GW_TYPES="c8g.2xlarge c8g.4xlarge" LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.5 \
+                          SCENARIOS="linanthropic anthropic" ANTHROPIC_RATES="5000 10000 20000" ;;
+    all) for s in ar-check smoke main litellm-rust litellm-noretry bifrost-mem scaling scaling-rust; do run "$s"; done ;;
+    *) sed -n '2,18p' "$0"; exit 1 ;;
   esac
 }
 run "${1:-}"
