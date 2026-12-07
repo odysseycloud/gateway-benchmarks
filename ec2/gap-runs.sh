@@ -18,6 +18,9 @@
 #   ./ec2/gap-runs.sh streaming-big-rust ~40 min  The same on /v1/messages for LiteLLM's Rust gateway (with agentgateway, Bifrost).
 #   ./ec2/gap-runs.sh bifrost-big     ~35 min  Bifrost streaming at 2,000 / 4,000 req/s on 8 and 16 vCPU with its concurrency raised
 #                                              from 10,000 to 40,000 (bifrost/data-highconc), OpenAI and Anthropic formats.
+#   ./ec2/gap-runs.sh streaming-max   ~40 min  Streaming at 6,000 / 8,000 req/s (up to ~22,000 open streams) on 16 vCPU / 28 GB:
+#                                              agentgateway, Agent Router, Bifrost (concurrency raised). Where each one tops out.
+#   ./ec2/gap-runs.sh streaming-max-rust ~30 min  The same on /v1/messages with LiteLLM's Rust gateway.
 #   ./ec2/gap-runs.sh all                      All of the above, one after another.
 #
 # Each step writes its own results/ec2-<timestamp>/ folder. Steps can run side by side in separate terminals
@@ -69,8 +72,14 @@ run() {
     bifrost-big)     step "$1" GATEWAYS=bifrost BIFROST_DATA=./bifrost/data-highconc GW_TYPES="c8g.2xlarge c8g.4xlarge" \
                           LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.75 SCENARIOS="realistic realisticanthropic" \
                           REALISTIC_RATES="2000 4000" ANTHROPIC_REALISTIC_RATES="2000 4000" ;;
+    streaming-max)   step "$1" GATEWAYS="agentgateway agentrouter bifrost" BIFROST_DATA=./bifrost/data-highconc \
+                          GW_TYPES=c8g.4xlarge LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.75 \
+                          SCENARIOS=realistic REALISTIC_RATES="6000 8000" ;;
+    streaming-max-rust) step "$1" GATEWAYS="agentgateway litellm" $RUST LITELLM_CONFIG=./litellm/config-rustfirst.yaml \
+                          GW_TYPES=c8g.4xlarge LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.75 \
+                          SCENARIOS=realisticanthropic ANTHROPIC_REALISTIC_RATES="6000 8000" ;;
     all) for s in ar-check smoke main litellm-rust litellm-noretry bifrost-mem scaling scaling-rust streaming-big streaming-big-rust; do run "$s"; done ;;
-    *) sed -n '2,23p' "$0"; exit 1 ;;
+    *) sed -n '2,26p' "$0"; exit 1 ;;
   esac
 }
 run "${1:-}"; exit $?   # exit on this line: bash reads scripts as it goes, so edits during a run cannot break it
