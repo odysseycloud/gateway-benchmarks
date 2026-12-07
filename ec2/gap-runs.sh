@@ -68,4 +68,4 @@ run() {
     *) sed -n '2,21p' "$0"; exit 1 ;;
   esac
 }
-run "${1:-}"
+run "${1:-}"; exit $?   # exit on this line: bash reads scripts as it goes, so edits during a run cannot break it
