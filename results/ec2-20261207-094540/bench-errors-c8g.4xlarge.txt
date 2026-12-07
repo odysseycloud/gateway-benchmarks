@@ -1,0 +1,10 @@
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 
+[agentrouter] first error: HTTP 500: 
+[litellm] first error: client-side drop: max in-flight reached
+[litellm] first error: client-side drop: max in-flight reached
+[litellm] first error: client-side drop: max in-flight reached
+[litellm] first error: client-side drop: max in-flight reached
+[litellm] first error: client-side drop: max in-flight reached

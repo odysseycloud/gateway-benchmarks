@@ -1,0 +1,16 @@
+[direct] first error: HTTP 500: {"error":{"message":"injected by mock","type":"api_error","code":500}}
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[direct] first error: HTTP 429: {"error":{"message":"injected by mock","type":"rate_limit_error","code":429}}
+[bifrost] first error: HTTP 500: {"is_bifrost_error":false,"status_code":500,"error":{"type":"api_error","code":"500","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","original_model
+[bifrost] first error: HTTP 500: {"is_bifrost_error":false,"status_code":500,"error":{"type":"api_error","code":"500","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","original_model
+[bifrost] first error: HTTP 429: {"is_bifrost_error":false,"status_code":429,"error":{"type":"rate_limit_error","code":"429","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","origina
+[bifrost] first error: HTTP 429: {"is_bifrost_error":false,"status_code":429,"error":{"type":"rate_limit_error","code":"429","message":"injected by mock"},"extra_fields":{"routing_info":{"provider":"openai","model":"gpt-4o-mini","key":"mock","requested_provider":"openai","requested_model":"gpt-4o-mini"},"provider":"openai","origina
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[bifrost] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}

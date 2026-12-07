@@ -1,0 +1,57 @@
+[c8g.4xlarge] gateway host 16.176.134.166 (arm64, 16 vCPU, $0.8304/hr); load generator 16.176.154.12
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.4xlarge] pulling gateway images
+[c8g.4xlarge] agentrouter: agentrouter/config-extproc.yaml (raised limits, including its ai-gateway-extproc-uds cluster)
+[c8g.4xlarge] scenario realistic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[c8g.4xlarge] direct realistic load=6000 ...
+[c8g.4xlarge] direct realistic load=6000 rep=1: rps=5940 p50=2812.79ms p99=5050.48ms success=99.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.4xlarge] direct realistic load=8000 ...
+[c8g.4xlarge] direct realistic load=8000 rep=1: rps=7920 p50=2851.05ms p99=5076.17ms success=99.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.4xlarge] direct realistic load=8000 ...
+[c8g.4xlarge] direct realistic load=8000 rep=2: rps=7920 p50=2845.17ms p99=5058.37ms success=99.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.4xlarge] direct realistic load=8000 ...
+[c8g.4xlarge] direct realistic load=8000 rep=3: rps=7920 p50=2845.12ms p99=5100.11ms success=99.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.4xlarge] agentgateway realistic load=6000 ...
+[c8g.4xlarge] agentgateway realistic load=6000 rep=1: rps=5940 p50=2794.54ms p99=4929.17ms success=99.01% gw cpu avg/peak=842/873% mem peak=2127MiB state=ok other-cpu=88% ena=0
+[c8g.4xlarge] agentgateway realistic load=8000 ...
+[c8g.4xlarge] agentgateway realistic load=8000 rep=1: rps=7922 p50=2840.34ms p99=5043.41ms success=99.03% gw cpu avg/peak=1120/1222% mem peak=2790MiB state=ok other-cpu=64% ena=0
+[c8g.4xlarge] agentgateway realistic load=8000 ...
+[c8g.4xlarge] agentgateway realistic load=8000 rep=2: rps=7919 p50=2850.56ms p99=5086.26ms success=98.98% gw cpu avg/peak=1123/1176% mem peak=2811MiB state=ok other-cpu=63% ena=0
+[c8g.4xlarge] agentgateway realistic load=8000 ...
+[c8g.4xlarge] agentgateway realistic load=8000 rep=3: rps=7918 p50=2841.17ms p99=5016.82ms success=98.98% gw cpu avg/peak=1127/1212% mem peak=2817MiB state=ok other-cpu=72% ena=0
+last status 000: {"model":"gpt-4o-mini","usage":{"prompt_tokens":12,"completion_tokens":50,"total_tokens":62},"choices":[{"message":{"content":"lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor lorem ipsum dolor s
+[c8g.4xlarge] !! agentrouter did not answer with the extproc runtime limits; falling back to the tuned config. Logs:
+agentrouter-1  | time=2026-12-07T07:27:21.023Z level=WARN msg="Files/Batch API id encryption seed is set to the well-known default value; this allows anyone who knows this public default to decrypt and forge file and batch ids. Set the Helm value controller.fileIDEncryption.seed (or --fileIDEncryptionSeed when running without the controller) to a secret, randomly-generated value before exposing this gateway to untrusted or multi-tenant clients."
+agentrouter-1  | AI Gateway External Processor is ready
+agentrouter-1  | [2026-12-07 07:27:57.178][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 34s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:28:04.057][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 41s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:28:14.296][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 51s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:28:23.976][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 61s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:28:45.176][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 82s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:29:01.025][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 98s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:29:16.058][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 113s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:29:18.108][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 115s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:29:21.336][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 118s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:29:50.907][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 148s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:30:02.744][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 160s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+agentrouter-1  | [2026-12-07 07:30:06.728][30][warning][config] [./source/extensions/config_subscription/grpc/grpc_stream.h:227] DeltaAggregatedResources gRPC config stream to xds_cluster closed since 164s ago: 14, upstream connect error or disconnect/reset before headers. reset reason: remote connection failure{upstream_reset_before_response_started{remote_connection_failure|delayed_connect_error:_Connection_refused}}
+[c8g.4xlarge] agentrouter realistic load=6000 ...
+[c8g.4xlarge] agentrouter realistic load=6000 rep=1: rps=372 p50=2756.04ms p99=4891.23ms success=6.21% gw cpu avg/peak=572/644% mem peak=581MiB state=ok other-cpu=47% ena=926
+[c8g.4xlarge] agentrouter realistic load=8000 ...
+[c8g.4xlarge] agentrouter realistic load=8000 rep=1: rps=373 p50=2739.61ms p99=4892.99ms success=4.66% gw cpu avg/peak=628/680% mem peak=614MiB state=ok other-cpu=49% ena=3894
+[c8g.4xlarge] agentrouter realistic load=8000 ...
+[c8g.4xlarge] agentrouter realistic load=8000 rep=2: rps=376 p50=2709.17ms p99=4894.16ms success=4.70% gw cpu avg/peak=626/664% mem peak=483MiB state=ok other-cpu=53% ena=0
+[c8g.4xlarge] agentrouter realistic load=8000 ...
+[c8g.4xlarge] agentrouter realistic load=8000 rep=3: rps=376 p50=2698.96ms p99=4894.12ms success=4.70% gw cpu avg/peak=625/663% mem peak=544MiB state=ok other-cpu=51% ena=3188
+[c8g.4xlarge] bifrost realistic load=6000 ...
+[c8g.4xlarge] bifrost realistic load=6000 rep=1: rps=1824 p50=16304.36ms p99=18478.41ms success=30.40% gw cpu avg/peak=794/1129% mem peak=14315MiB state=ok other-cpu=32% ena=1530
+[c8g.4xlarge] bifrost realistic load=8000 ...
+[c8g.4xlarge] bifrost realistic load=8000 rep=1: rps=1827 p50=16241.54ms p99=18442.54ms success=22.84% gw cpu avg/peak=792/1213% mem peak=14792MiB state=ok other-cpu=34% ena=4358
+[c8g.4xlarge] bifrost realistic load=8000 ...
+[c8g.4xlarge] bifrost realistic load=8000 rep=2: rps=1820 p50=16337.97ms p99=18513.98ms success=22.76% gw cpu avg/peak=783/1146% mem peak=14410MiB state=ok other-cpu=35% ena=6315
+[c8g.4xlarge] bifrost realistic load=8000 ...
+[c8g.4xlarge] bifrost realistic load=8000 rep=3: rps=1824 p50=16285.52ms p99=18457.50ms success=22.80% gw cpu avg/peak=791/1135% mem peak=14455MiB state=ok other-cpu=33% ena=61
+[c8g.4xlarge] done

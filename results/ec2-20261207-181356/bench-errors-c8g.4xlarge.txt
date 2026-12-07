@@ -1,0 +1,12 @@
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[direct] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[agentgateway] first error: HTTP 429: {"type":"error","error":{"type":"rate_limit_error","message":"injected by mock"}}
+[agentgateway] first error: Post "http://172.31.46.142:3000/v1/messages": read tcp 172.31.37.188:18932->172.31.46.142:3000: read: connection reset by peer
+[agentgateway] first error: HTTP 500: {"type":"error","error":{"type":"api_error","message":"injected by mock"}}
+[litellm] first error: Post "http://172.31.46.142:4000/v1/messages": read tcp 172.31.37.188:36150->172.31.46.142:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.46.142:4000/v1/messages": read tcp 172.31.37.188:60396->172.31.46.142:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.46.142:4000/v1/messages": read tcp 172.31.37.188:54224->172.31.46.142:4000: read: connection reset by peer
+[litellm] first error: Post "http://172.31.46.142:4000/v1/messages": read tcp 172.31.37.188:19884->172.31.46.142:4000: read: connection reset by peer

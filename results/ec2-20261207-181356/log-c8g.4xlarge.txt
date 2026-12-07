@@ -1,0 +1,40 @@
+[c8g.4xlarge] gateway host 13.211.165.28 (arm64, 16 vCPU, $0.8304/hr); load generator 16.178.149.126
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+[c8g.4xlarge] pulling gateway images
+[c8g.4xlarge] scenario realisticanthropic: mock LATENCY_MIN_MS=500 LATENCY_MAX_MS=5000 TTFT_FRACTION=0.2 STREAM_CHUNKS=50 RESP_BYTES=2048 ERROR_RATE=0.01
+[c8g.4xlarge] direct realisticanthropic load=6000 ...
+[c8g.4xlarge] direct realisticanthropic load=6000 rep=1: rps=5940 p50=2796.07ms p99=4961.90ms success=99.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.4xlarge] direct realisticanthropic load=8000 ...
+[c8g.4xlarge] direct realisticanthropic load=8000 rep=1: rps=7920 p50=2834.68ms p99=5019.74ms success=99.00% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.4xlarge] direct realisticanthropic load=8000 ...
+[c8g.4xlarge] direct realisticanthropic load=8000 rep=2: rps=7921 p50=2826.36ms p99=5003.58ms success=99.01% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.4xlarge] direct realisticanthropic load=8000 ...
+[c8g.4xlarge] direct realisticanthropic load=8000 rep=3: rps=7921 p50=2821.41ms p99=4992.38ms success=99.02% gw cpu avg/peak=-/-% mem peak=-MiB state=- other-cpu=-% ena=0
+[c8g.4xlarge] agentgateway realisticanthropic load=6000 ...
+[c8g.4xlarge] agentgateway realisticanthropic load=6000 rep=1: rps=5943 p50=2774.18ms p99=4987.74ms success=99.04% gw cpu avg/peak=795/809% mem peak=2132MiB state=ok other-cpu=94% ena=0
+[c8g.4xlarge] agentgateway realisticanthropic load=8000 ...
+[c8g.4xlarge] agentgateway realisticanthropic load=8000 rep=1: rps=7920 p50=2823.57ms p99=5010.76ms success=99.00% gw cpu avg/peak=1048/1070% mem peak=2824MiB state=ok other-cpu=80% ena=385
+[c8g.4xlarge] agentgateway realisticanthropic load=8000 ...
+[c8g.4xlarge] agentgateway realisticanthropic load=8000 rep=2: rps=7920 p50=2822.11ms p99=5023.44ms success=99.00% gw cpu avg/peak=1051/1078% mem peak=2801MiB state=ok other-cpu=86% ena=0
+[c8g.4xlarge] agentgateway realisticanthropic load=8000 ...
+[c8g.4xlarge] agentgateway realisticanthropic load=8000 rep=3: rps=7921 p50=2820.56ms p99=5002.99ms success=99.01% gw cpu avg/peak=1046/1075% mem peak=2788MiB state=ok other-cpu=84% ena=0
+[c8g.4xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.4xlarge] litellm realisticanthropic load=6000 ...
+[c8g.4xlarge] litellm realisticanthropic 6000 answered by: rust-gateway (last 30 s of logs: rust-gateway 86416, python 0)
+[c8g.4xlarge] litellm realisticanthropic load=6000 rep=1: rps=5035 p50=5822.12ms p99=8381.17ms success=83.91% gw cpu avg/peak=1101/1142% mem peak=22697MiB state=ok other-cpu=138% ena=0
+[c8g.4xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.4xlarge] litellm realisticanthropic load=8000 ...
+[c8g.4xlarge] litellm realisticanthropic 8000 answered by: rust-gateway (last 30 s of logs: rust-gateway 87874, python 0)
+[c8g.4xlarge] litellm realisticanthropic load=8000 rep=1: rps=5153 p50=5696.11ms p99=8241.92ms success=64.42% gw cpu avg/peak=1113/1133% mem peak=22818MiB state=ok other-cpu=137% ena=1092
+[c8g.4xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.4xlarge] litellm realisticanthropic load=8000 ...
+[c8g.4xlarge] litellm realisticanthropic 8000 answered by: rust-gateway (last 30 s of logs: rust-gateway 87021, python 0)
+[c8g.4xlarge] litellm realisticanthropic load=8000 rep=2: rps=5161 p50=5690.23ms p99=8221.99ms success=64.51% gw cpu avg/peak=1111/1147% mem peak=22819MiB state=ok other-cpu=141% ena=4008
+[c8g.4xlarge] litellm realisticanthropic served by: python (x-litellm-rust header)
+[c8g.4xlarge] litellm realisticanthropic load=8000 ...
+[c8g.4xlarge] litellm realisticanthropic 8000 answered by: rust-gateway (last 30 s of logs: rust-gateway 85459, python 0)
+[c8g.4xlarge] litellm realisticanthropic load=8000 rep=3: rps=5095 p50=5761.67ms p99=8324.99ms success=63.68% gw cpu avg/peak=1109/1133% mem peak=22799MiB state=ok other-cpu=144% ena=280
+[c8g.4xlarge] done

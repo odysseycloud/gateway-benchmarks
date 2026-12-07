@@ -1,0 +1,452 @@
+=== first 150 lines (startup) ===
+INFO:     Uvicorn running on http://0.0.0.0:4000 (Press CTRL+C to quit)
+INFO:     Started parent process [1]
+INFO:     Started server process [10]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#            'This product would be better if...'             #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+23:43:57 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 16 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 16 times the configured values. Configure Redis to share one count across workers.
+23:43:57 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+23:43:57 - LiteLLM Proxy:CRITICAL: proxy_server.py:7233 - LITELLM_MASTER_KEY is not set! All requests will be treated as INTERNAL_USER with no admin access. Set LITELLM_MASTER_KEY for production use.
+LiteLLM: Proxy initialized with Config, Set models:
+    gpt-4o-mini
+    claude-mock
+INFO:     Started server process [21]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#         'The worst thing about this product is...'          #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+23:43:57 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 16 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 16 times the configured values. Configure Redis to share one count across workers.
+23:43:57 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+23:43:57 - LiteLLM Proxy:CRITICAL: proxy_server.py:7233 - LITELLM_MASTER_KEY is not set! All requests will be treated as INTERNAL_USER with no admin access. Set LITELLM_MASTER_KEY for production use.
+LiteLLM: Proxy initialized with Config, Set models:
+    gpt-4o-mini
+    claude-mock
+INFO:     Started server process [18]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#               'A feature I really want is...'               #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+INFO:     Started server process [13]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#            'The thing I wish you improved is...'            #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+23:43:57 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 16 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 16 times the configured values. Configure Redis to share one count across workers.
+23:43:57 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+23:43:57 - LiteLLM Proxy:CRITICAL: proxy_server.py:7233 - LITELLM_MASTER_KEY is not set! All requests will be treated as INTERNAL_USER with no admin access. Set LITELLM_MASTER_KEY for production use.
+LiteLLM: Proxy initialized with Config, Set models:
+    gpt-4o-mini
+    claude-mock
+INFO:     Started server process [16]
+23:43:57 - LiteLLM Proxy:WARNING: login_throttle.py:115 - Running 16 workers but Redis is not configured. Failed Admin UI sign-in attempts are counted per worker, so the effective limits are 16 times the configured values. Configure Redis to share one count across workers.
+INFO:     Waiting for application startup.
+23:43:57 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+23:43:57 - LiteLLM Proxy:CRITICAL: proxy_server.py:7233 - LITELLM_MASTER_KEY is not set! All requests will be treated as INTERNAL_USER with no admin access. Set LITELLM_MASTER_KEY for production use.
+LiteLLM: Proxy initialized with Config, Set models:
+    gpt-4o-mini
+    claude-mock
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#         'The worst thing about this product is...'          #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+=== last 300 lines ===
+INFO:     172.31.47.136:42673 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:27159 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:30625 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:3091 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:47345 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:39392 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:34581 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:10413 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:38928 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:31715 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:7039 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:55316 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63034 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:35624 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:43501 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37080 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:51932 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:55260 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50372 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:48002 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:42129 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:49678 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:36174 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:11799 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:48102 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50514 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:40384 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:23961 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:43937 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:52431 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:35676 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:52754 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:30497 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:27482 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:27193 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26525 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:2941 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:40377 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:36175 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:27205 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:11623 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:36197 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:60703 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37127 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:14469 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:42718 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:40535 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:3005 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15365 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:24027 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:62259 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37507 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:14301 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:43987 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:36139 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:33663 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:49855 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:60699 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50926 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:39295 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:23523 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37313 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63277 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:25655 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:11703 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:59219 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:1851 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:18643 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:56501 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:58347 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:4551 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:59967 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:1129 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:28267 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:23743 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:11675 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37369 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:24033 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:49603 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:23741 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63723 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:39477 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:49181 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26781 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:24791 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:31953 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:56461 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:36231 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:25659 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:39489 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63337 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:44027 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37457 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63303 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26033 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:56335 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:3759 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15559 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:23225 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:47895 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:45055 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26747 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26617 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:45135 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:54285 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:61733 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37377 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63331 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:7433 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:28257 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:1843 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:22815 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:49029 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:3215 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:52685 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:32979 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:35540 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:59061 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:16643 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50617 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:22811 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:52641 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:62121 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:53837 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:7509 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:40945 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:54243 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26749 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:17485 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:51843 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:33667 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63305 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:31693 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:52629 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:7909 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:49125 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6501 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:49117 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37993 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:62609 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:29215 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:33263 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:57747 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:56205 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:4582 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:18817 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:58603 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:62590 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:37061 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:58189 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:60303 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:17359 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:43487 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:62807 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:48837 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:55065 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:56435 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64426 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:46927 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:43221 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15115 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:27511 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64141 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:59771 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6405 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:56207 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:46221 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:2659 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:5855 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:7701 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64647 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:17355 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:29223 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64127 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50351 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:48863 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:30509 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:60025 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:35949 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:22515 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:17361 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:58195 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:59313 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:5531 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:60017 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:17441 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64629 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:46507 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63439 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:31517 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64331 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50821 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:11503 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:48201 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:2717 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:17373 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6627 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:14139 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64323 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:24961 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:19523 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:47627 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26333 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:20061 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15909 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:54111 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:47431 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15957 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:9495 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:57873 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63407 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:53201 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15921 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:20059 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:10295 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:14143 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:14153 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64439 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:52397 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:17351 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15923 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15123 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:4457 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15929 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64649 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:5619 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:48805 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6443 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15065 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15081 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:61939 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26283 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:10321 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:61751 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50811 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:22559 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15901 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:61913 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:9507 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64871 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:61907 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:24941 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:22099 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64143 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:22527 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6451 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15903 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:14137 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6437 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6413 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:24951 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:10325 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64337 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:10345 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63409 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15119 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:5837 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50437 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:14147 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6455 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:9477 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26327 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:25049 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:50085 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:9487 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:63419 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15951 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6453 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64389 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15907 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:24943 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:9131 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:61931 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:10357 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:53621 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:18971 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:19849 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:22553 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:54123 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26345 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:20027 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:5609 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:25033 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26325 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15069 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:25043 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:26377 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15853 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64651 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:61923 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:64577 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:15917 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:5603 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:61911 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:10323 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:2723 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:18973 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:19519 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:6447 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     172.31.47.136:9125 - "POST /v1/chat/completions HTTP/1.1" 200 OK
