@@ -292,7 +292,7 @@ priv_ip() { awsr ec2 describe-instances --instance-ids "$1" --query 'Reservation
 wait_ready() { local i; for i in $(seq 1 90); do rsh "$1" test -f /var/tmp/gwbench-ready 2>/dev/null && return 0; sleep 5; done; echo "host $1 never became ready"; return 1; }
 ship_kit() {
   COPYFILE_DISABLE=1 tar czf - --no-xattrs --exclude results --exclude 'bifrost/data/*.db*' --exclude 'bifrost/data/logs' --exclude ec2 . \
-    | rsh "$1" 'rm -rf kit && mkdir kit && tar xzf - -C kit --warning=no-unknown-keyword && chmod -R a+rX kit && chmod -R a+w kit/bifrost/data'
+    | rsh "$1" 'rm -rf kit && mkdir kit && tar xzf - -C kit --warning=no-unknown-keyword && chmod -R a+rX kit && chmod -R a+w kit/bifrost/data kit/bifrost/data-highconc'
 }
 plat() { [[ "$1" == "arm64" ]] && echo linux/arm64 || echo linux/amd64; }
 
