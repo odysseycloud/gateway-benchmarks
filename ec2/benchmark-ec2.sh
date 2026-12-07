@@ -408,6 +408,14 @@ run_pair() { # index
             hc="for k in \$(seq 1 90); do c=\$(curl -s -o /tmp/hc -w '%{http_code}' -H 'Content-Type: application/json' $AUTHH -d \"$hb\" localhost:$port$path); [ \"\$c\" = 200 ] && exit 0; sleep 2; done; echo \"last status \$c: \$(head -c 300 /tmp/hc)\"; exit 1"
             healthy=0; rsh "$gip" "$hc" && healthy=1
             if (( !healthy )) && [[ "$g" == agentrouter && "$ar_cfg" == extproc ]]; then
+              # aigw's embedded control plane occasionally fails to push config on first start: retry before falling back
+              for k in 1 2; do
+                echo "[$t] agentrouter (extproc config) not ready; restarting it (attempt $k of 2)"
+                rsh "$gip" "$GDC up -d --no-deps --force-recreate $g" >/dev/null 2>&1
+                rsh "$gip" "$hc" && { healthy=1; break; }
+              done
+            fi
+            if (( !healthy )) && [[ "$g" == agentrouter && "$ar_cfg" == extproc ]]; then
               echo "[$t] !! agentrouter did not answer with the extproc runtime limits; falling back to the tuned config. Logs:"
               rsh "$gip" "$GDC logs --tail 30 $g" || true
               printf 'services:\n  agentrouter:\n    command: ["run", "/aigw/config.yaml"]\n    volumes: ["./agentrouter/config-tuned.yaml:/aigw/config.yaml:ro"]\n' | rsh "$gip" "cat > kit/ar-tuned.yml"

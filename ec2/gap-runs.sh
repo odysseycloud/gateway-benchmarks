@@ -20,6 +20,7 @@
 #                                              from 10,000 to 40,000 (bifrost/data-highconc), OpenAI and Anthropic formats.
 #   ./ec2/gap-runs.sh streaming-max   ~40 min  Streaming at 6,000 / 8,000 req/s (up to ~22,000 open streams) on 16 vCPU / 28 GB:
 #                                              agentgateway, Agent Router, Bifrost (concurrency raised). Where each one tops out.
+#   ./ec2/gap-runs.sh streaming-max-ar ~25 min Agent Router alone at 6,000 / 8,000 (re-run: its first attempt fell back to the default limit).
 #   ./ec2/gap-runs.sh streaming-max-rust ~30 min  The same on /v1/messages with LiteLLM's Rust gateway.
 #   ./ec2/gap-runs.sh all                      All of the above, one after another.
 #
@@ -75,11 +76,13 @@ run() {
     streaming-max)   step "$1" GATEWAYS="agentgateway agentrouter bifrost" BIFROST_DATA=./bifrost/data-highconc \
                           GW_TYPES=c8g.4xlarge LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.75 \
                           SCENARIOS=realistic REALISTIC_RATES="6000 8000" ;;
+    streaming-max-ar) step "$1" GATEWAYS=agentrouter GW_TYPES=c8g.4xlarge LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.75 \
+                          SCENARIOS=realistic REALISTIC_RATES="6000 8000" ;;
     streaming-max-rust) step "$1" GATEWAYS="agentgateway litellm" $RUST LITELLM_CONFIG=./litellm/config-rustfirst.yaml \
                           GW_TYPES=c8g.4xlarge LOADGEN_TYPE=c7g.8xlarge GW_MEM_PER_VCPU=1.75 \
                           SCENARIOS=realisticanthropic ANTHROPIC_REALISTIC_RATES="6000 8000" ;;
     all) for s in ar-check smoke main litellm-rust litellm-noretry bifrost-mem scaling scaling-rust streaming-big streaming-big-rust; do run "$s"; done ;;
-    *) sed -n '2,26p' "$0"; exit 1 ;;
+    *) sed -n '2,27p' "$0"; exit 1 ;;
   esac
 }
 run "${1:-}"; exit $?   # exit on this line: bash reads scripts as it goes, so edits during a run cannot break it
