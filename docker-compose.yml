@@ -43,7 +43,8 @@ services:
       LOG_LEVEL: warn
       # Bifrost's Docker tuning guide: GOMEMLIMIT at ~90% of the container memory limit.
       GOMEMLIMIT: ${BIFROST_GOMEMLIMIT:-3600MiB}
-    volumes: ["./bifrost/data:/app/data"]
+    # BIFROST_DATA=./bifrost/data-highconc raises its per-provider concurrency (10,000) for very high stream counts
+    volumes: ["${BIFROST_DATA:-./bifrost/data}:/app/data"]
     ports: ["8080:8080"]
     depends_on: [mock]
     cpus: ${GW_CPUS:-2}
