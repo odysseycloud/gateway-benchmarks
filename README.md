@@ -101,10 +101,12 @@ About 2.5 to 3 hours and US$8 with the defaults (3 pairs, 4 gateways, 5 scenario
 | Same CPU and memory limits (all vCPUs of the host, 6 GB on EC2), same open-file limit (1,048,576) | all gateways and the mock | No gateway is held back by a container default |
 | Host networking on EC2 | all gateways and the mock | Removes Docker NAT and the userland proxy from the path. Closer to a pod on EKS with the VPC CNI. |
 | Request logging, config store and log store off; `initial_pool_size` 15000, `buffer_size` 20000, `concurrency` 10000; `GOMEMLIMIT` at 90% of the memory limit | Bifrost | Bifrost's own published t3.xlarge benchmark settings and Docker tuning guide. Logging to its SQLite store is on by default and slows it down a lot; the others log nothing to disk here either. |
-| Circuit breakers raised to 65,536 (`BackendTrafficPolicy`) | Agent Router | Envoy's default caps a backend at 1,024 concurrent requests, which a streaming test passes easily. `AR_TUNED=0` tests the default. If the tuned config fails to start, the run falls back to the default and the report says so. |
+| Circuit breakers raised to 65,536 towards the model (`BackendTrafficPolicy`) and on its internal body-processor cluster `ai-gateway-extproc-uds` (Envoy runtime keys in an EnvoyProxy bootstrap patch, `agentrouter/config-extproc.yaml`, `AR_TUNED=2`) | Agent Router | Envoy's default caps each cluster at 1,024 concurrent requests, which a streaming test passes easily. No Gateway API policy reaches the extproc cluster (envoyproxy/gateway#9997); runtime keys do. `AR_TUNED=1` raises only the model side, `AR_TUNED=0` tests the defaults. If a config fails to start, the run retries, then falls back and the report says so. Each test saves Envoy's limits and overflow counters in `gwlogs/*.envoy-limits.txt`. |
 | `num_workers` = vCPUs, `LITELLM_RUST=1`, `rust: true` on the Anthropic model, no database | LiteLLM | Matches LiteLLM's guidance and Lin Sun's Rust-mode benchmark |
+| Concurrency 40,000, queue 80,000, pool 40,000 (`BIFROST_DATA=./bifrost/data-highconc`) | Bifrost, high-rate streaming runs only | Its published settings cap a provider at 10,000 requests in flight, below the open streams at 4,000 req/s and up. Raising it did not change Bifrost's results |
+| Memory: 6 GB on 4 vCPU; `GW_MEM_PER_VCPU` (1.5 or 1.75 GB per vCPU) on larger instances | all gateways | Same limit for every gateway on a given host |
 | No auth, no retries, no logging to disk | all | Every gateway does the same work: parse, route, proxy, stream |
-| LiteLLM Rust gateway (v1.112.0): `LITELLM_IMAGE=ghcr.io/berriai/litellm@sha256:7e26f198655a9c3f5e920a3de3f99cb6a12d8e9ace2fa6259a95909f1f208dcd LITELLM_RUST_FIRST=1 LITELLM_MASTER_KEY=sk-benchmark LITELLM_CONFIG=./litellm/config-rustfirst.yaml` | LiteLLM, `/v1/messages` scenarios only | LiteLLM's Rust front door (1.112.0+) answers `/v1/messages` itself only for a caller with the master key, under a config it fully honors. With the key only in the environment, or with extra settings, it forwards to Python. The report says which server answered each test, from LiteLLM's own logs. LiteLLM checks the key on every request; the other gateways run without auth |
+| LiteLLM Rust gateway (1.112+): `LITELLM_RUST_FIRST=1 LITELLM_MASTER_KEY=sk-benchmark LITELLM_CONFIG=./litellm/config-rustfirst.yaml` | LiteLLM, `/v1/messages` scenarios only | LiteLLM's Rust front door (1.112.0+) answers `/v1/messages` itself only for a caller with the master key, under a config it fully honors. With the key only in the environment, or with extra settings, it forwards to Python. The report says which server answered each test, from LiteLLM's own logs. LiteLLM checks the key on every request; the other gateways run without auth |
 
 Defaults everywhere else. Image versions are pinned (multi-arch digests in `docker-compose.yml`); `environment.md` records the digests and version labels actually run.
 
@@ -113,7 +115,8 @@ Defaults everywhere else. Image versions are pinned (multi-arch digests in `dock
 - One gateway instance per test, no Kubernetes control plane. Real deployments add replicas, auth, logging and policies, which all cost CPU.
 - The mock is not a real model. It isolates the gateway, which is the point, but token counting on real streams, tool calls and multimodal payloads are not exercised.
 - The overhead figures include two in-AZ network trips (0.1 to 0.3 ms in total) that the direct baseline does not have. They are the same for every gateway.
-- Results are for the versions pinned here. All four projects move fast.
+- Results are for the versions pinned here (the 8 Dec 2026 article: agentgateway 1.8.1, Bifrost 2.8.0, Agent Router 1.3.0, LiteLLM 1.112.2; digests in each run's `environment.md`). All four projects move fast.
+- On instances with 8 or more vCPU, Lin Sun's method (32 connections) measures the load generator, not the gateway; use the fixed-rate and streaming scenarios there.
 
 ## AWS AgentCore Gateway (managed) vs direct
 
@@ -153,6 +156,11 @@ Needs a recent AWS CLI v2 that supports AgentCore inference targets (`brew upgra
 | `ec2/agentcore-ec2.sh` | AWS AgentCore Gateway test |
 | `tools/sampler.sh` | per-second cgroup CPU/memory sampler (exits with its container) |
 | `agentrouter/config-tuned.yaml` | Agent Router config: its default routing (Gateway `aigw-run`, port 1975, one OpenAI backend) plus raised circuit-breaker limits |
+| `ec2/gap-runs.sh` | Every follow-up run behind the article, one named step each (`./ec2/gap-runs.sh` lists them): latest releases, LiteLLM Rust, retries off, Bifrost memory, 8 and 16 vCPU scaling, high-rate streaming |
+| `agentrouter/config-extproc.yaml` | Agent Router config with the extproc circuit breaker raised as well (used in the article) |
+| `bifrost/data-highconc/config.json` | Bifrost config with concurrency, queue and pool raised for very high stream counts |
+| `litellm/config-rustfirst.yaml`, `config-rustfirst-noretry.yaml` | LiteLLM configs its Rust gateway fully honors, with and without retries |
+| `tools/make_scaling_chart.py`, `tools/make_cost_chart.py` | Charts 11 and 12 (streaming by instance size; Kubernetes vs dedicated EC2 cost) |
 | `tools/make_charts.py` | `python3 tools/make_charts.py results/ec2-<ts>`: charts, chart-data.csv and summary.md (headline numbers, yearly cost model, status of every test) |
 
 ## Endpoints while it's up
